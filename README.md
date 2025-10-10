@@ -29,8 +29,8 @@ A description. Name, institution, number of entries/entities, examples, date of 
 #### beacon_raw (string)
 The raw HTML of the scraped list item.
 #### beacon_alive (boolean)
-Whether the BEACON URL itself is alive or dead.
+Whether the BEACON URL itself is alive or dead. BEWARE: No statement about whether the BEACON is still functional (i.e. that links generated from a BEACON are still alive)!
 #### beacon_header (string)
-The BEACON's header / meta data - i.e. the first lines at the top with a leading `#`. BEWARE: Cannot be retrieved automatically from all BEACONs.
+The BEACON's header / meta data - i.e. the first lines at the top with a leading `#`. BEWARE: Cannot be retrieved automatically from all BEACONs!
 #### provider_type (string)
 The type of the providing institution. There are different types of providers (e.g. libraries) of BEACONs.
