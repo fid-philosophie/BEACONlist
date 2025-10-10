@@ -1,5 +1,36 @@
 # BEACONlist
 A list of BEACONs scraped from https://de.wikipedia.org/wiki/Wikipedia:BEACON.
 
+### info
 * Google Colab used for scraping: https://colab.research.google.com/drive/1iMeWAzCcmrTVUSWG0RvFz83dnD7ziFNm
 * See also Google Sheet: https://docs.google.com/spreadsheets/d/16uq9Z1V7Og23yHm2_oZuYIfg0hDB-2xI1-W4io4Bs1k (the JSON gets written to it at the end of the scraping pipeline, as some human-readable and filterable representation)
+* a list of JSON objects
+
+### e.g.
+```
+{
+    "provider_type": "Bibliotheken, Verbünde, Archive",
+    "beacon_url": "http://www.bib-bvb.de/OpenData/beacon_bvb01.txt",
+    "beacon_name": "Titelaufnahmen des B3Kat",
+    "beacon_description": "Titelaufnahmen des B3Kat (gemeinsamer Verbundkatalog des BVB und des KOBV) (> 3.790.000 Einträge, Beispiel: Martin Schrettinger )",
+    "beacon_raw": "<li><a class=\"external text\" href=\"http://www.bib-bvb.de/OpenData/beacon_bvb01.txt\" rel=\"nofollow\">Titelaufnahmen des B3Kat</a> (gemeinsamer Verbundkatalog des BVB und des KOBV) (&gt; 3.790.000 Einträge, Beispiel: <a class=\"external text\" href=\"https://bvbat01.bib-bvb.de/TP61/start.do?Language=De&amp;Query=0100%3D%22%3FDE-588%3F117060275%22+IN+%5B1%5D\" rel=\"nofollow\">Martin Schrettinger</a>)</li>",
+    "beacon_alive": true,
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET:  http://www.gateway-bayern.de/opensearch?rfr_id=LinkedOpenData%3ABeacon&rft.au=%28DE-588%29{ID}\n#VERSION: 0.2\n#FEED: http://www.bib-bvb.de/OpenData/beacon_bvb01.txt\n#INSTITUTION: Bayerische Staatsbibliothek - Bibliotheksverbund Bayern - Sachgebiet Verbundnahe Dienste\n#NAME: Titelaufnahmen des B3Kat\n#ISIL: DE-604\n#TIMESTAMP: Wed Mar 6 08:34:29 CET 2019"
+  }
+```
+
+### fields/structure
+#### beacon_url (string)
+The BEACON's URL.
+#### beacon_name (string)
+The BEACON's name - i.e. the text value of the BEACON link.
+#### beacon_description (string)
+A description. Name, institution, number of entries/entities, examples, date of last update, etc. - has many variations.
+#### beacon_raw (string)
+The raw HTML of the scraped list item.
+#### beacon_alive (boolean)
+Whether the BEACON URL itself is alive or dead.
+#### beacon_header (string)
+The BEACON's header / meta data - i.e. the first lines at the top with a leading `#`. BEWARE: Cannot be retrieved automatically from all BEACONs.
+#### provider_type (string)
+The type of the providing institution. There are different types of providers (e.g. libraries) of BEACONs.
