@@ -2,11 +2,25 @@
 A list of BEACONs scraped from https://de.wikipedia.org/wiki/Wikipedia:BEACON.
 
 ### info
-* Google Colab used for scraping: https://colab.research.google.com/drive/1iMeWAzCcmrTVUSWG0RvFz83dnD7ziFNm
-* See also Google Sheet: https://docs.google.com/spreadsheets/d/16uq9Z1V7Og23yHm2_oZuYIfg0hDB-2xI1-W4io4Bs1k (the JSON gets written to it at the end of the scraping pipeline, as some human-readable and filterable representation)
-* a list of JSON objects
+* (!deprecated! Google Colab used for scraping: https://colab.research.google.com/drive/1iMeWAzCcmrTVUSWG0RvFz83dnD7ziFNm)
+* (!deprecated! See also Google Sheet: https://docs.google.com/spreadsheets/d/16uq9Z1V7Og23yHm2_oZuYIfg0hDB-2xI1-W4io4Bs1k (the JSON gets written to it at the end of the scraping pipeline, as some human-readable and filterable representation))
+* makeBEACONlist.ipynb: new and future alternative for scraping the Wikipedia list (e.g. fixed handling headers with empty lines)
+* BEACONlist.json: a list of BEACONs as JSON objects
+* refineBEACONlist.py: to further refine the list (e.g. extract headers into json object)
+* BEACONlist_refined.json: a list of BEACONs as JSON objects, refined
+* analyseBEACONlist.ipynb: for some statistics/numbers (if you dislike jupyter notebook,s you can run analyseBEACONlist.py for a console printout)
+* compareBEACONlist.py/.ipynb: compare a new version with an older one and (try to) see what changed
+* note: so far only https://de.wikipedia.org/wiki/Wikipedia:BEACON is used to generate BEACONlist.json
 
-### e.g.
+### workflow
+1) makeBEACONlist.ipynb (will be substituted by makeBEACONlist.py)
+2) refineBEACONlist.py  - refine scraped list (!data model work in progress!)
+3) analyseBEACONlist.py - get some insights
+4) optional: compareBEACONlist.py - compares the latest 2 _refined.json (e.g. added/removed/modified BEACONs)
+5) latestBEACONlist.py - moves the latest files to...`latest` folder => _refined.json will be base for aggregation
+
+
+### BEACONlist_scraped.json e.g.
 ```
 {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -19,7 +33,7 @@ A list of BEACONs scraped from https://de.wikipedia.org/wiki/Wikipedia:BEACON.
   }
 ```
 
-### fields/structure
+### fields/structure of BEACONlist_scraped.json
 #### beacon_url (string)
 The BEACON's URL.
 #### beacon_name (string)
@@ -34,3 +48,22 @@ Whether the BEACON URL itself is alive or dead. BEWARE: No statement about wheth
 The BEACON's header / meta data - i.e. the first lines at the top with a leading `#`. BEWARE: Cannot be retrieved automatically from all BEACONs!
 #### provider_type (string)
 The type of the providing institution. There are different types of providers (e.g. libraries) of BEACONs.
+
+
+### fields/structure of BEACONlist_refined.json (work in progress)
+#### beacon_url (string)
+The BEACON's URL.
+#### beacon_name (string)
+The BEACON's name - i.e. the text value of the BEACON link.
+#### beacon_description (string)
+A description. Name, institution, number of entries/entities, examples, date of last update, etc. - has many variations.
+#### beacon_raw (string)
+The raw HTML of the scraped list item.
+#### beacon_alive (boolean)
+Whether the BEACON URL itself is alive or dead. BEWARE: No statement about whether the BEACON is still functional (i.e. that links generated from a BEACON are still alive)!
+#### beacon_header (string)
+The BEACON's header / meta data - i.e. the first lines at the top with a leading `#`. BEWARE: Cannot be retrieved automatically from all BEACONs!
+#### provider_type (string)
+The type of the providing institution. There are different types of providers (e.g. libraries) of BEACONs.
+#### beacon_header_fields
+The header fields as a JSON object (i.e. a conversion of beacon_header).
