@@ -24,7 +24,7 @@
     "beacon_description": "Gemeinsamer Verbundkatalog (GVK) (~1.250.000 Einträge, gz-komprimiert)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://uri.gbv.de/downloads/links/gnd2gvk.beacon.gz\" rel=\"nofollow\">Gemeinsamer Verbundkatalog (GVK)</a> (~1.250.000 Einträge, gz-komprimiert)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://opac.k10plus.de/DB=2.299/CLK?IKT=8549&TRM={ID}\n#INSTITUTION: Verbundzentrale des GBV (VZG)\n#DESCRIPTION: Links von GND-Identifiern in den Verbundatalog des GBV\n#FEED: http://uri.gbv.de/downloads/links/gnd2gvk.beacon.gz\n#TIMESTAMP: 2010-11-26T15:39:16\n#MESSAGE: Titel im Verbundkatalog des GBV\n#ANNOTATION: http://purl.org/dc/terms/extent"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://opac.k10plus.de/DB=2.299/CLK?IKT=8549&TRM={ID}\n#INSTITUTION: Verbundzentrale des GBV (VZG)\n#DESCRIPTION: Links von GND-Identifiern in den Verbundatalog des GBV\n#FEED: http://uri.gbv.de/downloads/links/gnd2gvk.beacon.gz\n#TIMESTAMP: 2010-11-26T15:39:16\n#MESSAGE: Titel im Verbundkatalog des GBV\n#ANNOTATION: http://purl.org/dc/terms/extent\n"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -33,7 +33,7 @@
     "beacon_description": "hbz-Verbundkatalog . BEACON-Datei extrahiert aus lobid-resources mit monatlichem Update.",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://lobid.org/download/beacons/hbzlod-pndbeacon.txt\" rel=\"nofollow\">hbz-Verbundkatalog</a>. BEACON-Datei extrahiert aus <a class=\"external text\" href=\"http://lobid.org/resources\" rel=\"nofollow\">lobid-resources</a> mit monatlichem Update.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: GND-Personen und -Körperschaften im hbz-Verbundkatalog (lobid-resources)\n#MESSAGE: HBZ-Verbundkatalog\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F{ID}\"\n#DESCRIPTION: Personen und Körperschaften der Formalerschließung monatlich erstellt mit https://lobid.org/resources\n#FEED: https://lobid.org/download/beacons/hbzlod-pndbeacon.txt\n#REVISIT: 2025-10-14\n#TIMESTAMP: 2025-09-13\n#UPDATE: monthly\n#EXAMPLES: 1049709292"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: GND-Personen und -Körperschaften im hbz-Verbundkatalog (lobid-resources)\n#MESSAGE: HBZ-Verbundkatalog\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F{ID}\"\n#DESCRIPTION: Personen und Körperschaften der Formalerschließung monatlich erstellt mit https://lobid.org/resources\n#FEED: https://lobid.org/download/beacons/hbzlod-pndbeacon.txt\n#REVISIT: 2025-12-22\n#TIMESTAMP: 2025-11-21\n#UPDATE: monthly\n#EXAMPLES: 1049709292"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -69,7 +69,7 @@
     "beacon_description": "Kalliope, Verbundkatalog Nachlässe, Autographensammlungen und Verlagsarchive Personen und Körperschaften in den Findbüchern für Nachlässe, Autographennachweise und Verlagsarchive (nur Personen in GND) (ca. 230.000 Einträge inklusive obsoleter GND-Nummern. Beispiel: Karl Popper )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://kalliope.staatsbibliothek-berlin.de/beacon/beacon.txt\" rel=\"nofollow\">Kalliope, Verbundkatalog Nachlässe, Autographensammlungen und Verlagsarchive</a> Personen und Körperschaften in den Findbüchern für Nachlässe, Autographennachweise und Verlagsarchive (nur Personen in GND) (ca. 230.000 Einträge inklusive obsoleter GND-Nummern. Beispiel: <a class=\"external text\" href=\"http://kalliope.staatsbibliothek-berlin.de/de/eac?eac.id=118595830\" rel=\"nofollow\">Karl Popper</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: GND-BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#UPDATE: hourly\n#TIMESTAMP: 2025-10-10T01:18:15Z\n#INSTITUTION: Staatsbibliothek zu Berlin - Preußischer Kulturbesitz\n#ISIL: DE-611\n#TARGET: https://kalliope-verbund.info/gnd/{ID}\n#MESSAGE: Kalliope-Verbund für Nachlässe, Autographen und Verlagsarchive\n#NAME: Kalliope Verbundkatalog\n#CONTACT: kalliope@sbb.spk-berlin.de\n#FEED: http://kalliope-verbund.info/beacon/beacon.txt"
+    "beacon_header": "#FORMAT: GND-BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#UPDATE: hourly\n#TIMESTAMP: 2025-12-03T04:17:04Z\n#INSTITUTION: Staatsbibliothek zu Berlin - Preußischer Kulturbesitz\n#ISIL: DE-611\n#TARGET: https://kalliope-verbund.info/gnd/{ID}\n#MESSAGE: Kalliope-Verbund für Nachlässe, Autographen und Verlagsarchive\n#NAME: Kalliope Verbundkatalog\n#CONTACT: kalliope@sbb.spk-berlin.de\n#FEED: http://kalliope-verbund.info/beacon/beacon.txt"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -105,7 +105,7 @@
     "beacon_description": "Richard Strauss Quellen Verzeichnis (RSQV) zu an der Entstehung der Quellen beteiligten Personen (> 1.000 Einträge, Beispiel: Richard Strauss ).",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://rsqv.de/beacon/\" rel=\"nofollow\">Richard Strauss Quellen Verzeichnis (RSQV)</a> zu an der Entstehung der Quellen beteiligten Personen (&gt; 1.000 Einträge, Beispiel: <a class=\"external text\" href=\"http://rsqv.de/Qn/GND=11861911X\" rel=\"nofollow\">Richard Strauss</a>).</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://rsqv.de/beacon/\n#TARGET: https://rsqv.de/Qn/GND={ID}\n#INSTITUTION: Richard-Strauss-Institut Garmisch-Partenkirchen\n#NAME: Richard-Strauss-Quellenverzeichnis (RSQV)\n#ISIL: DE-Gp1\n#TIMESTAMP: 2025-10-10T13:25:21+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://rsqv.de/beacon/\n#TARGET: https://rsqv.de/Qn/GND={ID}\n#INSTITUTION: Richard-Strauss-Institut Garmisch-Partenkirchen\n#NAME: Richard-Strauss-Quellenverzeichnis (RSQV)\n#ISIL: DE-Gp1\n#TIMESTAMP: 2025-12-03T16:52:59+01:00"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -114,7 +114,7 @@
     "beacon_description": "Landesarchiv Baden-Württemberg, Online-Findmittelsystem (> 19.000 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www2.landesarchiv-bw.de/beacon/labw_gnd_personen.txt\" rel=\"nofollow\">Landesarchiv Baden-Württemberg, Online-Findmittelsystem</a> (&gt; 19.000 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www2.landesarchiv-bw.de/gnd/?id={ID}\n#VERSION: 0.1\n#FEED: https://www2.landesarchiv-bw.de/beacon/labw_gnd_personen.txt\n#INSTITUTION: Landesarchiv Baden-Württemberg\n#CONTACT: Email: landesarchiv@la-bw.de\n#DESCRIPTION: Diese Datei enthaelt normdatenreferenzierte Personenbezuege (Referenz: GND = Gemeinsame Normdatei der deutschen Nationalbibliothek) in den Erschliessungsinformationen des Online-Findmittelsystems des Landesarchivs Baden-Wuerttemberg\n#MESSAGE: Online-Findmittelsystem, Landesarchiv Baden-Wuerttemberg\n#TIMESTAMP: 2025/10/05"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www2.landesarchiv-bw.de/gnd/?id={ID}\n#VERSION: 0.1\n#FEED: https://www2.landesarchiv-bw.de/beacon/labw_gnd_personen.txt\n#INSTITUTION: Landesarchiv Baden-Württemberg\n#CONTACT: Email: landesarchiv@la-bw.de\n#DESCRIPTION: Diese Datei enthaelt normdatenreferenzierte Personenbezuege (Referenz: GND = Gemeinsame Normdatei der deutschen Nationalbibliothek) in den Erschliessungsinformationen des Online-Findmittelsystems des Landesarchivs Baden-Wuerttemberg\n#MESSAGE: Online-Findmittelsystem, Landesarchiv Baden-Wuerttemberg\n#TIMESTAMP: 2025/11/30"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -132,7 +132,7 @@
     "beacon_description": "HEIDI, Bibliothekskatalog der Universität Heidelberg (> 230.000 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://katalog.ub.uni-heidelberg.de/beacon.txt\" rel=\"nofollow\">HEIDI, Bibliothekskatalog der Universität Heidelberg</a> (&gt; 230.000 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: http://katalog.ub.uni-heidelberg.de/beacon.txt\n#TARGET: http://katalog.ub.uni-heidelberg.de/cgi-bin/search.cgi?sort=1&query=au%3A{ID}\n#INSTITUTION: University library of Heidelberg \n#CONTACT: Leonhard Maylein <maylein@ub.uni-heidelberg.de>\n#NAME: Bibliothekskatalog UniversitÃ¤t Heidelberg \n#MESSAGE: Literatur im Katalog der UniversitÃ¤tsbibliothek Heidelberg\n#TIMESTAMP: 2025/10/07T06:20:01Z\n#REVISIT: 2025/10/14T06:20:01Z"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: http://katalog.ub.uni-heidelberg.de/beacon.txt\n#TARGET: http://katalog.ub.uni-heidelberg.de/cgi-bin/search.cgi?sort=1&query=au%3A{ID}\n#INSTITUTION: University library of Heidelberg \n#CONTACT: Leonhard Maylein <maylein@ub.uni-heidelberg.de>\n#NAME: Bibliothekskatalog UniversitÃ¤t Heidelberg \n#MESSAGE: Literatur im Katalog der UniversitÃ¤tsbibliothek Heidelberg\n#TIMESTAMP: 2025/12/02T07:20:01Z\n#REVISIT: 2025/12/09T07:20:01Z"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -141,7 +141,7 @@
     "beacon_description": "Personenseiten in der Deutschen Digitalen Bibliothek (> 1.000.000 Personen, Beispiel: Johann Wolfgang von Goethe , Ansprechpartner: Michael Büchner ): Die Deutsche Digitale Bibliothek (DDB) ist das Portal für Kultur und Wissenschaft in Deutschland. Sie präsentiert und vernetzt digitale Angebote aus Bibliotheken, Archiven, Museen, Denkmalpflege, Mediatheken sowie Forschungs- und Wissenschaftseinrichtungen.",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/person/all/latest\" rel=\"nofollow\">Personenseiten in der Deutschen Digitalen Bibliothek</a> (&gt; 1.000.000 Personen, Beispiel: <a class=\"external text\" href=\"https://www.deutsche-digitale-bibliothek.de/person/gnd/118540238\" rel=\"nofollow\">Johann Wolfgang von Goethe</a>, Ansprechpartner: <a href=\"/wiki/Benutzer:Hanshandlampe\" title=\"Benutzer:Hanshandlampe\">Michael Büchner</a>): Die <a href=\"/wiki/Deutsche_Digitale_Bibliothek\" title=\"Deutsche Digitale Bibliothek\">Deutsche Digitale Bibliothek (DDB)</a> ist das Portal für Kultur und Wissenschaft in Deutschland. Sie präsentiert und vernetzt digitale Angebote aus Bibliotheken, Archiven, Museen, Denkmalpflege, Mediatheken sowie Forschungs- und Wissenschaftseinrichtungen.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.deutsche-digitale-bibliothek.de/person/gnd/{ID}\n#MESSAGE: Personenseite in der Deutschen Digitalen Bibliothek\n#RELATION: http://schema.org/sameAs\n#FEED: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/person/all/latest\n#CREATOR: Beagen <https://github.com/mbuechner/beagen>\n#CONTACT: Michael Büchner <m.buechner@dnb.de>\n#INSTITUTION: Deutsche Digitale Bibliothek\n#DESCRIPTION: Personenseiten in der Deutschen Digitalen Bibliothek\n#PERMALINK: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4180\n#TIMESTAMP: 2025-09-23T04:00:00Z\n#UPDATE: monthly"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.deutsche-digitale-bibliothek.de/person/gnd/{ID}\n#MESSAGE: Personenseite in der Deutschen Digitalen Bibliothek\n#RELATION: http://schema.org/sameAs\n#FEED: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/person/all/latest\n#CREATOR: Beagen <https://github.com/mbuechner/beagen>\n#CONTACT: Michael Büchner <m.buechner@dnb.de>\n#INSTITUTION: Deutsche Digitale Bibliothek\n#DESCRIPTION: Personenseiten in der Deutschen Digitalen Bibliothek\n#PERMALINK: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4210\n#TIMESTAMP: 2025-10-31T04:00:00Z\n#UPDATE: monthly"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -150,7 +150,7 @@
     "beacon_description": "Personenseiten im Archivportal-D (> 75.000 Personen, Beispiel: Eberhard im Bart , Ansprechpartner: Michael Büchner )",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/person/archive/latest\" rel=\"nofollow\">Personenseiten im Archivportal-D</a> (&gt; 75.000 Personen, Beispiel: <a class=\"external text\" href=\"https://www.archivportal-d.de/person/gnd/11852853X\" rel=\"nofollow\">Eberhard im Bart</a>, Ansprechpartner: <a href=\"/wiki/Benutzer:Hanshandlampe\" title=\"Benutzer:Hanshandlampe\">Michael Büchner</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.archivportal-d.de/person/gnd/{ID}\n#MESSAGE: Personenseite im Archivportal-D\n#RELATION: http://schema.org/sameAs\n#FEED: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/person/archive/latest\n#CREATOR: Beagen <https://github.com/mbuechner/beagen>\n#CONTACT: Michael Büchner <m.buechner@dnb.de>\n#INSTITUTION: Deutsche Digitale Bibliothek\n#DESCRIPTION: Personenseiten der Kultursparte Archiv der Deutschen Digitalen Bibliothek im Archivportal-D\n#PERMALINK: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4181\n#TIMESTAMP: 2025-09-23T04:00:00Z\n#UPDATE: monthly"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.archivportal-d.de/person/gnd/{ID}\n#MESSAGE: Personenseite im Archivportal-D\n#RELATION: http://schema.org/sameAs\n#FEED: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/person/archive/latest\n#CREATOR: Beagen <https://github.com/mbuechner/beagen>\n#CONTACT: Michael Büchner <m.buechner@dnb.de>\n#INSTITUTION: Deutsche Digitale Bibliothek\n#DESCRIPTION: Personenseiten der Kultursparte Archiv der Deutschen Digitalen Bibliothek im Archivportal-D\n#PERMALINK: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4211\n#TIMESTAMP: 2025-10-31T04:00:00Z\n#UPDATE: monthly"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -190,12 +190,12 @@
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
-    "beacon_url": "https://handschriftencensus.de/beacon/autoren.txt",
+    "beacon_url": "https://handschriftencensus.de/beacon/personen.txt",
     "beacon_name": "Handschriftencensus",
-    "beacon_description": "Handschriftencensus : Anzeige der GND-referenzierten Autoren im Handschriftencensus .",
-    "beacon_raw": "<li><a class=\"external text\" href=\"https://handschriftencensus.de/beacon/autoren.txt\" rel=\"nofollow\">Handschriftencensus</a>: Anzeige der GND-referenzierten Autoren im <a href=\"/wiki/Handschriftencensus\" title=\"Handschriftencensus\">Handschriftencensus</a>.</li>",
+    "beacon_description": "Handschriftencensus : Anzeige der GND-referenzierten Personen im Handschriftencensus .",
+    "beacon_raw": "<li><a class=\"external text\" href=\"https://handschriftencensus.de/beacon/personen.txt\" rel=\"nofollow\">Handschriftencensus</a>: Anzeige der GND-referenzierten Personen im <a href=\"/wiki/Handschriftencensus\" title=\"Handschriftencensus\">Handschriftencensus</a>.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Handschriftencensus\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://www.handschriftencensus.de/beacon/personen/{ID}\n#FEED: http://www.handschriftencensus.de/beacon/personen.txt\n#CONTACT: Redaktion Handschriftencensus <handschriftencensus@uni-marburg.de> http://www.handschriftencensus.de/kontakt\n#MESSAGE: handschriftencensus.de – Eine Bestandsaufnahme der handschriftlichen Überlieferung deutschsprachiger Texte des Mittelalters\n#DESCRIPTION: There are currently 1948 person entries in the HSC database that are referenced to a GND id.\n#INSTITUTION: Academy of Sciences and Literature Mainz / Philipps University of Marburg (Germany)\n#TIMESTAMP: 2025-10-10\n#REVISIT: monthly"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Handschriftencensus\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://handschriftencensus.de/beacon/personen/{ID}\n#FEED: https://handschriftencensus.de/beacon/personen.txt\n#CONTACT: Redaktion Handschriftencensus <handschriftencensus@uni-marburg.de> https://handschriftencensus.de/kontakt\n#MESSAGE: handschriftencensus.de – Eine Bestandsaufnahme der handschriftlichen Überlieferung deutschsprachiger Texte des Mittelalters\n#DESCRIPTION: There are currently 1954 person entries in the HSC database that are referenced to a GND id.\n#INSTITUTION: Academy of Sciences and Literature Mainz / Philipps University of Marburg (Germany)\n#TIMESTAMP: 2025-12-03\n#REVISIT: monthly"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -213,7 +213,7 @@
     "beacon_description": "Konzernarchiv der Georg Fischer AG . Ca. 1200 Personen-Einträge (GND)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://archives.georgfischer.com/api/actors?format=Beacon\" rel=\"nofollow\">Konzernarchiv der Georg Fischer AG</a>. Ca. 1200 Personen-Einträge (GND)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://archives.georgfischer.com/actors/{ID}\n#FEED: https://archives.georgfischer.com/api/actors?format=beacon\n#INSTITUTION: Konzernarchiv der Georg Fischer AG\n#CONTACT: Kränzle & Ritter <anton@k-r.ch>\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#ANNOTATION: http://purl.org/dc/terms/extent\n#TIMESTAMP: 2025-10-10T13:25:21+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://archives.georgfischer.com/actors/{ID}\n#FEED: https://archives.georgfischer.com/api/actors?format=beacon\n#INSTITUTION: Konzernarchiv der Georg Fischer AG\n#CONTACT: Kränzle & Ritter <anton@k-r.ch>\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#ANNOTATION: http://purl.org/dc/terms/extent\n#TIMESTAMP: 2025-12-03T16:52:59+01:00"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -222,7 +222,7 @@
     "beacon_description": "Familienarchiv der Besenval in Musée des Suisses dans le Monde, Archives . Ca. 65 Personen-Einträge (GND)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://besenval.anton.ch/api/actors?format=beacon\" rel=\"nofollow\">Familienarchiv der Besenval in Musée des Suisses dans le Monde, Archives</a>. Ca. 65 Personen-Einträge (GND)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://besenval.anton.ch/actors/{ID}\n#FEED: https://besenval.anton.ch/api/actors?format=beacon\n#INSTITUTION: \n#CONTACT: Kränzle & Ritter <anton@k-r.ch>\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#ANNOTATION: http://purl.org/dc/terms/extent\n#TIMESTAMP: 2025-10-10T13:25:21+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://besenval.anton.ch/actors/{ID}\n#FEED: https://besenval.anton.ch/api/actors?format=beacon\n#INSTITUTION: \n#CONTACT: Kränzle & Ritter <anton@k-r.ch>\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#ANNOTATION: http://purl.org/dc/terms/extent\n#TIMESTAMP: 2025-12-03T16:52:59+01:00"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -231,7 +231,7 @@
     "beacon_description": "Gosteli-Stiftung. Archiv zur Geschichte der schweizerischen Frauenbewegung ca. 4800 Personen-Einträge (GND)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://gosteli.anton.ch/api/actors?format=beacon\" rel=\"nofollow\">Gosteli-Stiftung. Archiv zur Geschichte der schweizerischen Frauenbewegung</a> ca. 4800 Personen-Einträge (GND)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://gosteli.anton.ch/actors/{ID}\n#FEED: https://gosteli.anton.ch/api/actors?format=beacon\n#INSTITUTION: Gosteli-Archiv. Geschichte der schweizerischen Frauenbewegungen\n#CONTACT: Kränzle & Ritter <anton@k-r.ch>\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#ANNOTATION: http://purl.org/dc/terms/extent\n#TIMESTAMP: 2025-10-10T13:25:21+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://gosteli.anton.ch/actors/{ID}\n#FEED: https://gosteli.anton.ch/api/actors?format=beacon\n#INSTITUTION: Gosteli-Archiv. Geschichte der schweizerischen Frauenbewegungen\n#CONTACT: Kränzle & Ritter <anton@k-r.ch>\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#ANNOTATION: http://purl.org/dc/terms/extent\n#TIMESTAMP: 2025-12-03T16:53:00+01:00"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -240,7 +240,7 @@
     "beacon_description": "Forschungsdatenbank so:fie Klassik Stiftung Weimar, ca. 36.800 Personen-Einträge, davon derzeit rund 23.000 GND-referenziert.",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://ores.klassik-stiftung.de/ksw/sofie/beacon.txt\" rel=\"nofollow\">Forschungsdatenbank so:fie</a> Klassik Stiftung Weimar, ca. 36.800 Personen-Einträge, davon derzeit rund 23.000 GND-referenziert.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://ores.klassik-stiftung.de/ords/f?p=900:3:::::GND:{ID}\n#FEED: https://ores.klassik-stiftung.de/ksw/sofie/beacon.txt\n#CONTACT: redaktion_sndb@klassik-stiftung.de\n#INSTITUTION: Klassik Stiftung Weimar\n#DESCRIPTION: Forschungsdatenbank so:fie Personen\n#TIMESTAMP: 2025-06-01"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://ores.klassik-stiftung.de/ords/f?p=900:3:::::GND:{ID}\n#FEED: https://ores.klassik-stiftung.de/ksw/sofie/beacon.txt\n#CONTACT: redaktion_sndb@klassik-stiftung.de\n#INSTITUTION: Klassik Stiftung Weimar\n#DESCRIPTION: Forschungsdatenbank so:fie Personen\n#TIMESTAMP: 2025-10-11"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -248,8 +248,8 @@
     "beacon_name": "Bildkatalog-GND",
     "beacon_description": "Bildkatalog-GND : (Herder-Institut für historische Ostmitteleuropaforschung – Institut der Leibniz-Gemeinschaft (Geografika, Koerperschaften, Personen, Sachbegriffe).",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.herder-institut.de/bildkatalog/beacon/gnd.txt\" rel=\"nofollow\">Bildkatalog-GND</a>: (Herder-Institut für historische Ostmitteleuropaforschung – Institut der Leibniz-Gemeinschaft (Geografika, Koerperschaften, Personen, Sachbegriffe).</li>",
-    "beacon_alive": false,
-    "beacon_header": ""
+    "beacon_alive": true,
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www.herder-institut.de/bildkatalog/gnd/{ID}\n#VERSION: 0.1\n#FEED: https://www.herder-institut.de/bildkatalog/beacon/gnd.txt\n#CONTACT: Bildarchiv <bildarchiv@herder-institut.de>\n#INSTITUTION: Herder-Institut für historische Ostmitteleuropaforschung – Institut der Leibniz-Gemeinschaft\n#NAME: Bildkatalog-GND (Bildarchiv / Herder-Institut)\n#ISIL: DE-2310\n#DESCRIPTION: GND-Entitaeten (Geografika, Koerperschaften, Personen, Sachbegriffe)\n#COUNT: 7006\n#TIMESTAMP: 2025-12-03T15:53:00+00:00"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -257,8 +257,8 @@
     "beacon_name": "Bildkatalog-Wikidata",
     "beacon_description": "Bildkatalog-Wikidata : (Herder-Institut für historische Ostmitteleuropaforschung – Institut der Leibniz-Gemeinschaft (Geografika, Koerperschaften, Personen, Sachbegriffe).",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.herder-institut.de/bildkatalog/beacon/wikidata.txt\" rel=\"nofollow\">Bildkatalog-Wikidata</a>: (Herder-Institut für historische Ostmitteleuropaforschung – Institut der Leibniz-Gemeinschaft (Geografika, Koerperschaften, Personen, Sachbegriffe).</li>",
-    "beacon_alive": false,
-    "beacon_header": ""
+    "beacon_alive": true,
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://www.wikidata.org/wiki/\n#TARGET: https://www.herder-institut.de/bildkatalog/wikidata/{ID}\n#VERSION: 0.1\n#FEED: https://www.herder-institut.de/bildkatalog/beacon/wikidata.txt\n#CONTACT: Bildarchiv <bildarchiv@herder-institut.de>\n#INSTITUTION: Herder-Institut für historische Ostmitteleuropaforschung – Institut der Leibniz-Gemeinschaft\n#NAME: Bildkatalog-Wikidata (Bildarchiv / Herder-Institut)\n#ISIL: DE-2310\n#DESCRIPTION: Wikidata-Entitaeten (Geografika, Koerperschaften, Personen, Sachbegriffe)\n#COUNT: 13386\n#TIMESTAMP: 2025-12-03T15:53:00+00:00"
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -267,7 +267,7 @@
     "beacon_description": "Karl Barth-Archiv . Ca. 500 Personen- und Organisationen (GND)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://kba.karl-barth.ch/api/actors?format=beacon\" rel=\"nofollow\">Karl Barth-Archiv</a>. Ca. 500 Personen- und Organisationen (GND)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://kba.karl-barth.ch/actors/{ID}\n#FEED: https://kba.karl-barth.ch/api/actors?format=beacon\n#INSTITUTION: Karl Barth-Archiv\n#CONTACT: Kränzle & Ritter <anton@k-r.ch>\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#ANNOTATION: http://purl.org/dc/terms/extent\n#TIMESTAMP: 2025-10-10T13:25:22+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://kba.karl-barth.ch/actors/{ID}\n#FEED: https://kba.karl-barth.ch/api/actors?format=beacon\n#INSTITUTION: Karl Barth-Archiv\n#CONTACT: Kränzle & Ritter <anton@k-r.ch>\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#ANNOTATION: http://purl.org/dc/terms/extent\n#TIMESTAMP: 2025-12-03T16:53:00+01:00"
   },
   {
     "provider_type": "Bibliographien",
@@ -321,7 +321,7 @@
     "beacon_description": "Rektoratsreden im 19. und 20. Jahrhundert – Online-Bibliographie (> 1.900 Einträge, z. B. Martin Heidegger )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/rektoratsreden/beacon.php\" rel=\"nofollow\">Rektoratsreden im 19. und 20. Jahrhundert – Online-Bibliographie</a> (&gt; 1.900 Einträge, z. B.  <a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/rektoratsreden/anzeige/index.php?type=rektor&amp;id=rektor&amp;pnd=118547798\" rel=\"nofollow\">Martin Heidegger</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/rektoratsreden/anzeige/index.php?type=rektor&id=rektor&pnd={ID}\n#FEED: http://www.historische-kommission-muenchen-editionen.de/rektoratsreden/beacon.php\n#PREFIX: http://d-nb.info/gnd/\n#CONTACT: matthias.reinert@hk.badw.de\n#MESSAGE: Die Rektoren der Rektoratsreden.\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften.\n#DESCRIPTION: Rektoren, genannt in den Rektoratsreden.\n#DATE: 2025-10-10T11:11:11\n#REVISIT: 2026-04-10T11:11:11"
+    "beacon_header": "#FORMAT: BEACON\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/rektoratsreden/anzeige/index.php?type=rektor&id=rektor&pnd={ID}\n#FEED: http://www.historische-kommission-muenchen-editionen.de/rektoratsreden/beacon.php\n#PREFIX: http://d-nb.info/gnd/\n#CONTACT: matthias.reinert@hk.badw.de\n#MESSAGE: Die Rektoren der Rektoratsreden.\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften.\n#DESCRIPTION: Rektoren, genannt in den Rektoratsreden.\n#DATE: 2025-12-03T11:11:11\n#REVISIT: 2026-06-03T11:11:11"
   },
   {
     "provider_type": "Bibliographien",
@@ -330,7 +330,7 @@
     "beacon_description": "Katalog der studentischen Stammbücher in der Universitätsbibliothek Gießen",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_pndbeacon=x\" rel=\"nofollow\">Katalog der studentischen Stammbücher in der Universitätsbibliothek Gießen</a></li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: PND-BEACON\n#VERSION: 0.1\n#PREFIX: http://d-nb.info/gnd/\n#MESSAGE: {hits} Dokumente\n#TIMESTAMP: 2025-10-10T11:25:25Z\n#ISIL: DE-26\n#INSTITUTION: Universitätsbibliohtek Gießen\n#NAME: Katalog der studentischen Stammbücher in der Universitätsbibliothek Gießen\n#DESCRIPTION: Studentische Stammbücher des 18. Jahrhunderts in der UB Giessen\n#UPDATE: unregelmaessig\n#CONTACT: EDV-Abteilung der UB Giessen <edv-abteilung@bibsys.uni-giessen.de>\n#REVISIT: 2026-01-08T11:25:25Z\n#TARGET: http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:{ID}\n#EXAMPLES: 10022394X | 116144971\n#FEED: http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_pndbeacon=x"
+    "beacon_header": "#FORMAT: PND-BEACON\n#VERSION: 0.1\n#PREFIX: http://d-nb.info/gnd/\n#MESSAGE: {hits} Dokumente\n#TIMESTAMP: 2025-12-03T15:52:59Z\n#ISIL: DE-26\n#INSTITUTION: Universitätsbibliohtek Gießen\n#NAME: Katalog der studentischen Stammbücher in der Universitätsbibliothek Gießen\n#DESCRIPTION: Studentische Stammbücher des 18. Jahrhunderts in der UB Giessen\n#UPDATE: unregelmaessig\n#CONTACT: EDV-Abteilung der UB Giessen <edv-abteilung@bibsys.uni-giessen.de>\n#REVISIT: 2026-03-03T15:52:59Z\n#TARGET: http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:{ID}\n#EXAMPLES: 10022394X | 116144971\n#FEED: http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_pndbeacon=x"
   },
   {
     "provider_type": "Bibliographien",
@@ -339,7 +339,7 @@
     "beacon_description": "Autoren im Repertorium „Geschichtsquellen des deutschen Mittelalters“ (Prototyp)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/beacond/repfont-autoren.php?beacon\" rel=\"nofollow\">Autoren im Repertorium „Geschichtsquellen des deutschen Mittelalters“</a> (Prototyp)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#ALTTARGET: https://www.geschichtsquellen.de/autor/{TARGETID}\t\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/beacond/repfont-autoren.php?pnd={ID}\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacond/repfont-autoren.php?beacon\n#ALTFEED: https://geschichtsquellen.de/api/gnd/person\n#PREFIX: http://d-nb.info/gnd/\n#CONTACT: matthias.reinert@hk.badw.de\n#MESSAGE: Autoren auf www.geschichtsquellen.de (Repertorium «Geschichtsquellen des deutschen Mittelalters» )\n#INSTITUTION: Bayerische Akademie der Wissenschaften\n#DESCRIPTION: GND - ID Auszug: 1485\n#TIMESTAMP: 2021-01-25\n#REVISIT: 2020-10-14"
+    "beacon_header": "#FORMAT: BEACON\n#ALTTARGET: https://www.geschichtsquellen.de/autor/{TARGETID}\t\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/beacond/repfont-autoren.php?pnd={ID}\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacond/repfont-autoren.php?beacon\n#ALTFEED: https://geschichtsquellen.de/api/gnd/person\n#PREFIX: http://d-nb.info/gnd/\n#CONTACT: matthias.reinert@hk.badw.de\n#MESSAGE: Autoren auf www.geschichtsquellen.de (Repertorium «Geschichtsquellen des deutschen Mittelalters» )\n#INSTITUTION: Bayerische Akademie der Wissenschaften\n#DESCRIPTION: GND - ID Auszug: 1489\n#TIMESTAMP: 2021-01-25\n#REVISIT: 2020-10-14"
   },
   {
     "provider_type": "Bibliographien",
@@ -348,7 +348,7 @@
     "beacon_description": "Erwähnte Personen im Repertorium „Geschichtsquellen des deutschen Mittelalters“ (Prototyp)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/beacond/repfont-personen.php?beacon\" rel=\"nofollow\">Erwähnte Personen im Repertorium „Geschichtsquellen des deutschen Mittelalters“</a> (Prototyp)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/beacond/repfont-personen.php?pnd={ID}\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacond/repfont-personen.php?beacon\n#ALTFEED: https://geschichtsquellen.de/api/gnd/person\n#PREFIX: http://d-nb.info/gnd/\n#CONTACT: (Beacon: matthias.reinert@hk.badw.de)\n#MESSAGE: Erwähnte Personen auf www.geschichtsquellen.de (Repertorium «Geschichtsquellen des deutschen Mittelalters» )\n#INSTITUTION: Bayerische Akademie der Wissenschaften\n#DESCRIPTION: GND-ID Auszug: 2639\n#TIMESTAMP: 2023-08-13\n#REVISIT: 2024-08-14"
+    "beacon_header": "#FORMAT: BEACON\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/beacond/repfont-personen.php?pnd={ID}\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacond/repfont-personen.php?beacon\n#ALTFEED: https://geschichtsquellen.de/api/gnd/person\n#PREFIX: http://d-nb.info/gnd/\n#CONTACT: (Beacon: matthias.reinert@hk.badw.de)\n#MESSAGE: Erwähnte Personen auf www.geschichtsquellen.de (Repertorium «Geschichtsquellen des deutschen Mittelalters» )\n#INSTITUTION: Bayerische Akademie der Wissenschaften\n#DESCRIPTION: GND-ID Auszug: 2646\n#TIMESTAMP: 2023-08-13\n#REVISIT: 2024-08-14"
   },
   {
     "provider_type": "Bibliographien",
@@ -375,7 +375,7 @@
     "beacon_description": "RI-OPAC (Onlinekatalog der Regesta Imperii ) und RI-Thesaurus (> 15.200 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.regesta-imperii.de/fileadmin/user_upload/downloads/beacon_ri.txt\" rel=\"nofollow\">RI-OPAC</a> (Onlinekatalog der <a href=\"/wiki/Regesta_Imperii\" title=\"Regesta Imperii\">Regesta Imperii</a>) und <a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/beacond/ri_thesaurus.php?beacon\" rel=\"nofollow\">RI-Thesaurus</a> (&gt; 15.200 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://opac.regesta-imperii.de/lang_de/suche.php?tags={ID}\n#FEED: http://www.regesta-imperii.de/fileadmin/user_upload/downloads/beacon_ri.txt\n#CONTACT: yannick.pultar@adwmainz.de\n#MESSAGE: REGESTA IMPERII RI OPAC GND\n#INSTITUTION: Akademieprojekt Regesta Imperii (Quellen zur Reichsgeschichte) - Akademie der Wissenschaften und der Literatur Mainz \n#DESCRIPTION: Mit GND versehene Einträge im RI OPAC - historische Persönlichkeiten des Mittelalters sowie Autoren von Fachpublikationen\n#DATE: 2023-01-17"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://opac.regesta-imperii.de/lang_de/suche.php?tags={ID}\n#FEED: http://www.regesta-imperii.de/fileadmin/user_upload/downloads/beacon_ri.txt\n#CONTACT: yannick.pultar@adwmainz.de\n#MESSAGE: REGESTA IMPERII RI OPAC GND\n#INSTITUTION: Akademieprojekt Regesta Imperii (Quellen zur Reichsgeschichte) - Akademie der Wissenschaften und der Literatur Mainz \n#DESCRIPTION: Mit GND versehene Einträge im RI OPAC - historische Persönlichkeiten des Mittelalters sowie Autoren von Fachpublikationen\n#DATE: 2023-01-17\n"
   },
   {
     "provider_type": "Bibliographien",
@@ -384,7 +384,7 @@
     "beacon_description": "HeiBIB, Universitätsbibliographie Heidelberg (> 3.000 Personen, im Aufbau)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://katalog.ub.uni-heidelberg.de/beacon_heibib.txt\" rel=\"nofollow\">HeiBIB, Universitätsbibliographie Heidelberg</a> (&gt; 3.000 Personen, im Aufbau)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: http://katalog.ub.uni-heidelberg.de/beacon_heibib.txt\n#TARGET: http://katalog.ub.uni-heidelberg.de/profil/{ID}\n#INSTITUTION: University library of Heidelberg \n#CONTACT: Leonhard Maylein <maylein@ub.uni-heidelberg.de>\n#NAME: UniversitÃ¤tsbibliographie Heidelberg \n#MESSAGE: HeiBIB: UniversitÃ¤tsbibliographie Heidelberg \n#TIMESTAMP: 2025/10/07T06:20:01Z\n#REVISIT: 2025/10/14T06:20:01Z"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: http://katalog.ub.uni-heidelberg.de/beacon_heibib.txt\n#TARGET: http://katalog.ub.uni-heidelberg.de/profil/{ID}\n#INSTITUTION: University library of Heidelberg \n#CONTACT: Leonhard Maylein <maylein@ub.uni-heidelberg.de>\n#NAME: UniversitÃ¤tsbibliographie Heidelberg \n#MESSAGE: HeiBIB: UniversitÃ¤tsbibliographie Heidelberg \n#TIMESTAMP: 2025/12/02T07:20:01Z\n#REVISIT: 2025/12/09T07:20:01Z"
   },
   {
     "provider_type": "Bibliographien",
@@ -410,7 +410,7 @@
     "beacon_name": "Index Theologicus",
     "beacon_description": "Index Theologicus (Internationale Bibliographie für Theologie und Religionswissenschaft Index theologicus ) (> 105.000 Personen)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.ixtheo.de/docs/ixtheo-beacon.txt\" rel=\"nofollow\">Index Theologicus</a> (Internationale Bibliographie für Theologie und Religionswissenschaft <a class=\"mw-redirect\" href=\"/wiki/Index_theologicus\" title=\"Index theologicus\">Index theologicus</a>) (&gt; 105.000 Personen)</li>",
-    "beacon_alive": true,
+    "beacon_alive": false,
     "beacon_header": ""
   },
   {
@@ -429,7 +429,7 @@
     "beacon_description": "Nordrhein-Westfälische Bibliographie (NWBib) (> 150.000 Einträge [Kontakt http://lobid.org/contact ])",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://lobid.org/download/beacons/nwbibContributors.bf\" rel=\"nofollow\">Nordrhein-Westfälische Bibliographie (NWBib)</a> (&gt; 150.000 Einträge [Kontakt <a class=\"external free\" href=\"http://lobid.org/contact\" rel=\"nofollow\">http://lobid.org/contact</a>])</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/{ID}%22\n#FEED: https://lobid.org/download/beacons/nwbibContributors.bf\n#CONTACT: lobid-Team im hbz <lobid-admin at hbz-nrw.de>\n#NAME: Nordrhein-Westfaelische Bibliographie (NWBib)\n#INSTITUTION: Hochschulbibliothekszentrum des Landes Nordrhein-Westfalen (hbz)\n#MESSAGE Literatur dieses Beitragenden in der Nordrhein-Westfaelischen Bibliographie (NWBib)\n#DESCRIPTION: This is an automatically generated BEACON file for all contributors of works catalogued in the Northrhine-Westphalian Bibliography.\n#TIMESTAMP: 2025-09-13\n#REVISIT: 2025-10-13\n#UPDATE: monthly\n#LINK: https://www.w3.org/2000/01/rdf-schema#seeAlso\n#EXAMPLES: 118515470"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/{ID}%22\n#FEED: https://lobid.org/download/beacons/nwbibContributors.bf\n#CONTACT: lobid-Team im hbz <lobid-admin at hbz-nrw.de>\n#NAME: Nordrhein-Westfaelische Bibliographie (NWBib)\n#INSTITUTION: Hochschulbibliothekszentrum des Landes Nordrhein-Westfalen (hbz)\n#MESSAGE Literatur dieses Beitragenden in der Nordrhein-Westfaelischen Bibliographie (NWBib)\n#DESCRIPTION: This is an automatically generated BEACON file for all contributors of works catalogued in the Northrhine-Westphalian Bibliography.\n#TIMESTAMP: 2025-11-21\n#REVISIT: 2025-12-21\n#UPDATE: monthly\n#LINK: https://www.w3.org/2000/01/rdf-schema#seeAlso\n#EXAMPLES: 118515470\n"
   },
   {
     "provider_type": "Bibliographien",
@@ -483,7 +483,7 @@
     "beacon_description": "Personen im Lexikon Westfälischer Autorinnen und Autoren – 1750-1950 (> 2.300 westfälische Autorinnen und Autoren, Kontakt: [2] )",
     "beacon_raw": "<li>Personen im <a class=\"external text\" href=\"https://www.lexikon-westfaelischer-autorinnen-und-autoren.de/beacon.txt\" rel=\"nofollow\">Lexikon Westfälischer Autorinnen und Autoren – 1750-1950</a> (&gt; 2.300 westfälische Autorinnen und Autoren, Kontakt:<a class=\"external autonumber\" href=\"https://www.lexikon-westfaelischer-autorinnen-und-autoren.de\" rel=\"nofollow\">[2]</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://www.lexikon-westfaelischer-autorinnen-und-autoren.de/beacon.txt\n#CONTACT: liko@lwl.org\n#INSTITUTION: LWL-Literaturkommission für Westfalen\n#NAME: Lexikon Westfälischer Autorinnen und Autoren 1750 - 1950\n#DESCRIPTION: Informationen zu über 2.000 westfälischen Schriftstellerinnen und Schriftstellern.\n#TIMESTAMP: 2025-10-10T11:25:48+00:00\n#UPDATE: weekly\n#TARGET: https://www.lexikon-westfaelischer-autorinnen-und-autoren.de/gnd/{ID}"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://www.lexikon-westfaelischer-autorinnen-und-autoren.de/beacon.txt\n#CONTACT: liko@lwl.org\n#INSTITUTION: LWL-Literaturkommission für Westfalen\n#NAME: Lexikon Westfälischer Autorinnen und Autoren 1750 - 1950\n#DESCRIPTION: Informationen zu über 2.000 westfälischen Schriftstellerinnen und Schriftstellern.\n#TIMESTAMP: 2025-12-03T15:53:26+00:00\n#UPDATE: weekly\n#TARGET: https://www.lexikon-westfaelischer-autorinnen-und-autoren.de/gnd/{ID}"
   },
   {
     "provider_type": "Bibliographien",
@@ -510,7 +510,7 @@
     "beacon_description": "Indexeintrag Deutsche Biographie (>600.000 Einträge [2018-09-05])",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.historische-kommission-muenchen-editionen.de/beacon_dtbio_gesamt.txt\" rel=\"nofollow\">Indexeintrag Deutsche Biographie</a> (&gt;600.000 Einträge [2018-09-05])</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/ \n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacon_dtbio_gesamt.txt\n#TARGET: http://www.deutsche-biographie.de/gnd{ID}.html\n#ALTTARGET: http://www.deutsche-biographie.de/{TARGETID}.html\n#MESSAGE: Gesamtverzeichnis aller GND-IDs in der Deutschen Biographie\n#INSTITUTION: Historische Kommission MÃ¼nchen (matthias.reinert@hk.badw.de)\n#DESCRIPTION: Personen und Familien in der Deutschen Biographie \n#TIMESTAMP: 2018-09-05\n#EXAMPLE: 116005009||sfz99"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/ \n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacon_dtbio_gesamt.txt\n#TARGET: http://www.deutsche-biographie.de/gnd{ID}.html\n#ALTTARGET: http://www.deutsche-biographie.de/{TARGETID}.html\n#MESSAGE: Gesamtverzeichnis aller GND-IDs in der Deutschen Biographie\n#INSTITUTION: Historische Kommission MÃ¼nchen (matthias.reinert@hk.badw.de)\n#DESCRIPTION: Personen und Familien in der Deutschen Biographie \n#TIMESTAMP: 2018-09-05\n#EXAMPLE: 116005009||sfz99\n\n\n"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -519,7 +519,7 @@
     "beacon_description": "Allgemeine Deutsche Biographie auf Wikisource (27.200 Einträge zu Personen mit Artikeln oder Registerverweisungen)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://tools.wmflabs.org/persondata/beacon/dewikisource_adb.txt\">Allgemeine Deutsche Biographie auf Wikisource</a> (27.200 Einträge zu Personen mit Artikeln oder Registerverweisungen)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: http://persondata.toolforge.org/redirect/gnd/ws-adb/{ID}\n#FEED: http://persondata.toolforge.org/beacon/dewikisource_adb.txt\n#CONTACT: Christian Thiele <apper@apper.de>\n#INSTITUTION: Allgemeine Deutsche Biographie (Wikisource)\n#TIMESTAMP: 2025-10-10T05:07:05"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: http://persondata.toolforge.org/redirect/gnd/ws-adb/{ID}\n#FEED: http://persondata.toolforge.org/beacon/dewikisource_adb.txt\n#CONTACT: Christian Thiele <apper@apper.de>\n#INSTITUTION: Allgemeine Deutsche Biographie (Wikisource)\n#TIMESTAMP: 2025-12-03T04:54:40"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -528,7 +528,7 @@
     "beacon_description": "Allgemeine Deutsche Biographie (25.782 Einträge [2016-12-01] zu den insgesamt ca. 26.500 ADB-Artikeln)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.historische-kommission-muenchen-editionen.de/beacon_adb.txt\" rel=\"nofollow\">Allgemeine Deutsche Biographie</a> (25.782 Einträge [2016-12-01] zu den insgesamt ca. 26.500 ADB-Artikeln)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON \n#PREFIX: http://d-nb.info/gnd/ \n#TARGET: https://www.deutsche-biographie.de/pnd{ID}.html#adbcontent\n#TARGETPREFIX: https://www.deutsche-biographie.de/{TARGETID}.html \n#FEED: https://www.historische-kommission-muenchen-editionen.de/beacon_adb.txt \n#CONTACT: matthias.reinert@hk.badw.de \n#MESSAGE: Biographien der ADB\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften und Bayerische Staatsbibliothek \n#DESCRIPTION: Deutsche Biographie - Biographien der Allgemeinen Deutschen Biographie (ADB) (hier 25777 EintrÃ¤ge)"
+    "beacon_header": "#FORMAT: BEACON \n#PREFIX: http://d-nb.info/gnd/ \n#TARGET: https://www.deutsche-biographie.de/pnd{ID}.html#adbcontent\n#TARGETPREFIX: https://www.deutsche-biographie.de/{TARGETID}.html \n#FEED: https://www.historische-kommission-muenchen-editionen.de/beacon_adb.txt \n#CONTACT: matthias.reinert@hk.badw.de \n#MESSAGE: Biographien der ADB\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften und Bayerische Staatsbibliothek \n#DESCRIPTION: Deutsche Biographie - Biographien der Allgemeinen Deutschen Biographie (ADB) (hier 25777 EintrÃ¤ge)\n\n#DATE: 2020-07-20\n#REVISIT: 2021-01-16\n"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -537,7 +537,7 @@
     "beacon_description": "Neue Deutsche Biographie (22.217 Einträge [2016-12-01] zu NDB-Artikeln)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.historische-kommission-muenchen-editionen.de/beacon_ndb.txt\" rel=\"nofollow\">Neue Deutsche Biographie</a> (22.217 Einträge [2016-12-01] zu NDB-Artikeln)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON \n#PREFIX: http://d-nb.info/gnd/ \n#TARGET: https://www.deutsche-biographie.de/pnd{ID}.html#ndbcontent\n#TARGETPREFIX: https://www.deutsche-biographie.de/{TARGETID}.html \n#FEED: https://www.historische-kommission-muenchen-editionen.de/beacon_ndb.txt \n#CONTACT: matthias.reinert@hk.badw.de \n#MESSAGE: Biographien der  NDB\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften und Bayerische Staatsbibliothek \n#DESCRIPTION: Deutsche Biographie - Biographien der Neuen Deutschen Biographie (NDB) (hier 23481 EintrÃ¤ge)"
+    "beacon_header": "#FORMAT: BEACON \n#PREFIX: http://d-nb.info/gnd/ \n#TARGET: https://www.deutsche-biographie.de/pnd{ID}.html#ndbcontent\n#TARGETPREFIX: https://www.deutsche-biographie.de/{TARGETID}.html \n#FEED: https://www.historische-kommission-muenchen-editionen.de/beacon_ndb.txt \n#CONTACT: matthias.reinert@hk.badw.de \n#MESSAGE: Biographien der  NDB\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften und Bayerische Staatsbibliothek \n#DESCRIPTION: Deutsche Biographie - Biographien der Neuen Deutschen Biographie (NDB) (hier 23481 EintrÃ¤ge)\n\n#DATE: 2020-07-20\n#REVISIT: 2021-01-16\n"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -546,7 +546,7 @@
     "beacon_description": "ADB/NDB-Register (99.192 Einträge [2017-12-12] über die man auch zu allen ADB- und NDB-Artikeln gelangt)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.historische-kommission-muenchen-editionen.de/beacon_db_register.txt\" rel=\"nofollow\">ADB/NDB-Register</a> (99.192 Einträge [2017-12-12] über die man auch zu allen ADB- und NDB-Artikeln gelangt)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://www.deutsche-biographie.de/pnd{ID}.html#indexcontent\n#TARGETPREFIX: http://www.deutsche-biographie.de/{TARGETID}.html#indexcontent\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacon_db_register.txt\n#CONTACT: matthias.reinert@hk.badw.de\n#MESSAGE: Biographische Informationen zu Personen im Index von NDB, ADB und Register\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften und Bayerische Staatsbibliothek \n#DESCRIPTION: Deutsche Biographie - Biographische Informationen zu Personen im Index von NDB, ADB und Register (hier 102618 EintrÃ¤ge)\n#DATE: 2021-01-04\n#EXAMPLE: 118500651|Adelung, Johann Christoph|sfz239"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://www.deutsche-biographie.de/pnd{ID}.html#indexcontent\n#TARGETPREFIX: http://www.deutsche-biographie.de/{TARGETID}.html#indexcontent\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacon_db_register.txt\n#CONTACT: matthias.reinert@hk.badw.de\n#MESSAGE: Biographische Informationen zu Personen im Index von NDB, ADB und Register\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften und Bayerische Staatsbibliothek \n#DESCRIPTION: Deutsche Biographie - Biographische Informationen zu Personen im Index von NDB, ADB und Register (hier 102618 EintrÃ¤ge)\n#DATE: 2021-01-04\n#EXAMPLE: 118500651|Adelung, Johann Christoph|sfz239\n"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -555,7 +555,7 @@
     "beacon_description": "Akten der Reichskanzlei. Weimarer Republik , Kurzbiographien (> 4.000 Einträge, Beispiel: Harry Graf Keßler )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/beacon_adr.txt\" rel=\"nofollow\">Akten der Reichskanzlei. Weimarer Republik</a>, Kurzbiographien (&gt; 4.000 Einträge, Beispiel: <a class=\"external text\" href=\"http://www.bundesarchiv.de/aktenreichskanzlei/1919-1933/0000/adr/getPPN/118561685/\" rel=\"nofollow\">Harry Graf Keßler</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#TARGET: http://www.bundesarchiv.de/aktenreichskanzlei/1919-1933/0000/adr/getPPN/{ID}/\n#PREFIX: http://d-nb.info/gnd/\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacon_adr.txt\n#CONTACT: matthias.reinert@hk.badw.de\n#MESSAGE: Biogramm in der Online-Version der Edition \"Akten der Reichskanzlei. Weimarer Republik\"\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften und Bundesarchiv \n#DESCRIPTION: Biogramme zu den Personen in der Edition, zusammengestellt 2005-2007 von Albert Thiel und Matthias Reinert\n#DATE: 2010-03-07T11:11:11\n#REVISIT: 2010-08-01T11:11"
+    "beacon_header": "#FORMAT: BEACON\n#TARGET: http://www.bundesarchiv.de/aktenreichskanzlei/1919-1933/0000/adr/getPPN/{ID}/\n#PREFIX: http://d-nb.info/gnd/\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacon_adr.txt\n#CONTACT: matthias.reinert@hk.badw.de\n#MESSAGE: Biogramm in der Online-Version der Edition \"Akten der Reichskanzlei. Weimarer Republik\"\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften und Bundesarchiv \n#DESCRIPTION: Biogramme zu den Personen in der Edition, zusammengestellt 2005-2007 von Albert Thiel und Matthias Reinert\n#DATE: 2010-03-07T11:11:11\n#REVISIT: 2010-08-01T11:11\n"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -563,8 +563,8 @@
     "beacon_name": "Einträge der Architekturdatenbank",
     "beacon_description": "Einträge der Architekturdatenbank archINFORM (> 43.000 Einträge [2024-03-21], Beispiel: Hermann Fehling , verwendet auch GKD - und SWD -Nummern). Es ist auch eine Beacon-Datei für Wikidata/Q (> 130.000 Einträge [2024-03-21]) verfügbar.",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.archinform.net/service/beacon.txt\" rel=\"nofollow\">Einträge der Architekturdatenbank</a> <a class=\"mw-redirect\" href=\"/wiki/ArchINFORM\" title=\"ArchINFORM\">archINFORM</a> (&gt; 43.000 Einträge [2024-03-21], Beispiel: <a class=\"external text\" href=\"https://www.archinform.net/gnd/118532227\" rel=\"nofollow\">Hermann Fehling</a>, verwendet auch <a href=\"/wiki/Gemeinsame_K%C3%B6rperschaftsdatei\" title=\"Gemeinsame Körperschaftsdatei\">GKD</a>- und <a href=\"/wiki/Schlagwortnormdatei\" title=\"Schlagwortnormdatei\">SWD</a>-Nummern). Es ist auch eine Beacon-Datei für <a class=\"external text\" href=\"https://www.archinform.net/service/beacon-q.txt\" rel=\"nofollow\">Wikidata/Q</a> (&gt; 130.000 Einträge [2024-03-21]) verfügbar.</li>",
-    "beacon_alive": false,
-    "beacon_header": ""
+    "beacon_alive": true,
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: http://d-nb.info/gnd/\n#FEED: https://www.archinform.net/service/beacon.txt\n#TARGET: https://www.archinform.net/gnd/{ID}\n#CONTACT: Sascha Hendel <archinf@archinform.de>\n#INSTITUTION: archINFORM\n#ISIL: DE-2520\n#DESCRIPTION: Entries at the archINFORM Architecture Database (persons, bodies, buildings & projects, keywords, places)\n#MESSAGE: Entry at archINFORM Architecture Database\n#TIMESTAMP: Mon, 01 Dec 2025 17:52:00 +0000\n#COUNT: 46740"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -582,7 +582,7 @@
     "beacon_description": "BBLD - Baltisches biografisches Lexikon digital (13.601 Einträge [2022-07-26], Beispiel: Wilhelm Ostwald )",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://bbld.de/beacon.gnd.txt\" rel=\"nofollow\">BBLD - Baltisches biografisches Lexikon digital</a> (13.601 Einträge [2022-07-26], Beispiel: <a class=\"external text\" href=\"https://bbld.de/GND11859057X\" rel=\"nofollow\">Wilhelm Ostwald</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: BBLD - Baltisches biografisches Lexikon digital\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://bbld.de/GND\n#FEED: https://bbld.de/beacon.gnd.txt\n#CONTACT:\n#MESSAGE: GND-based BBLD ID - Entry or GND-Redirect : BBLD - Baltisches biografisches Lexikon digital\n#DESCRIPTION:\n#INSTITUTION: Baltische Historische Kommission\n#TIMESTAMP: 2025-10-10T11:25:23.502983+00:00\n#REVISIT:\n#REMARK:\n#EXAMPLE: https://bbld.de/GND111085845 - redirect to https://bbld.de/0000000116564490\n#EXAMPLE: https://bbld.de/GND1193756588 - return result html page\n#QUANTITY: 13858"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: BBLD - Baltisches biografisches Lexikon digital\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://bbld.de/GND\n#FEED: https://bbld.de/beacon.gnd.txt\n#CONTACT:\n#MESSAGE: GND-based BBLD ID - Entry or GND-Redirect : BBLD - Baltisches biografisches Lexikon digital\n#DESCRIPTION:\n#INSTITUTION: Baltische Historische Kommission\n#TIMESTAMP: 2025-12-03T15:53:02.059051+00:00\n#REVISIT:\n#REMARK:\n#EXAMPLE: https://bbld.de/GND111085845 - redirect to https://bbld.de/0000000116564490\n#EXAMPLE: https://bbld.de/GND1193756588 - return result html page\n#QUANTITY: 13859"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -591,7 +591,7 @@
     "beacon_description": "Bayerisches Musiker-Lexikon Online (BMLO) (> 25.000 Personen, Beispiel: Wolfgang Jacobi )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.bmlo.lmu.de/beacon/\" rel=\"nofollow\">Bayerisches Musiker-Lexikon Online (BMLO)</a> (&gt; 25.000 Personen, Beispiel: <a class=\"external text\" href=\"http://www.bmlo.lmu.de/Q/GND=119220377\" rel=\"nofollow\">Wolfgang Jacobi</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://www.bmlo.lmu.de/beacon/\n#TARGET: https://bmlo.de/Q/GND={ID}\n#CONTACT: Prof. Dr. Josef Focht <focht@lrz.uni-muenchen.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München - Musikwissenschaft - Bayerisches Musiker-Lexikon Online\n#NAME: Bayerisches Musiker-Lexikon Online (BMLO)\n#ISIL: DE-M512\n#TIMESTAMP: 2025-10-10T13:25:23+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://www.bmlo.lmu.de/beacon/\n#TARGET: https://bmlo.de/Q/GND={ID}\n#CONTACT: Prof. Dr. Josef Focht <focht@lrz.uni-muenchen.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München - Musikwissenschaft - Bayerisches Musiker-Lexikon Online\n#NAME: Bayerisches Musiker-Lexikon Online (BMLO)\n#ISIL: DE-M512\n#TIMESTAMP: 2025-12-03T16:53:02+01:00"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -609,7 +609,7 @@
     "beacon_description": "Digitales Personenregister der Germania Sacra (> 75.000 Einträge zu Personen des Mittelalters und der Frühen Neuzeit)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://personendatenbank.germania-sacra.de/beacon.txt\" rel=\"nofollow\">Digitales Personenregister der Germania Sacra</a> (&gt; 75.000 Einträge zu Personen des Mittelalters und der Frühen Neuzeit)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://personendatenbank.germania-sacra.de/index/gnd/{ID}\n#FEED: https://personendatenbank.germania-sacra.de/beacon.txt\n#NAME: Germania Sacra Personendatenbank\n#DESCRIPTION: \n#INSTITUTION: Germania Sacra, Niedersaechsische Akademie der Wissenschaften zu Goettingen\n#CONTACT: baerbel.kroeger@adwgoe.de\n#TIMESTAMP:2025-10-10T10:37:34+0200"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://personendatenbank.germania-sacra.de/index/gnd/{ID}\n#FEED: https://personendatenbank.germania-sacra.de/beacon.txt\n#NAME: Germania Sacra Personendatenbank\n#DESCRIPTION: \n#INSTITUTION: Germania Sacra, Niedersaechsische Akademie der Wissenschaften zu Goettingen\n#CONTACT: baerbel.kroeger@adwgoe.de\n#TIMESTAMP:2025-12-02T20:24:39+0100"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -618,7 +618,7 @@
     "beacon_description": "Hessische Biografie im Landesgeschichtliches Informationssystem Hessen (LAGIS) (> 20.000 Einträge, z. B. Konrad Duden )",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.lagis-hessen.de/gnd.txt\" rel=\"nofollow\">Hessische Biografie</a> im Landesgeschichtliches Informationssystem Hessen (LAGIS) (&gt; 20.000 Einträge, z. B. <a class=\"external text\" href=\"https://www.lagis-hessen.de/pnd/118527754\" rel=\"nofollow\">Konrad Duden</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.lagis-hessen.de/pnd/{ID}\n#VERSION: 0.1\n#FEED: https://www.lagis-hessen.de/gnd.txt\n#CONTACT: Stefan Aumann <stefan.aumann@uni-marburg.de>\n#INSTITUTION: Hessisches Institut fuer Landesgeschichte (HIL)\n#NAME: Hessische Biografie\n#TIMESTAMP: 2025-10-10T02:53:03+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.lagis-hessen.de/pnd/{ID}\n#VERSION: 0.1\n#FEED: https://www.lagis-hessen.de/gnd.txt\n#CONTACT: Stefan Aumann <stefan.aumann@uni-marburg.de>\n#INSTITUTION: Hessisches Institut fuer Landesgeschichte (HIL)\n#NAME: Hessische Biografie\n#TIMESTAMP: 2025-12-03T02:53:02+01:00\n"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -627,7 +627,7 @@
     "beacon_description": "Biografische Sammelwerke der Kommission für geschichtliche Landeskunde in Baden-Württemberg (In LEO-BW enthaltene Teile)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.leo-bw.de/leo-services/beacon/PERSON/kgl_biographien\" rel=\"nofollow\">Biografische Sammelwerke der Kommission für geschichtliche Landeskunde in Baden-Württemberg</a> (In LEO-BW enthaltene Teile)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Badische Biographien NF Bde. 1-6, Baden-Württembergische Biographien Bde. 1-4, Württembergische Biographien Bd. 1-2\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/kgl_biographien/{ID}/biografie\n#CONTACT: LEO-BW-Admin <info@leo-bw.de>\n#MESSAGE: LEO-BW - Landeskundliches Informationssystem Baden-Württemberg\n#DESCRIPTION: In LEO-BW enthaltene Teile der biografischen Sammelwerke der Kommission für geschichtliche Landeskunde in Baden-Württemberg\n#INSTITUTION: Landesarchiv Baden-Württemberg//Kommission für geschichtliche Landeskunde in Baden-Württemberg\n#TIMESTAMP: 2025-10-10"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Badische Biographien NF Bde. 1-6, Baden-Württembergische Biographien Bde. 1-4, Württembergische Biographien Bd. 1-2\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/kgl_biographien/{ID}/biografie\n#CONTACT: LEO-BW-Admin <info@leo-bw.de>\n#MESSAGE: LEO-BW - Landeskundliches Informationssystem Baden-Württemberg\n#DESCRIPTION: In LEO-BW enthaltene Teile der biografischen Sammelwerke der Kommission für geschichtliche Landeskunde in Baden-Württemberg\n#INSTITUTION: Landesarchiv Baden-Württemberg//Kommission für geschichtliche Landeskunde in Baden-Württemberg\n#TIMESTAMP: 2025-12-03"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -635,8 +635,8 @@
     "beacon_name": "MUGI Musik und Gender im Internet",
     "beacon_description": "MUGI Musik und Gender im Internet (Hochschule für Musik und Theater Hamburg, ca. 300 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://mugi.hfmt-hamburg.de/pnd\" rel=\"nofollow\">MUGI Musik und Gender im Internet</a> (Hochschule für Musik und Theater Hamburg, ca. 300 Einträge)</li>",
-    "beacon_alive": false,
-    "beacon_header": ""
+    "beacon_alive": true,
+    "beacon_header": "#FORMAT: PND-BEACON\n#VERSION: 0.2\n#FEED: https://mugi.hfmt-hamburg.de/pnd\n#PREFIX: http://d-nb.info/gnd/\n#NAME: MUGI (Musik und Gender im Internet)\n#DESCRIPTION: Eintrag bei MUGI (Musik und Gender im Internet)\n#CONTACT: MUGI Redaktion <mugi@hfmt-hamburg.de>\n#INSTITUTION: Hochschule für Musik und Theater Hamburg\n#MESSAGE: Eintrag bei MUGI (Musik und Gender im Internet)\n#UPDATE: will be rebuilt on every request\n#TIMESTAMP: 2025-12-03T15:53:03Z\n#REVISIT: 2025-12-10T15:53:03Z"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -663,7 +663,7 @@
     "beacon_description": "Biographisches Lexikon des Kaiserthums Österreich (BLKÖ) von Constantin von Wurzbach auf Wikisource (das Wikisource-Projekt ist langfristig im Aufbau und enthält erst einige Bände des Lexikons) (> 3.800 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://tools.wmflabs.org/persondata/beacon/dewikisource_blkoe.txt\">Biographisches Lexikon des Kaiserthums Österreich</a> (BLKÖ) von Constantin von Wurzbach auf Wikisource (das Wikisource-Projekt ist langfristig im Aufbau und enthält erst einige Bände des Lexikons) (&gt; 3.800 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: https://persondata.toolforge.org/redirect/gnd/ws-blkoe/{ID}\n#FEED: https://persondata.toolforge.org/beacon/dewikisource_blkoe.txt\n#CONTACT: Christian Thiele <apper@apper.de>\n#INSTITUTION: Biographisches Lexikon des Kaiserthums Oesterreich (Wikisource)\n#TIMESTAMP: 2025-10-10T05:07:04"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: https://persondata.toolforge.org/redirect/gnd/ws-blkoe/{ID}\n#FEED: https://persondata.toolforge.org/beacon/dewikisource_blkoe.txt\n#CONTACT: Christian Thiele <apper@apper.de>\n#INSTITUTION: Biographisches Lexikon des Kaiserthums Oesterreich (Wikisource)\n#TIMESTAMP: 2025-12-03T04:54:39"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -672,7 +672,7 @@
     "beacon_description": "Rheinland-Pfälzische Personendatenbank (> 10.000 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://rppd.lobid.org/beacon.txt\" rel=\"nofollow\">Rheinland-Pfälzische Personendatenbank</a> (&gt; 10.000 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://www.rppd-rlp.de/{ID}\n#CONTACT: lobid-admin <lobid-admin@hbz-nrw.de>\n#INSTITUTION: Landesbibliothekszentrum Rheinland-Pfalz (LBZ), Hochschulbibliothekszentrum des Landes Nordrhein-Westfalen (hbz)\n#VERSION: 0.1\n#NAME: RPPD: Rheinland-Pfälzische Personendatenbank\n#MESSAGE: Kurzbiographien zu Personen, die dem Gebiet des heutigen Rheinland-Pfalz zugerechnet werden\n#UPDATE: daily\n#FEED: https://rppd.lobid.org/beacon.txt\n#TIMESTAMP: 20251010_132528"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://www.rppd-rlp.de/{ID}\n#CONTACT: lobid-admin <lobid-admin@hbz-nrw.de>\n#INSTITUTION: Landesbibliothekszentrum Rheinland-Pfalz (LBZ), Hochschulbibliothekszentrum des Landes Nordrhein-Westfalen (hbz)\n#VERSION: 0.1\n#NAME: RPPD: Rheinland-Pfälzische Personendatenbank\n#MESSAGE: Kurzbiographien zu Personen, die dem Gebiet des heutigen Rheinland-Pfalz zugerechnet werden\n#UPDATE: daily\n#FEED: https://rppd.lobid.org/beacon.txt\n#TIMESTAMP: 20251203_093622"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -681,7 +681,7 @@
     "beacon_description": "Sächsische Biografie (>12.600 Einträge, z. B. Heinrich von Abendroth )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://saebi.isgv.de/gnd.txt\" rel=\"nofollow\">Sächsische Biografie</a> (&gt;12.600 Einträge, z. B. <a class=\"external text\" href=\"http://saebi.isgv.de/gnd/116239727\" rel=\"nofollow\">Heinrich von Abendroth</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#CONTACT: M.Schmidt@isgv.de / Michael Schmidt\n#FEED: http://saebi.isgv.de/gnd.txt\n#FORMAT: BEACON\n#INSTITUTION: Sächsische Biografie\n#TARGET: http://saebi.isgv.de/gnd/{ID}\n#TIMESTAMP: 1760095524\n#VERSION: 0.1\n#COUNT: 12564"
+    "beacon_header": "#CONTACT: M.Schmidt@isgv.de / Michael Schmidt\n#FEED: http://saebi.isgv.de/gnd.txt\n#FORMAT: BEACON\n#INSTITUTION: Sächsische Biografie\n#TARGET: http://saebi.isgv.de/gnd/{ID}\n#TIMESTAMP: 1764777183\n#VERSION: 0.1\n#COUNT: 12568"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -699,7 +699,7 @@
     "beacon_description": "Wikipedia-Artikel (> 275.000 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://tools.wmflabs.org/persondata/beacon/dewiki.txt\">Wikipedia-Artikel</a> (&gt; 275.000 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: http://persondata.toolforge.org/redirect/gnd/de/{ID}\n#FEED: http://persondata.toolforge.org/beacon/dewiki.txt\n#CONTACT: Christian Thiele <apper@apper.de>\n#INSTITUTION: Deutschsprachige Wikipedia\n#DESCRIPTION: Wikipedia-Personenartikel\n#TIMESTAMP: 2025-10-10T05:06:46"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: http://persondata.toolforge.org/redirect/gnd/de/{ID}\n#FEED: http://persondata.toolforge.org/beacon/dewiki.txt\n#CONTACT: Christian Thiele <apper@apper.de>\n#INSTITUTION: Deutschsprachige Wikipedia\n#DESCRIPTION: Wikipedia-Personenartikel\n#TIMESTAMP: 2025-12-03T04:54:21"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -780,7 +780,7 @@
     "beacon_description": "Kaiser und Höfe (KH) , Personendatenbank der Höflinge der österreichischen Habsburger der kaiserlichen Linie sowie der Nebenlinien des 16. und 17. Jahrhunderts (> 5.000 Personen, Beispiel: Ferdinand Ernst Graf von Waldstein )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://kaiserhof.geschichte.lmu.de/beacon/\" rel=\"nofollow\">Kaiser und Höfe (KH)</a>, Personendatenbank der Höflinge der österreichischen Habsburger der kaiserlichen Linie sowie der Nebenlinien des 16. und 17. Jahrhunderts (&gt; 5.000 Personen, Beispiel: <a class=\"external text\" href=\"http://kaiserhof.geschichte.lmu.de/Q/GND=1018762582\" rel=\"nofollow\">Ferdinand Ernst Graf von Waldstein</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://kaiserhof.geschichte.lmu.de/beacon/\n#TARGET: https://kaiserhof.geschichte.lmu.de/Q/GND={ID}\n#CONTACT: Prof. Dr. Mark Hengerer <hengerer@lmu.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München - Historisches Seminar - Frühe Neuzeit\n#NAME: Kaiser und Höfe (KH)\n#DESCRIPTION: Personendatenbank der Höflinge der österreichischen Habsburger der kaiserlichen Linie sowie der Nebenlinien des 16. und 17. Jahrhunderts\n#ISIL: DE-2335\n#TIMESTAMP: 2025-10-10T13:25:25+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://kaiserhof.geschichte.lmu.de/beacon/\n#TARGET: https://kaiserhof.geschichte.lmu.de/Q/GND={ID}\n#CONTACT: Prof. Dr. Mark Hengerer <hengerer@lmu.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München - Historisches Seminar - Frühe Neuzeit\n#NAME: Kaiser und Höfe (KH)\n#DESCRIPTION: Personendatenbank der Höflinge der österreichischen Habsburger der kaiserlichen Linie sowie der Nebenlinien des 16. und 17. Jahrhunderts\n#ISIL: DE-2335\n#TIMESTAMP: 2025-12-03T16:53:04+01:00"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -788,7 +788,7 @@
     "beacon_name": "Abgeordnete des Bayerischen Parlaments seit 1819",
     "beacon_description": "Abgeordnete des Bayerischen Parlaments seit 1819 , Datenbank zur Entwicklungsgeschichte des Bayerischen Parlaments mit Biogrammen von über 4.500 Abgeordneten sowie Informationen zu allen Landtagsperioden und zur Gesetzgebungstätigkeit ( Geschichte des Bayerischen Parlaments seit 1819 )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.hdbg.de/parlament/gnd/BEACON-GND-HDBG.txt\" rel=\"nofollow\">Abgeordnete des Bayerischen Parlaments seit 1819</a>, Datenbank zur Entwicklungsgeschichte des Bayerischen Parlaments mit Biogrammen von über 4.500 Abgeordneten sowie Informationen zu allen Landtagsperioden und zur Gesetzgebungstätigkeit (<a class=\"external text\" href=\"http://www.hdbg.de/parlament/content/index.html\" rel=\"nofollow\">Geschichte des Bayerischen Parlaments seit 1819</a>)</li>",
-    "beacon_alive": false,
+    "beacon_alive": true,
     "beacon_header": ""
   },
   {
@@ -816,7 +816,7 @@
     "beacon_description": "Biographien von Frankfurter Persönlichkeiten im Frankfurter Personenlexikon , (> 300 Einträge, im Aufbau, monatlich wachsend)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://frankfurter-personenlexikon.de/beacon_fpl.txt\" rel=\"nofollow\">Biographien von Frankfurter Persönlichkeiten im Frankfurter Personenlexikon</a>, (&gt; 300 Einträge, im Aufbau, monatlich wachsend)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://frankfurter-personenlexikon.de/beacon/beacon.php?{ID}\n#FEED: https://frankfurter-personenlexikon.de/beacon_fpl.txt\n#CONTACT: info@frankfurter-personenlexikon.de\n#MESSAGE: Biographien im Frankfurter Personenlexikon\n#INSTITUTION: Frankfurter Buergerstiftung im Holzhausenschloesschen\n#DESCRIPTION: Frankfurter Personenlexikon - Die Frankfurter Biographie laesst die handelnden Personen als bewegende Kraefte der Frankfurter Geschichte lebendig werden\n#DATE: 2025-09-10\n#REVISIT: 2025-10-10"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://frankfurter-personenlexikon.de/beacon/beacon.php?{ID}\n#FEED: https://frankfurter-personenlexikon.de/beacon_fpl.txt\n#CONTACT: info@frankfurter-personenlexikon.de\n#MESSAGE: Biographien im Frankfurter Personenlexikon\n#INSTITUTION: Frankfurter Buergerstiftung im Holzhausenschloesschen\n#DESCRIPTION: Frankfurter Personenlexikon - Die Frankfurter Biographie laesst die handelnden Personen als bewegende Kraefte der Frankfurter Geschichte lebendig werden\n#DATE: 2025-11-24\n#REVISIT: 2025-12-24"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -825,7 +825,7 @@
     "beacon_description": "Dokumentation  Ärztinnen im Kaiserreich (derzeit etwa 380 PND-Zuordnungen der ca. 1000 vorhandenen Kurzbiografien , meist mit umfangreicher Quellen- und Literaturangabe.",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://geschichte.charite.de/aeik/beacon.txt\" rel=\"nofollow\">Dokumentation  Ärztinnen im Kaiserreich</a> (derzeit etwa 380 PND-Zuordnungen der ca. 1000 vorhandenen <a class=\"external text\" href=\"http://geschichte.charite.de/aeik/\" rel=\"nofollow\">Kurzbiografien</a>, meist mit umfangreicher Quellen- und Literaturangabe.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON"
+    "beacon_header": "#FORMAT: BEACON\n\n#VERSION: 0.1\n\n#PREFIX: http://d-nb.info/gnd/\n\n#TARGET: http://geschichte.charite.de/aeik/gnd.php?&GND={ID}\n\n\n#FEED: http://geschichte.charite.de/aeik/beacon.txt\n\n#NAME: Ãrztinnen im Kaiserreich\n\n#DESCRIPTION: \n\n#INSTITUTION: Institut fÃ¼r Geschichte der Medizin, Berlin\n\n#CONTACT: vera.seehaus@charite.de\n#TIMESTAMP:2019-05-16T18:22:50+02:00"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -834,7 +834,7 @@
     "beacon_description": "Dokumentation  Verfolgte Ärztinnen und Ärzte des Berliner Städtischen Gesundheitswesens (1933-1945) (derzeit etwa 190 PND-Zuordnungen der ca. 450 vorhandenen Kurzbiografien .",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://geschichte.charite.de/verfolgte-aerzte/beacon.txt\" rel=\"nofollow\">Dokumentation  Verfolgte Ärztinnen und Ärzte des Berliner Städtischen Gesundheitswesens (1933-1945)</a> (derzeit etwa 190 PND-Zuordnungen der ca. 450 vorhandenen <a class=\"external text\" href=\"http://geschichte.charite.de/verfolgte-aerzte/\" rel=\"nofollow\">Kurzbiografien</a>.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON"
+    "beacon_header": "#FORMAT: BEACON\n\n#VERSION: 0.1\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://geschichte.charite.de/verfolgte-aerzte/gnd.php?&GND={ID}\n#FEED: http://geschichte.charite.de/verfolgte-aerzte/beacon.txt\n#NAME: Verfolgte Aerztinnen und Aerzte des Berliner Staedtischen Gesundheitswesens (1933-1945)\n#DESCRIPTION:\n#INSTITUTION: Institut fuer Geschichte der Medizin und Ethik in der Medizin, Berlin\n#CONTACT: vera.seehausen@charite.de\n#TIMESTAMP:2017-09-07T16:48:20+02:00"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -843,7 +843,7 @@
     "beacon_description": "Biographisches Lexikon der Münzmeister, Wardeine, Stempelschneider und Medailleure (MMLO) (> 2000 Einträge, Beispiel: Daniel Ayrer )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://mmlo.de/beacon/\" rel=\"nofollow\">Biographisches Lexikon der Münzmeister, Wardeine, Stempelschneider und Medailleure (MMLO)</a> (&gt; 2000 Einträge, Beispiel: <a class=\"external text\" href=\"http://mmlo.de/Q/GND=1188992473\" rel=\"nofollow\">Daniel Ayrer</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://mmlo.de/beacon/\n#TARGET: https://mmlo.de/Q/GND={ID}\n#CONTACT: Dr. Gerhard Schön <schoen@uni-muenchen.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München - Historisches Seminar - Geschichte der Frühen Neuzeit\n#NAME: Biographisches Lexikon der Münzmeister und Wardeine, Stempelschneider und Medailleure (MMLO)\n#TIMESTAMP: 2025-10-10T13:25:25+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://mmlo.de/beacon/\n#TARGET: https://mmlo.de/Q/GND={ID}\n#CONTACT: Dr. Gerhard Schön <schoen@uni-muenchen.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München - Historisches Seminar - Geschichte der Frühen Neuzeit\n#NAME: Biographisches Lexikon der Münzmeister und Wardeine, Stempelschneider und Medailleure (MMLO)\n#TIMESTAMP: 2025-12-03T16:53:04+01:00"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -861,7 +861,7 @@
     "beacon_description": "Franckesche Stiftungen zu Halle (> 5.500 Personenartikel, z.B. Heinrich Keil )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.francke-halle.de/beacon/beacon.txt\" rel=\"nofollow\">Franckesche Stiftungen zu Halle</a> (&gt; 5.500 Personenartikel, z.B. <a class=\"external text\" href=\"http://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&amp;dm=Archiv&amp;listex=GND%20&amp;zeig=https://d-nb.info/gnd/116094184\" rel=\"nofollow\">Heinrich Keil</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd\n#TARGET: https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/{ID}\n#VERSION: 0.1\n#TIMESTAMP: Wed, 03 Jul 2024 12:12:18 GMT\n#CONTACT: Juergen Groeschl <groeschl@francke-halle.de>\n#INSTITUTION: Franckesche Stiftungen zu Halle\n#NAME: Bio-bibliographisches Register zum Archiv der Franckeschen Stiftungen\n#FEED: https://francke-halle.de/beacon/beacon.txt\n#UPDATE: yearly"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd\n#TARGET: https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/{ID}\n#VERSION: 0.1\n#TIMESTAMP: Wed, 03 Jul 2024 12:12:18 GMT\n#CONTACT: Juergen Groeschl <groeschl@francke-halle.de>\n#INSTITUTION: Franckesche Stiftungen zu Halle\n#NAME: Bio-bibliographisches Register zum Archiv der Franckeschen Stiftungen\n#FEED: https://francke-halle.de/beacon/beacon.txt\n#UPDATE: yearly\n"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -888,7 +888,7 @@
     "beacon_description": "Historische Personen aus dem Gebiet des heutigen Rheinland-Pfalz (Projekt \"www.regionalgeschichte.net\", derzeit 230 Einträge, z.B. Carl Johann Brilmayer ).",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.regionalgeschichte.net/beacons/persons.txt\" rel=\"nofollow\">Historische Personen aus dem Gebiet des heutigen Rheinland-Pfalz</a> (Projekt \"www.regionalgeschichte.net\", derzeit 230 Einträge, z.B. <a class=\"external text\" href=\"https://www.regionalgeschichte.net/index.php?id=4150\" rel=\"nofollow\">Carl Johann Brilmayer</a>).</li>",
     "beacon_alive": true,
-    "beacon_header": "#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www.regionalgeschichte.net/link/gnd/{ID}\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#DESCRIPTION: GND identifiers in the project regionalgeschichte.net (biographies)\n#CREATOR: Maximilian Wegner <mawegner@uni-mainz.de>, Simeon Guthier <guthier@uni-mainz.de>\n#CONTACT: Maximilian Wegner, Victor Westrich <regionet@uni-mainz.de>\n#FEED:https://www.regionalgeschichte.net/beacons/persons.txt\n#UPDATE: daily, last update: 2025/10/09\n#INSTITUTION: Institut fuer Geschichtliche Landeskunde an der Universitaet Mainz e.V."
+    "beacon_header": "#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www.regionalgeschichte.net/link/gnd/{ID}\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#DESCRIPTION: GND identifiers in the project regionalgeschichte.net (biographies)\n#CREATOR: Maximilian Wegner <mawegner@uni-mainz.de>, Simeon Guthier <guthier@uni-mainz.de>\n#CONTACT: Maximilian Wegner, Victor Westrich <regionet@uni-mainz.de>\n#FEED:https://www.regionalgeschichte.net/beacons/persons.txt\n#UPDATE: daily, last update: 2025/12/02\n#INSTITUTION: Institut fuer Geschichtliche Landeskunde an der Universitaet Mainz e.V."
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -897,7 +897,7 @@
     "beacon_description": "German Refugee Rabbis in the United States of America , Deutsche Rabbiner im amerikanischen Exil 1933–1990 (im Aufbau, Beispiel: Jacob Wiener )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://mira.geschichte.lmu.de/beacon/\" rel=\"nofollow\">German Refugee Rabbis in the United States of America</a>, Deutsche Rabbiner im amerikanischen Exil 1933–1990 (im Aufbau, Beispiel: <a class=\"external text\" href=\"http://mira.geschichte.lmu.de/Q/GND=1169046584\" rel=\"nofollow\">Jacob Wiener</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://mira.geschichte.lmu.de/beacon/\n#TARGET: https://mira.geschichte.lmu.de/Q/GND={ID}\n#CONTACT: Prof. Dr. Cornelia Wilhelm <cornelia.wilhelm@lrz.uni-muenchen.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München\n#NAME: German Refugee Rabbis in the United States of America (MIRA)\n#TIMESTAMP: 2025-10-10T13:25:25+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://mira.geschichte.lmu.de/beacon/\n#TARGET: https://mira.geschichte.lmu.de/Q/GND={ID}\n#CONTACT: Prof. Dr. Cornelia Wilhelm <cornelia.wilhelm@lrz.uni-muenchen.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München\n#NAME: German Refugee Rabbis in the United States of America (MIRA)\n#TIMESTAMP: 2025-12-03T16:53:04+01:00"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -915,7 +915,7 @@
     "beacon_description": "Mitglieder- und Mitarbeiterdatenbank der Sächsischen Akademie der Wissenschaften zu Leipzig",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.saw-leipzig.de/beacon.txt\" rel=\"nofollow\">Mitglieder- und Mitarbeiterdatenbank</a> der <a class=\"mw-redirect\" href=\"/wiki/S%C3%A4chsische_Akademie_der_Wissenschaften_zu_Leipzig\" title=\"Sächsische Akademie der Wissenschaften zu Leipzig\">Sächsischen Akademie der Wissenschaften zu Leipzig</a></li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#LINK: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www.saw-leipzig.de/resolvegnd/{ID}\n#FEED: https://www.saw-leipzig.de/beacon.txt\n#CONTACT: Uwe Kretschmer <kretschmer@saw-leipzig.de>\n#INSTITUTION: Sächsische Akademie der Wissenschaften zu Leipzig\n#MESSAGE: Mitglieder- und Mitarbeiterdatenbank der Sächsischen Akademie der Wissenschaften zu Leipzig\n#TIMESTAMP: 2025-10-10T13:25:25+02:00\n#UPDATE: always"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#LINK: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www.saw-leipzig.de/resolvegnd/{ID}\n#FEED: https://www.saw-leipzig.de/beacon.txt\n#CONTACT: Uwe Kretschmer <kretschmer@saw-leipzig.de>\n#INSTITUTION: Sächsische Akademie der Wissenschaften zu Leipzig\n#MESSAGE: Mitglieder- und Mitarbeiterdatenbank der Sächsischen Akademie der Wissenschaften zu Leipzig\n#TIMESTAMP: 2025-12-03T16:53:05+01:00\n#UPDATE: always"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -933,7 +933,7 @@
     "beacon_description": "Wissensaggregator Mittelalter und Frühe Neuzeit, Bischöfe des Alten Reiches (ca. 5.000 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://wiag-vocab.adw-goe.de/beacon.txt\" rel=\"nofollow\">Wissensaggregator Mittelalter und Frühe Neuzeit, Bischöfe des Alten Reiches</a> (ca. 5.000 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://wiag-vocab.adw-goe.de/gnd/{ID}\n#FEED: https://wiag-vocab.adw-goe.de/beacon.txt\n#NAME: Wissensaggregator Mittelalter und Frühe Neuzeit\n#DESCRIPTION: \n#INSTITUTION: Germania Sacra, Akademie der Wissenschaften zu Goettingen\n#CONTACT: bkroege@gwdg.de\n#TIMESTAMP: 2025-10-10T13:25:27+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://wiag-vocab.adw-goe.de/gnd/{ID}\n#FEED: https://wiag-vocab.adw-goe.de/beacon.txt\n#NAME: Wissensaggregator Mittelalter und Frühe Neuzeit\n#DESCRIPTION: \n#INSTITUTION: Germania Sacra, Akademie der Wissenschaften zu Goettingen\n#CONTACT: bkroege@gwdg.de\n#TIMESTAMP: 2025-12-03T16:53:06+01:00"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -951,7 +951,7 @@
     "beacon_description": "Homburger Kur- und Badelisten 1834-1918 (> 14.500 Nachweise zu rund 5.400 Personen, z.B. Seine Hoheit der Sultan von Johore )",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.lagis-hessen.de/kurlisten_homburg.txt\" rel=\"nofollow\">Homburger Kur- und Badelisten 1834-1918</a> (&gt; 14.500 Nachweise zu rund 5.400 Personen, z.B. <a class=\"external text\" href=\"https://www.lagis-hessen.de/de/purl/resolve/subject/klhg/id/328040\" rel=\"nofollow\">Seine Hoheit der Sultan von Johore</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.lagis-hessen.de/de/klhg/xsearch?gnd={ID}\n#VERSION: 0.1\n#FEED: https://www.lagis-hessen.de/kurlisten_homburg.txt\n#CONTACT: Stefan Aumann <stefan.aumann@uni-marburg.de>\n#INSTITUTION: Hessisches Institut fuer Landesgeschichte (HIL)\n#NAME: Homburger Kur- und Badelisten\n#TIMESTAMP: 2025-10-10T02:53:36+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.lagis-hessen.de/de/klhg/xsearch?gnd={ID}\n#VERSION: 0.1\n#FEED: https://www.lagis-hessen.de/kurlisten_homburg.txt\n#CONTACT: Stefan Aumann <stefan.aumann@uni-marburg.de>\n#INSTITUTION: Hessisches Institut fuer Landesgeschichte (HIL)\n#NAME: Homburger Kur- und Badelisten\n#TIMESTAMP: 2025-12-03T02:53:19+01:00\n"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -960,7 +960,7 @@
     "beacon_description": "Hessische Parlamentarismusgeschichte: Abgeordnete (> 4.880 Einträge, z. B. Anton Lux )",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://parlamente.hessen.de/static/gnd.txt\" rel=\"nofollow\">Hessische Parlamentarismusgeschichte: Abgeordnete</a> (&gt; 4.880 Einträge, z. B. <a class=\"external text\" href=\"https://parlamente.hessen.de/abgeordnete/1032576413-anton-lux\" rel=\"nofollow\">Anton Lux</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://parlamente.hessen.de/abgeordnete/{ID}\n#VERSION: 0.1\n#FEED: https://parlamente.hessen.de/static/gnd.txt\n#CONTACT: Stefan Aumann <stefan.aumann@uni-marburg.de>\n#INSTITUTION: Hessisches Landesamt fuer geschichtliche Landeskunde (HLGL)\n#NAME: Hessische Parlamentarismusgeschichte: Abgeordnete\n#TIMESTAMP: 2021-12-21T07:43:05+01:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://parlamente.hessen.de/abgeordnete/{ID}\n#VERSION: 0.1\n#FEED: https://parlamente.hessen.de/static/gnd.txt\n#CONTACT: Stefan Aumann <stefan.aumann@uni-marburg.de>\n#INSTITUTION: Hessisches Landesamt fuer geschichtliche Landeskunde (HLGL)\n#NAME: Hessische Parlamentarismusgeschichte: Abgeordnete\n#TIMESTAMP: 2021-12-21T07:43:05+01:00\n"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -987,7 +987,7 @@
     "beacon_description": "Beacon-Datei der Edition fraktionsprotokolle.de Beacon-Datei der KGParl-Edition \"Fraktionen im Deutschen Bundestag 1949-2005\" (enthält alle in Edition vorkommenden Personen-IDs sowie korrespondierende GND-Nummer, für die ein GND-Eintrag existiert), mehr als 6.200 Einträge",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.fraktionsprotokolle.de/beacon_kgparl_gnd.txt\" rel=\"nofollow\">Beacon-Datei der Edition fraktionsprotokolle.de</a> Beacon-Datei der KGParl-Edition \"Fraktionen im Deutschen Bundestag 1949-2005\" (enthält alle in Edition vorkommenden Personen-IDs sowie korrespondierende GND-Nummer, für die ein GND-Eintrag existiert), mehr als 6.200 Einträge</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://www.fraktionsprotokolle.de/gnd/\n#FEED: https://www.fraktionsprotokolle.de/beacon_kgparl_gnd.txt\n#TARGET https://www.fraktionsprotokolle.de/person.html?id={TargetID}\n#MESSAGE: Verzeichnis aller IDs mit GND in den Fraktionsprotokollen\n#INSTITUTION: KGParl (juengerkes@kgparl.de)\n#DESCRIPTION: Verzeichnis aller internen Personen-IDs für die eine GND-Nummer besteht. Zugriff auf Personen in der Edition mit GND-Nummer ist auch über https://www.fraktionsprotokolle.de/gnd/{GND-ID} möglich, bspw. https://www.fraktionsprotokolle.de/gnd/116005009\n#TIMESTAMP:2025-10-10+02:00\n#EXAMPLE: 11850066X||AdenauerKonrad_1949-09-07"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://www.fraktionsprotokolle.de/gnd/\n#FEED: https://www.fraktionsprotokolle.de/beacon_kgparl_gnd.txt\n#TARGET https://www.fraktionsprotokolle.de/person.html?id={TargetID}\n#MESSAGE: Verzeichnis aller IDs mit GND in den Fraktionsprotokollen\n#INSTITUTION: KGParl (juengerkes@kgparl.de)\n#DESCRIPTION: Verzeichnis aller internen Personen-IDs für die eine GND-Nummer besteht. Zugriff auf Personen in der Edition mit GND-Nummer ist auch über https://www.fraktionsprotokolle.de/gnd/{GND-ID} möglich, bspw. https://www.fraktionsprotokolle.de/gnd/116005009\n#TIMESTAMP:2025-12-03+01:00\n#EXAMPLE: 11850066X||AdenauerKonrad_1949-09-07"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -996,7 +996,7 @@
     "beacon_description": "Stadtlexikon Stuttgart des Stadtarchivs Stuttgart",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.stadtlexikon-stuttgart.de/dts/rest/beacon\" rel=\"nofollow\">Stadtlexikon Stuttgart</a> des Stadtarchivs Stuttgart</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www.stadtlexikon-stuttgart.de/dts/index.html?id={ID}\n#VERSION: 0.1\n#CONTACT: stadtarchiv@stuttgart.de\n#FEED: https://www.stadtlexikon-stuttgart.de/dts/rest/beacon\n#TIMESTAMP: 2025-10-10T11:25:26.277Z\n#INSTITUTION: Stadtarchiv Stuttgart"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www.stadtlexikon-stuttgart.de/dts/index.html?id={ID}\n#VERSION: 0.1\n#CONTACT: stadtarchiv@stuttgart.de\n#FEED: https://www.stadtlexikon-stuttgart.de/dts/rest/beacon\n#TIMESTAMP: 2025-12-03T15:53:06.061Z\n#INSTITUTION: Stadtarchiv Stuttgart"
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -1005,7 +1005,16 @@
     "beacon_description": "Niedersächsische Personen der GWLB (40.000 Einträge, 2025)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://personen.niedersaechsische-bibliographie.de/beacon.txt\" rel=\"nofollow\">Niedersächsische Personen</a> der <a class=\"mw-redirect\" href=\"/wiki/GWLB\" title=\"GWLB\">GWLB</a> (40.000 Einträge, 2025)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://personen.niedersaechsische-bibliographie.de/person/gnd/{ID}\n#TIMESTAMP: 2025-10-10T01:07:16Z\n#NAME: Niedersaechsische Personen\n#INSTITUTION: Gottfried Wilhelm Leibniz Bibliothek - Niedersaechsische Landesbibliothek (GWLB)\n#MESSAGE: GND-Nummern zu Personenseiten der Datenbank Niedersaechsische Personen.\n#DESCRIPTION: Die Datenbank Niedersaechsische Personen entsteht im Zusammenhang mit der Niedersaechsischen Bibliographie.\n#FEED: https://personen.niedersaechsische-bibliographie.de/beacon.txt\n#UPDATE: daily"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://personen.niedersaechsische-bibliographie.de/person/gnd/{ID}\n#TIMESTAMP: 2025-12-03T02:07:45Z\n#NAME: Niedersaechsische Personen\n#INSTITUTION: Gottfried Wilhelm Leibniz Bibliothek - Niedersaechsische Landesbibliothek (GWLB)\n#MESSAGE: GND-Nummern zu Personenseiten der Datenbank Niedersaechsische Personen.\n#DESCRIPTION: Die Datenbank Niedersaechsische Personen entsteht im Zusammenhang mit der Niedersaechsischen Bibliographie.\n#FEED: https://personen.niedersaechsische-bibliographie.de/beacon.txt\n#UPDATE: daily"
+  },
+  {
+    "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
+    "beacon_url": "https://nppm.ub.uni-tuebingen.de/beacon/beacon.txt",
+    "beacon_name": "NPPM - Namen, Personen und Personengruppen des Mittelalters",
+    "beacon_description": "NPPM - Namen, Personen und Personengruppen des Mittelalters BEACON-Datei der NPPM - prosopographische Informationen zu Personen aus Kontinentaleuropa, ca. 4. bis 12. Jahrhundert (> 6.000 Personen, davon >100 GND-referenziert, Tendenz steigend)",
+    "beacon_raw": "<li><a class=\"external text\" href=\"https://nppm.ub.uni-tuebingen.de/beacon/beacon.txt\" rel=\"nofollow\">NPPM - Namen, Personen und Personengruppen des Mittelalters</a> BEACON-Datei der NPPM - prosopographische Informationen zu Personen aus Kontinentaleuropa, ca. 4. bis 12. Jahrhundert (&gt; 6.000 Personen, davon &gt;100 GND-referenziert, Tendenz steigend)</li>",
+    "beacon_alive": true,
+    "beacon_header": ""
   },
   {
     "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
@@ -1238,8 +1247,8 @@
     "beacon_name": "LexM",
     "beacon_description": "LexM ( Lexikon verfolgter Musiker und Musikerinnen der NS-Zeit (z.B. Paul Abraham )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/beacond/lexm.php?beacon\" rel=\"nofollow\">LexM</a> (<a class=\"external text\" href=\"http://www.lexm.uni-hamburg.de/\" rel=\"nofollow\">Lexikon verfolgter Musiker und Musikerinnen der NS-Zeit</a> (z.B. <a class=\"external text\" href=\"http://www.lexm.uni-hamburg.de/object/lexm_lexmperson_00002808;jsessionid=28ED9322FAB954DFEB33085F66F32664?wcmsID=0003\" rel=\"nofollow\">Paul Abraham</a>)</li>",
-    "beacon_alive": false,
-    "beacon_header": ""
+    "beacon_alive": true,
+    "beacon_header": "#FORMAT: BEACON\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/beacond/lexm.php?pnd={ID}\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacond/lexm.php?beacon\n#CONTACT: (beacon: matthias.reinert@hk.badw.de)\n#MESSAGE:  \tLexikon verfolgter Musiker und Musikerinnen der NS-Zeit \n#INSTITUTION: \ttemporaere, teilweise nicht autorisierte Liste (Musikwissenschaftliches Institut der Universitaet Hamburg)\n#DESCRIPTION: \tZuordnung durch LexM und halbautomatische PND Zuordnung: 1153 Eintraege\n#TIMESTAMP: 2011-02-15T11:11:11\n"
   },
   {
     "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
@@ -1374,7 +1383,7 @@
     "beacon_description": "Personenindex zum Oxford Dictionary of National Biography",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/beacond/odnb.php?beacon\" rel=\"nofollow\">Personenindex</a> zum <a class=\"mw-redirect\" href=\"/wiki/Oxford_Dictionary_of_National_Biography\" title=\"Oxford Dictionary of National Biography\">Oxford Dictionary of National Biography</a></li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/beacond/odnb.php?pnd={ID}\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacond/odnb.php?beacon"
+    "beacon_header": "#FORMAT: BEACON\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/beacond/odnb.php?pnd={ID}\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacond/odnb.php?beacon\n\n#CONTACT: matthias.reinert@hk.badw.de\n#MESSAGE: Oxford Dictionary of Biography Index http://www.oxforddnb.com/index/\n#INSTITUTION: temporaere, nicht autorisierte Liste\n#DESCRIPTION: automatische PND Zuordnung 16804\n#TIMESTAMP: 2011-02-14T11:11:11\n"
   },
   {
     "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
@@ -1491,7 +1500,7 @@
     "beacon_description": "Personeneinträge bei LEO-BW aus der Landesbibliographie Baden-Württemberg",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.leo-bw.de/leo-services/beacon/PERSON/wlbblb_personen\" rel=\"nofollow\">Personeneinträge bei LEO-BW</a> aus der Landesbibliographie Baden-Württemberg</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Personen der Landesbibliographie Baden-Württemberg\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/{ID}/person\n#CONTACT: LEO-BW-Admin <info@leo-bw.de>\n#MESSAGE: LEO-BW - Landeskundliches Informationssystem Baden-Württemberg\n#DESCRIPTION: In LEO-BW enthaltene Personendatenbank der Landesbibliographie Baden-Württemberg\n#INSTITUTION: Landesarchiv Baden-Württemberg//Badische Landesbibliothek Karlsruhe, Württembergische Landesbibliothek Stuttgart\n#TIMESTAMP: 2025-10-10"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Personen der Landesbibliographie Baden-Württemberg\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/{ID}/person\n#CONTACT: LEO-BW-Admin <info@leo-bw.de>\n#MESSAGE: LEO-BW - Landeskundliches Informationssystem Baden-Württemberg\n#DESCRIPTION: In LEO-BW enthaltene Personendatenbank der Landesbibliographie Baden-Württemberg\n#INSTITUTION: Landesarchiv Baden-Württemberg//Badische Landesbibliothek Karlsruhe, Württembergische Landesbibliothek Stuttgart\n#TIMESTAMP: 2025-12-03"
   },
   {
     "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
@@ -1516,7 +1525,7 @@
     "beacon_url": "https://web.archive.org/web/20150907/http://www.beaconquest.net/beacons/openlibrary_org_beacon.txt",
     "beacon_name": "The Open Library - Autorenseiten]",
     "beacon_description": "The Open Library - Autorenseiten] ( Memento vom 7. September 2015 im Internet Archive ), externe BEACON-Datei (maschineller Abgleich des Autoren-dumps (31.12.2013) mit GND-Dump (01.11.2013), Einträge wurden bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen, ca. 305.000 von ca. 6.800.000 Einträgen wurden zugeordnet.)",
-    "beacon_raw": "<li><style data-mw-deduplicate=\"TemplateStyles:r254095491\">.mw-parser-output .webarchiv-memento a{color:inherit}</style><a class=\"external text\" href=\"https://web.archive.org/web/20150907/http://www.beaconquest.net/beacons/openlibrary_org_beacon.txt\" rel=\"nofollow\">The Open Library - Autorenseiten]</a> (<span class=\"webarchiv-memento\"><a href=\"/wiki/Web-Archivierung#Begrifflichkeiten\" title=\"Web-Archivierung\">Memento</a></span> vom 7. September 2015 im <i><a href=\"/wiki/Internet_Archive\" title=\"Internet Archive\">Internet Archive</a></i>), <s>externe BEACON-Datei (maschineller Abgleich des Autoren-dumps (31.12.2013) mit GND-Dump (01.11.2013), Einträge wurden bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen, ca. 305.000 von ca. 6.800.000 Einträgen wurden zugeordnet.)</s></li>",
+    "beacon_raw": "<li><style data-mw-deduplicate=\"TemplateStyles:r261891140\">.mw-parser-output .webarchiv-memento a{color:inherit}</style><a class=\"external text\" href=\"https://web.archive.org/web/20150907/http://www.beaconquest.net/beacons/openlibrary_org_beacon.txt\" rel=\"nofollow\">The Open Library - Autorenseiten]</a> (<span class=\"webarchiv-memento\"><a href=\"/wiki/Webarchivierung#Begrifflichkeiten\" title=\"Webarchivierung\">Memento</a></span> vom 7. September 2015 im <i><a href=\"/wiki/Internet_Archive\" title=\"Internet Archive\">Internet Archive</a></i>), <s>externe BEACON-Datei (maschineller Abgleich des Autoren-dumps (31.12.2013) mit GND-Dump (01.11.2013), Einträge wurden bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen, ca. 305.000 von ca. 6.800.000 Einträgen wurden zugeordnet.)</s></li>",
     "beacon_alive": true,
     "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET:\n#FEED: http://www.beaconquest.net/beacons/openlibrary_org_beacon.txt\n#VERSION: 0.1\n#CONTACT: delmar2586@gmail.com\n#MESSAGE: Open Library - Autorenseite\n#DESCRIPTION: The Open Library - Autorenseite (https://openlibrary.org) \n#INSTITUTION:  The Open Library (https://openlibrary.org) \n#TIMESTAMP: 2014-03-08T09:00:00\n#UPDATE:infrequently\n#EXAMPLES: 118607626\n#REMARK: maschineller Abgleich des Autoren-Dumps (28.02.2014), SÃ¤tze wurden nur bei Ãbereinstimmung von Name und Geburts-und Sterbejahr Ã¼bernommen."
   },
@@ -1525,7 +1534,7 @@
     "beacon_url": "https://web.archive.org/web/20150629/http://www.beaconquest.net/beacons/artnet_de_beacon.txt",
     "beacon_name": "artnet.de Künstler A-Z",
     "beacon_description": "artnet.de Künstler A-Z ( Memento vom 29. Juni 2015 im Internet Archive ), externe BEACON-Datei (maschineller Abgleich des Index, Sätze wurden nur bei Übereinstimmung von Name und Geburts- und Sterbejahr übernommen. Ca. 40.000 Einträge wurden zugeordnet.)",
-    "beacon_raw": "<li><link href=\"mw-data:TemplateStyles:r254095491\" rel=\"mw-deduplicated-inline-style\"/><a class=\"external text\" href=\"https://web.archive.org/web/20150629/http://www.beaconquest.net/beacons/artnet_de_beacon.txt\" rel=\"nofollow\">artnet.de Künstler A-Z</a> (<span class=\"webarchiv-memento\"><a href=\"/wiki/Web-Archivierung#Begrifflichkeiten\" title=\"Web-Archivierung\">Memento</a></span> vom 29. Juni 2015 im <i><a href=\"/wiki/Internet_Archive\" title=\"Internet Archive\">Internet Archive</a></i>), <s>externe BEACON-Datei (maschineller Abgleich des Index, Sätze wurden nur bei Übereinstimmung von Name und Geburts- und Sterbejahr übernommen. Ca. 40.000 Einträge wurden zugeordnet.)</s></li>",
+    "beacon_raw": "<li><link href=\"mw-data:TemplateStyles:r261891140\" rel=\"mw-deduplicated-inline-style\"/><a class=\"external text\" href=\"https://web.archive.org/web/20150629/http://www.beaconquest.net/beacons/artnet_de_beacon.txt\" rel=\"nofollow\">artnet.de Künstler A-Z</a> (<span class=\"webarchiv-memento\"><a href=\"/wiki/Webarchivierung#Begrifflichkeiten\" title=\"Webarchivierung\">Memento</a></span> vom 29. Juni 2015 im <i><a href=\"/wiki/Internet_Archive\" title=\"Internet Archive\">Internet Archive</a></i>), <s>externe BEACON-Datei (maschineller Abgleich des Index, Sätze wurden nur bei Übereinstimmung von Name und Geburts- und Sterbejahr übernommen. Ca. 40.000 Einträge wurden zugeordnet.)</s></li>",
     "beacon_alive": true,
     "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: artnet.de KÃ¼nstler A-Z\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: \n#FEED: http://www.beaconquest.net/beacons/artnet_de_beacon.txt\n#CONTACT: <delmar2586@gmail.com> (Hinweis: der Ersteller der BEACON-Datei steht in keiner Verbindung zum Projekt \"artnet.de\" und dessen Betreiber.)\n#MESSAGE: artnet.de KÃ¼nstler A-Z\n#DESCRIPTION: KÃ¼nstler A-Z\n#INSTITUTION: artnet.de \n#TIMESTAMP: 2014-01-26T12:00:00\n#UPDATE: infrequently\n#REVISIT: monthly\n#EXAMPLES: 118541064|118542443\n#REMARK: maschineller Abgleich des Index (http://www.artnet.de/k%C3%BCnstler/), SÃ¤tze wurden nur bei Ãbereinstimmung von Name und Geburts-und Sterbejahr Ã¼bernommen."
   },
@@ -1534,7 +1543,7 @@
     "beacon_url": "https://web.archive.org/web/20150703/http://www.beaconquest.net/beacons/prdl_org_beacons.txt",
     "beacon_name": "The Post-Reformation Digital Library (prdl.org)",
     "beacon_description": "The Post-Reformation Digital Library (prdl.org) ( Memento vom 3. Juli 2015 im Internet Archive ), externe BEACON-Datei (maschineller Abgleich des Autoren-Index, Sätze wurden nur bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen. Ca. 2900 von 4800 Einträgen wurden zugeordnet.)",
-    "beacon_raw": "<li><link href=\"mw-data:TemplateStyles:r254095491\" rel=\"mw-deduplicated-inline-style\"/><a class=\"external text\" href=\"https://web.archive.org/web/20150703/http://www.beaconquest.net/beacons/prdl_org_beacons.txt\" rel=\"nofollow\">The Post-Reformation Digital Library (prdl.org)</a> (<span class=\"webarchiv-memento\"><a href=\"/wiki/Web-Archivierung#Begrifflichkeiten\" title=\"Web-Archivierung\">Memento</a></span> vom 3. Juli 2015 im <i><a href=\"/wiki/Internet_Archive\" title=\"Internet Archive\">Internet Archive</a></i>), <s>externe BEACON-Datei (maschineller Abgleich des Autoren-Index, Sätze wurden nur bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen. Ca. 2900 von 4800 Einträgen wurden zugeordnet.)</s></li>",
+    "beacon_raw": "<li><link href=\"mw-data:TemplateStyles:r261891140\" rel=\"mw-deduplicated-inline-style\"/><a class=\"external text\" href=\"https://web.archive.org/web/20150703/http://www.beaconquest.net/beacons/prdl_org_beacons.txt\" rel=\"nofollow\">The Post-Reformation Digital Library (prdl.org)</a> (<span class=\"webarchiv-memento\"><a href=\"/wiki/Webarchivierung#Begrifflichkeiten\" title=\"Webarchivierung\">Memento</a></span> vom 3. Juli 2015 im <i><a href=\"/wiki/Internet_Archive\" title=\"Internet Archive\">Internet Archive</a></i>), <s>externe BEACON-Datei (maschineller Abgleich des Autoren-Index, Sätze wurden nur bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen. Ca. 2900 von 4800 Einträgen wurden zugeordnet.)</s></li>",
     "beacon_alive": true,
     "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET:\n#FEED: http://www.beaconquest.net/beacons/prdl_org_beacons.txt\n#VERSION: 0.1\n#CONTACT: \n#MESSAGE: The Post-Reformation Digital Library - Authors\n#DESCRIPTION: The Post-Reformation Digital Library - Authors (http://www.prdl.org)\n#INSTITUTION: The Post-Reformation Digital Library (http://www.prdl.org)\n#TIMESTAMP: 2014-08-15T12:00:00\n#UPDATE:infrequently\n#REVISIT:monthly\n#EXAMPLES: 12005860X|118644289\n#REMARK: maschineller Abgleich, SÃ¤tze wurden nur bei Ãbereinstimmung von Name und Geburts-und/oder Sterbejahr Ã¼bernommen."
   },
@@ -1543,7 +1552,7 @@
     "beacon_url": "https://web.archive.org/web/20141030/http://www.beaconquest.net/beacons/wikipaintings_org_beacons.txt",
     "beacon_name": "Wikipaintings.org",
     "beacon_description": "Wikipaintings.org ( Memento vom 30. Oktober 2014 im Internet Archive ), externe BEACON-Datei (maschineller Abgleich des Autoren-Index, Sätze wurden nur bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen. Ca. 600 Einträgen wurden zugeordnet)",
-    "beacon_raw": "<li><link href=\"mw-data:TemplateStyles:r254095491\" rel=\"mw-deduplicated-inline-style\"/><a class=\"external text\" href=\"https://web.archive.org/web/20141030/http://www.beaconquest.net/beacons/wikipaintings_org_beacons.txt\" rel=\"nofollow\">Wikipaintings.org</a> (<span class=\"webarchiv-memento\"><a href=\"/wiki/Web-Archivierung#Begrifflichkeiten\" title=\"Web-Archivierung\">Memento</a></span> vom 30. Oktober 2014 im <i><a href=\"/wiki/Internet_Archive\" title=\"Internet Archive\">Internet Archive</a></i>), <s>externe BEACON-Datei (maschineller Abgleich des Autoren-Index, Sätze wurden nur bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen. Ca. 600 Einträgen wurden zugeordnet)</s></li>",
+    "beacon_raw": "<li><link href=\"mw-data:TemplateStyles:r261891140\" rel=\"mw-deduplicated-inline-style\"/><a class=\"external text\" href=\"https://web.archive.org/web/20141030/http://www.beaconquest.net/beacons/wikipaintings_org_beacons.txt\" rel=\"nofollow\">Wikipaintings.org</a> (<span class=\"webarchiv-memento\"><a href=\"/wiki/Webarchivierung#Begrifflichkeiten\" title=\"Webarchivierung\">Memento</a></span> vom 30. Oktober 2014 im <i><a href=\"/wiki/Internet_Archive\" title=\"Internet Archive\">Internet Archive</a></i>), <s>externe BEACON-Datei (maschineller Abgleich des Autoren-Index, Sätze wurden nur bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen. Ca. 600 Einträgen wurden zugeordnet)</s></li>",
     "beacon_alive": true,
     "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET:\n#FEED: http://www.beaconquest.net/beacons/wikipaintings_org_beacons.txt\n#VERSION: 0.1\n#CONTACT: \n#MESSAGE: Wikipaintings.org - Artists\n#DESCRIPTION: Wikipaintings.org - Artists (http://www.wikipaintings.org)\n#INSTITUTION: Wikipaintings.org - Artists (http://www.wikipaintings.org)\n#TIMESTAMP: 2014-02-25T06:00:00\n#UPDATE:infrequently\n#REVISIT:monthly\n#EXAMPLES: 118530895|118522582\n#REMARK: maschineller Abgleich, SÃ¤tze wurden nur bei Ãbereinstimmung von Name und Geburts-und Sterbejahr Ã¼bernommen."
   },
@@ -1552,7 +1561,7 @@
     "beacon_url": "https://web.archive.org/web/20150703/http://www.beaconquest.net/beacons/perlentaucher_de_bauthor_beacon.txt",
     "beacon_name": "Perlentaucher.de - Buchautoren",
     "beacon_description": "Perlentaucher.de - Buchautoren ( Memento vom 3. Juli 2015 im Internet Archive ), externe BEACON-Datei (maschineller Abgleich, ca. 12.500 von 18.000 Einträgen wurden zugeordnet)",
-    "beacon_raw": "<li><link href=\"mw-data:TemplateStyles:r254095491\" rel=\"mw-deduplicated-inline-style\"/><a class=\"external text\" href=\"https://web.archive.org/web/20150703/http://www.beaconquest.net/beacons/perlentaucher_de_bauthor_beacon.txt\" rel=\"nofollow\">Perlentaucher.de - Buchautoren</a> (<span class=\"webarchiv-memento\"><a href=\"/wiki/Web-Archivierung#Begrifflichkeiten\" title=\"Web-Archivierung\">Memento</a></span> vom 3. Juli 2015 im <i><a href=\"/wiki/Internet_Archive\" title=\"Internet Archive\">Internet Archive</a></i>), <s>externe BEACON-Datei (maschineller Abgleich, ca. 12.500 von 18.000 Einträgen wurden zugeordnet)</s></li>",
+    "beacon_raw": "<li><link href=\"mw-data:TemplateStyles:r261891140\" rel=\"mw-deduplicated-inline-style\"/><a class=\"external text\" href=\"https://web.archive.org/web/20150703/http://www.beaconquest.net/beacons/perlentaucher_de_bauthor_beacon.txt\" rel=\"nofollow\">Perlentaucher.de - Buchautoren</a> (<span class=\"webarchiv-memento\"><a href=\"/wiki/Webarchivierung#Begrifflichkeiten\" title=\"Webarchivierung\">Memento</a></span> vom 3. Juli 2015 im <i><a href=\"/wiki/Internet_Archive\" title=\"Internet Archive\">Internet Archive</a></i>), <s>externe BEACON-Datei (maschineller Abgleich, ca. 12.500 von 18.000 Einträgen wurden zugeordnet)</s></li>",
     "beacon_alive": true,
     "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET:\n#FEED: http://www.beaconquest.net/beacons/perlentaucher_de_bauthor_beacon.txt\n#VERSION: 0.1\n#CONTACT: \n#MESSAGE: Perlentaucher.de - Buchautoren\n#DESCRIPTION: Perlentaucher.de - Buchautoren\n#INSTITUTION: Perlentaucher.de\n#TIMESTAMP: 2014-08-15T17:00:00\n#UPDATE:infrequently\n#REVISIT:monthly\n#EXAMPLES: 1043193871|122488458\n#REMARK: maschineller Abgleich, SÃ¤tze wurden nur bei Ãbereinstimmung von Name und Geburtsjahr Ã¼bernommen."
   },
@@ -1626,7 +1635,7 @@
     "beacon_description": "Personen in bayrischen biographischen Lexika der BSB-Personenrecherche (ca. 3800 Einträge) umfasst Baader: Das Gelehrte Baiern (1804) und Lexicon verstorbener Bayerischer Schriftsteller (1824/25), sowie Lipowsky: Baierisches Kuenstler-Lexikon (1810) und Baierisches Musik-Lexikon (1811).",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/beacond/bsb_personen.php?beacon\" rel=\"nofollow\">Personen in bayrischen biographischen Lexika</a> der <a class=\"external text\" href=\"http://personen.digitale-sammlungen.de/pnd/start.html\" rel=\"nofollow\">BSB-Personenrecherche</a> (ca. 3800 Einträge) umfasst Baader: <i>Das Gelehrte Baiern</i> (1804) und <i>Lexicon verstorbener Bayerischer Schriftsteller</i> (1824/25), sowie Lipowsky: <i>Baierisches Kuenstler-Lexikon</i> (1810) und <i>Baierisches Musik-Lexikon</i> (1811).</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON"
+    "beacon_header": "#FORMAT: BEACON\n\n#TARGETPREFIX: https://personenlexika.digitale-sammlungen.de\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/beacond/bsb_personen.php?gnd={ID}\n\n#FEED: http://www.historische-kommission-muenchen-editionen.de/beacond/beacon_baader-lipowsky.php?beacon\n#CONTACT:  (Beacon: matthias.reinert@hk.badw.de)\n#MESSAGE: Personen in bayrischen historischen biographischen Lexika\n#INSTITUTION: Digitalisierungszentrum, BSB München\n#DESCRIPTION:  Zur Personenrecherche auf http://personen.digitale-sammlungen.de/ stehen zur Zeit folgende biographische Nachschlagewerke zur Verfügung: Künstlerlexikon von Lipowsky Band 1 und 2, Musikerlexikon von Lipowsky, Das gelehrte Baiern, 1804 von Baader, Lexicon verstorbener Bayerischer Schriftsteller A - Z, 1824 von Baader, Lexicon verstorbener Bayerischer Schriftsteller A - Z, 1825 von Baader; insgesamt 2271 mit GND\n#TIMESTAMP: 2024-12-12\n#REVISIT: 2032-10-01"
   },
   {
     "provider_type": "Historische Lexika und Viten",
@@ -1680,7 +1689,7 @@
     "beacon_description": "Stormarn Lexion - Wissenswertes zwischen Alster und Trave",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.stormarnlexikon.de/beacon/\" rel=\"nofollow\">Stormarn Lexion - Wissenswertes zwischen Alster und Trave</a></li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.stormarnlexikon.de/lookup/{ID}\n#FEED: https://www.stormarnlexikon.de/beacon/\n#MESSAGE: Stormarn Lexikon\n#CONTACT: kreisarchiv@kreis-stormarn.de\n#INSTITUTION: Kreisarchiv Stormarn\n#DESCRIPTION:\n#TIMESTAMP: 2025-10-10"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.stormarnlexikon.de/lookup/{ID}\n#FEED: https://www.stormarnlexikon.de/beacon/\n#MESSAGE: Stormarn Lexikon\n#CONTACT: kreisarchiv@kreis-stormarn.de\n#INSTITUTION: Kreisarchiv Stormarn\n#DESCRIPTION:\n#TIMESTAMP: 2025-12-03"
   },
   {
     "provider_type": "Museen (Personen und ihre Objekte)",
@@ -1761,7 +1770,7 @@
     "beacon_description": "davon > 2.800 über GND-BEACON ,",
     "beacon_raw": "<li>davon &gt; 2.800 über <a class=\"external text\" href=\"http://ikmk.smb.museum/beacon_gnd.php\" rel=\"nofollow\">GND-BEACON</a>,</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=gnd&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D={ID}\n#VERSION: 0.1\n#FEED: https://ikmk.smb.museum/beacon_gnd.php\n#LINK: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#CONTACT: Karsten Dahmen <k.dahmen@smb.spk-berlin.de>\n#INSTITUTION: Münzkabinett, Staatliche Museen zu Berlin - Stiftung Preußischer Kulturbesitz\n#NAME: Interaktiver Katalog des Münzkabinetts Berlin\n#TIMESTAMP: 2025-10-10T11:25:33Z"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=gnd&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D={ID}\n#VERSION: 0.1\n#FEED: https://ikmk.smb.museum/beacon_gnd.php\n#LINK: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#CONTACT: Karsten Dahmen <k.dahmen@smb.spk-berlin.de>\n#INSTITUTION: Münzkabinett, Staatliche Museen zu Berlin - Stiftung Preußischer Kulturbesitz\n#NAME: Interaktiver Katalog des Münzkabinetts Berlin\n#TIMESTAMP: 2025-03-12T15:53:11Z"
   },
   {
     "provider_type": "Museen (Personen und ihre Objekte)",
@@ -1770,7 +1779,7 @@
     "beacon_description": "rund > 2.900 über VIAF-BEACON",
     "beacon_raw": "<li>rund &gt; 2.900 über <a class=\"external text\" href=\"http://ikmk.smb.museum/beacon_viaf.php\" rel=\"nofollow\">VIAF-BEACON</a></li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://viaf.org/viaf/\n#TARGET: https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=viaf&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D={ID}\n#VERSION: 0.1\n#FEED: https://ikmk.smb.museum/beacon_viaf.php\n#LINK: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#CONTACT: Karsten Dahmen <k.dahmen@smb.spk-berlin.de>\n#INSTITUTION: Münzkabinett, Staatliche Museen zu Berlin - Stiftung Preußischer Kulturbesitz\n#NAME: Interaktiver Katalog des Münzkabinetts Berlin\n#TIMESTAMP: 2025-10-10T11:25:33Z"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://viaf.org/viaf/\n#TARGET: https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=viaf&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D={ID}\n#VERSION: 0.1\n#FEED: https://ikmk.smb.museum/beacon_viaf.php\n#LINK: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#CONTACT: Karsten Dahmen <k.dahmen@smb.spk-berlin.de>\n#INSTITUTION: Münzkabinett, Staatliche Museen zu Berlin - Stiftung Preußischer Kulturbesitz\n#NAME: Interaktiver Katalog des Münzkabinetts Berlin\n#TIMESTAMP: 2025-03-12T15:53:11Z"
   },
   {
     "provider_type": "Museen (Personen und ihre Objekte)",
@@ -1779,7 +1788,7 @@
     "beacon_description": "und > 1.000 mit der für Numismatiker wichtige NOMISMA-BEACON ).",
     "beacon_raw": "<li>und &gt; 1.000 mit der für Numismatiker wichtige <a class=\"external text\" href=\"http://ikmk.smb.museum/beacon_nomisma.php\" rel=\"nofollow\">NOMISMA-BEACON</a>).</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://nomisma.org/id/\n#TARGET: https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=nomisma&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D={ID}\n#VERSION: 0.1\n#FEED: https://ikmk.smb.museum/beacon_nomisma.php\n#LINK: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#CONTACT: Karsten Dahmen <k.dahmen@smb.spk-berlin.de>\n#INSTITUTION: Münzkabinett, Staatliche Museen zu Berlin - Stiftung Preußischer Kulturbesitz\n#NAME: Interaktiver Katalog des Münzkabinetts Berlin\n#TIMESTAMP: 2025-10-10T11:25:33Z"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://nomisma.org/id/\n#TARGET: https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=nomisma&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D={ID}\n#VERSION: 0.1\n#FEED: https://ikmk.smb.museum/beacon_nomisma.php\n#LINK: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#CONTACT: Karsten Dahmen <k.dahmen@smb.spk-berlin.de>\n#INSTITUTION: Münzkabinett, Staatliche Museen zu Berlin - Stiftung Preußischer Kulturbesitz\n#NAME: Interaktiver Katalog des Münzkabinetts Berlin\n#TIMESTAMP: 2025-03-12T15:53:11Z"
   },
   {
     "provider_type": "Museen (Personen und ihre Objekte)",
@@ -1788,7 +1797,7 @@
     "beacon_description": "Personen-GND-BEACON (46.000 Einträge) und Personen-Wikidata-BEACON (49.000 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://term.museum-digital.de/beacon/persinst/gnd\" rel=\"nofollow\">Personen-GND-BEACON</a> (46.000 Einträge) und <a class=\"external text\" href=\"https://term.museum-digital.de/beacon/persinst/Wikidata\" rel=\"nofollow\">Personen-Wikidata-BEACON</a> (49.000 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://term.museum-digital.de/md-de/persinst/\n#TARGET: http://d-nb.info/gnd/\n#CONTACT: Joshua Ramon Enslin <joshua@museum-digital.de>\n#NAME: Controlled Vocabularies of museum-digital (md-de / persinst) mapped to gnd\n#TIMESTAMP: 2025-10-08T04:17:43Z"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://term.museum-digital.de/md-de/persinst/\n#TARGET: http://d-nb.info/gnd/\n#CONTACT: Joshua Ramon Enslin <joshua@museum-digital.de>\n#NAME: Controlled Vocabularies of museum-digital (md-de / persinst) mapped to gnd\n#TIMESTAMP: 2025-11-27T10:43:24Z\n"
   },
   {
     "provider_type": "Museen (Personen und ihre Objekte)",
@@ -1797,7 +1806,7 @@
     "beacon_description": "Orte-GND-BEACON (20.000 Einträge) und Orte-Wikidata-BEACON (31.000 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://term.museum-digital.de/beacon/place/gnd\" rel=\"nofollow\">Orte-GND-BEACON</a> (20.000 Einträge) und <a class=\"external text\" href=\"https://term.museum-digital.de/beacon/place/Wikidata\" rel=\"nofollow\">Orte-Wikidata-BEACON</a> (31.000 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://term.museum-digital.de/md-de/place/\n#TARGET: http://d-nb.info/gnd/\n#CONTACT: Joshua Ramon Enslin <joshua@museum-digital.de>\n#NAME: Controlled Vocabularies of museum-digital (md-de / place) mapped to gnd\n#TIMESTAMP: 2025-10-09T12:23:21Z"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://term.museum-digital.de/md-de/place/\n#TARGET: http://d-nb.info/gnd/\n#CONTACT: Joshua Ramon Enslin <joshua@museum-digital.de>\n#NAME: Controlled Vocabularies of museum-digital (md-de / place) mapped to gnd\n#TIMESTAMP: 2025-11-30T10:33:22Z\n"
   },
   {
     "provider_type": "Museen (Personen und ihre Objekte)",
@@ -1806,7 +1815,7 @@
     "beacon_description": "Schlagworte-GND-BEACON (15.000 Einträge) und Schlagworte-Wikidata-BEACON (13.000 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://term.museum-digital.de/beacon/tag/gnd\" rel=\"nofollow\">Schlagworte-GND-BEACON</a> (15.000 Einträge) und <a class=\"external text\" href=\"https://term.museum-digital.de/beacon/tag/Wikidata\" rel=\"nofollow\">Schlagworte-Wikidata-BEACON</a> (13.000 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://term.museum-digital.de/md-de/tag/\n#TARGET: http://d-nb.info/gnd/\n#CONTACT: Joshua Ramon Enslin <joshua@museum-digital.de>\n#NAME: Controlled Vocabularies of museum-digital (md-de / tag) mapped to gnd\n#TIMESTAMP: 2025-10-04T19:20:53Z"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://term.museum-digital.de/md-de/tag/\n#TARGET: http://d-nb.info/gnd/\n#CONTACT: Joshua Ramon Enslin <joshua@museum-digital.de>\n#NAME: Controlled Vocabularies of museum-digital (md-de / tag) mapped to gnd\n#TIMESTAMP: 2025-11-27T23:48:18Z\n"
   },
   {
     "provider_type": "Universitätsgeschichte und Wissenschaftsgeschichte",
@@ -1815,7 +1824,7 @@
     "beacon_description": "Professorenkatalog der Universität Helmstedt (HAB) (245 Einträge, z. B. Hermann Conring )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://uni-helmstedt.hab.de/beacon.php\" rel=\"nofollow\">Professorenkatalog der Universität Helmstedt (HAB)</a> (245 Einträge, z. B. <a class=\"external text\" href=\"http://uni-helmstedt.hab.de/index.php?cPage=5&amp;sPage=prof&amp;wWidth=1920&amp;wHeight=957&amp;suche1=gnd&amp;pnd1=&amp;muster1=11852190X\" rel=\"nofollow\">Hermann Conring</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#FEED:http://uni-helmstedt.hab.de/beacon.php\n#TARGET: http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1={ID}\n#PREFIX: http://d-nb.info/gnd/\n#NAME: Professorenkatalog der Universität Helmstedt\n#DESCRIPTION: Portal des Forschungsprojektes Wissensproduktion an der Universität Helmstedt: Die Entwicklung der philosophischen Fakultät 1576-1810\n#CONTACT: Forschunsabteilung der Wolfenbütteler Bibliothek (projekte@hab.de)\n#INSTITUTION: Herzog August Bibliothek Wolfenbuettel\n#ISIL: DE-23\n#MESSAGE: Eintrag im Professorenkatalog der Universität Helmstedt\n#UPDATE: updated on request\n#TIMESTAMP:2025-10-10T13:25:33+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#FEED:http://uni-helmstedt.hab.de/beacon.php\n#TARGET: http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1={ID}\n#PREFIX: http://d-nb.info/gnd/\n#NAME: Professorenkatalog der Universität Helmstedt\n#DESCRIPTION: Portal des Forschungsprojektes Wissensproduktion an der Universität Helmstedt: Die Entwicklung der philosophischen Fakultät 1576-1810\n#CONTACT: Forschunsabteilung der Wolfenbütteler Bibliothek (projekte@hab.de)\n#INSTITUTION: Herzog August Bibliothek Wolfenbuettel\n#ISIL: DE-23\n#MESSAGE: Eintrag im Professorenkatalog der Universität Helmstedt\n#UPDATE: updated on request\n#TIMESTAMP:2025-12-03T16:53:11+01:00"
   },
   {
     "provider_type": "Universitätsgeschichte und Wissenschaftsgeschichte",
@@ -1824,7 +1833,7 @@
     "beacon_description": "Catalogus Professorum Rostochiensium (> 1.600 Einträge, z. B. Peter Benedikt Christian Graumann )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://cpr.uni-rostock.de/cpr_pnd_beacon.txt\" rel=\"nofollow\">Catalogus Professorum Rostochiensium</a> (&gt; 1.600 Einträge, z. B. <a class=\"external text\" href=\"http://cpr.uni-rostock.de/pnd/100807569\" rel=\"nofollow\">Peter Benedikt Christian Graumann</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://cpr.uni-rostock.de/resolve/gnd/{ID}\n#FEED: https://cpr.uni-rostock.de/cpr_pnd_beacon.txt\n#NAME: Catalogus Professorum Rostochiensium (CPR)\n#DESCRIPTION: Im Catalogus sollen alle Professoren der Universität Rostock seit 1419 dokumentiert werden (im Aufbau).\n#CONTACT: Universitätsarchiv Rostock <universitaetsarchiv@uni-rostock.de>\n#INSTITUTION: Universitätsbibliothek Rostock\n#ISIL: DE-28\n#MESSAGE: Eintrag im Catalogus Professorum Rostochiensium (CPR)\n#UPDATE: always\n#TIMESTAMP: 2025-10-10T11:25:33Z\n#REVISIT: 2025-10-17T11:25:33Z"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://cpr.uni-rostock.de/resolve/gnd/{ID}\n#FEED: https://cpr.uni-rostock.de/cpr_pnd_beacon.txt\n#NAME: Catalogus Professorum Rostochiensium (CPR)\n#DESCRIPTION: Im Catalogus sollen alle Professoren der Universität Rostock seit 1419 dokumentiert werden (im Aufbau).\n#CONTACT: Universitätsarchiv Rostock <universitaetsarchiv@uni-rostock.de>\n#INSTITUTION: Universitätsbibliothek Rostock\n#ISIL: DE-28\n#MESSAGE: Eintrag im Catalogus Professorum Rostochiensium (CPR)\n#UPDATE: always\n#TIMESTAMP: 2025-12-03T15:53:11Z\n#REVISIT: 2025-12-10T15:53:11Z\n"
   },
   {
     "provider_type": "Universitätsgeschichte und Wissenschaftsgeschichte",
@@ -1833,7 +1842,7 @@
     "beacon_description": "Hamburger Professorinnen- und Professorenkatalog (> 3000 Einträge z. B. Hans Joachim Samaga )",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.hpk.uni-hamburg.de/hpk_gnd_beacon.txt\" rel=\"nofollow\">Hamburger Professorinnen- und Professorenkatalog</a> (&gt; 3000 Einträge z. B. <a class=\"external text\" href=\"https://www.hpk.uni-hamburg.de/resolve/gnd/1011192942\" rel=\"nofollow\">Hans Joachim Samaga</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: http://d-nb.info/gnd/\n#TIMESTAMP: 2025-10-10T11:25:33Z"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: http://d-nb.info/gnd/\n#TIMESTAMP: 2025-12-03T15:53:11Z\n"
   },
   {
     "provider_type": "Universitätsgeschichte und Wissenschaftsgeschichte",
@@ -1860,7 +1869,7 @@
     "beacon_description": "Rostocker Matrikelportal 1419-1945 (>3.900 Einträge, z. B. Olaus Magnus )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://matrikel.uni-rostock.de/matrikel_rostock_pnd_beacon.txt\" rel=\"nofollow\">Rostocker Matrikelportal 1419-1945</a> (&gt;3.900 Einträge, z. B. <a class=\"external text\" href=\"http://matrikel.uni-rostock.de/pnd/118576194\" rel=\"nofollow\">Olaus Magnus</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: PND-BEACON\n#VERSION: 0.1\n#FEED: http://matrikel.uni-rostock.de/matrikel_rostock_pnd_beacon.txt\n#TARGET: http://matrikel.uni-rostock.de/gnd/{ID}\n#PREFIX: http://d-nb.info/gnd/\n#NAME: Matrikelportal Rostock\n#DESCRIPTION: Datenbankedition der Einträge in die Matrikel und die Fakultätsbücher der Universität Rostock 1419-1968 und 1992 bis heute sowie der Universität Bützow 1760-89 (im Aufbau).\n#CONTACT: Universitätsbibliothek Rostock, Digitale Bibliothek <digibib.ub@uni-rostock.de>\n#INSTITUTION: Universitätsbibliothek Rostock\n#ISIL: DE-28\n#MESSAGE: Matrikelportal Rostock (MPR) ab 1419\n#UPDATE: monthly\n#TIMESTAMP: 2025-10-10T11:25:33Z\n#REVISIT: 2025-10-24T11:25:33Z"
+    "beacon_header": "#FORMAT: PND-BEACON\n#VERSION: 0.1\n#FEED: http://matrikel.uni-rostock.de/matrikel_rostock_pnd_beacon.txt\n#TARGET: http://matrikel.uni-rostock.de/gnd/{ID}\n#PREFIX: http://d-nb.info/gnd/\n#NAME: Matrikelportal Rostock\n#DESCRIPTION: Datenbankedition der Einträge in die Matrikel und die Fakultätsbücher der Universität Rostock 1419-1968 und 1992 bis heute sowie der Universität Bützow 1760-89 (im Aufbau).\n#CONTACT: Universitätsbibliothek Rostock, Digitale Bibliothek <digibib.ub@uni-rostock.de>\n#INSTITUTION: Universitätsbibliothek Rostock\n#ISIL: DE-28\n#MESSAGE: Matrikelportal Rostock (MPR) ab 1419\n#UPDATE: monthly\n#TIMESTAMP: 2025-12-03T15:53:11Z\n#REVISIT: 2025-12-17T15:53:11Z\n"
   },
   {
     "provider_type": "Universitätsgeschichte und Wissenschaftsgeschichte",
@@ -1923,7 +1932,7 @@
     "beacon_description": "Kieler Gelehrtenverzeichnis (>1.200 Einträge, z. B. Max Planck (1858-1947) )",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://cau.gelehrtenverzeichnis.de/webdav/beacon.txt\" rel=\"nofollow\">Kieler Gelehrtenverzeichnis</a> (&gt;1.200 Einträge, z. B. <a class=\"external text\" href=\"https://cau.gelehrtenverzeichnis.de/person/7f5280f7-3648-46dd-815c-cd9e45867c8b\" rel=\"nofollow\">Max Planck (1858-1947)</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Kieler Gelehrtenverzeichnis\n#PREFIX: http://d-nb.info/gnd/ \n#FEED: https://cau.gelehrtenverzeichnis.de/webdav/beacon.txt\n#CONTACT: Thorge Petersen <petersen@rz.uni-kiel.de>\n#TARGET:\n#MESSAGE: Personen im Kieler Gelehrtenverzeichnis \n#INSTITUTION: Abteilung fuer Regionalgeschichte mit Schwerpunkt zur Geschichte Schleswig-Holsteins in Mittelalter und Frueher Neuzeit, Christian-Albrechts-Universitaet zu Kiel\n#DESCRIPTION: Online-Sammlung biographischer Daten von Kieler Hochschullehrerinnen und Hochschullehrern.\n#REVISIT: weekly\n#TIMESTAMP: 2025-10-06"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Kieler Gelehrtenverzeichnis\n#PREFIX: http://d-nb.info/gnd/ \n#FEED: https://cau.gelehrtenverzeichnis.de/webdav/beacon.txt\n#CONTACT: Thorge Petersen <petersen@rz.uni-kiel.de>\n#TARGET:\n#MESSAGE: Personen im Kieler Gelehrtenverzeichnis \n#INSTITUTION: Abteilung fuer Regionalgeschichte mit Schwerpunkt zur Geschichte Schleswig-Holsteins in Mittelalter und Frueher Neuzeit, Christian-Albrechts-Universitaet zu Kiel\n#DESCRIPTION: Online-Sammlung biographischer Daten von Kieler Hochschullehrerinnen und Hochschullehrern.\n#REVISIT: weekly\n#TIMESTAMP: 2025-12-01"
   },
   {
     "provider_type": "Universitätsgeschichte und Wissenschaftsgeschichte",
@@ -1932,7 +1941,7 @@
     "beacon_description": "Catalogus Professorum der TU Berlin (ca. 1.000 Personen)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://cp.tu-berlin.de/beacon/beacon.txt\" rel=\"nofollow\">Catalogus Professorum der TU Berlin</a> (ca. 1.000 Personen)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#FEED: https://cp.tu-berlin.de/beacon/beacon.txt\n#TARGET: https://cp.tu-berlin.de/person/{ID}\n#INSTITUTION: Universitätsarchiv der Technischen Universität Berlin\n#DESCRIPTION: Personen im Catalogus Professorum der Technischen Universität Berlin\n#ISIL: DE-2201\n#CONTACT: onIT <onitsupport AT ub DOT tu-berlin DOT de>\n#VERSION: 0.1\n#EXAMPLES: 172432200|110858964|110442121\n#UPDATE: monthly\n#TIMESTAMP: 2024-09-30"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#FEED: https://cp.tu-berlin.de/beacon/beacon.txt\n#TARGET: https://cp.tu-berlin.de/person/{ID}\n#INSTITUTION: Universitätsarchiv der Technischen Universität Berlin\n#DESCRIPTION: Personen im Catalogus Professorum der Technischen Universität Berlin\n#ISIL: DE-2201\n#CONTACT: onIT <onitsupport AT ub DOT tu-berlin DOT de>\n#VERSION: 0.1\n#EXAMPLES: 172432200|110858964|110442121\n#UPDATE: monthly\n#TIMESTAMP: 2024-09-30\n"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -1950,7 +1959,7 @@
     "beacon_description": "Personen aus der Carl-Maria-von-Weber-Gesamtausgabe (>3.700 Einträge, z. B. Carl Maria von Weber , Kontakt )",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://weber-gesamtausgabe.de/pnd_beacon.txt\" rel=\"nofollow\">Personen aus der Carl-Maria-von-Weber-Gesamtausgabe</a> (&gt;3.700 Einträge, z. B. <a class=\"external text\" href=\"http://weber-gesamtausgabe.de/de/pnd/118629662\" rel=\"nofollow\">Carl Maria von Weber</a>, <a href=\"/wiki/Benutzer:Stadlerpeter\" title=\"Benutzer:Stadlerpeter\">Kontakt</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: https://weber-gesamtausgabe.de/de/gnd/{ID}\n#FEED: http://weber-gesamtausgabe.de/pnd_beacon.txt\n#CONTACT: Peter Stadler <stadler [ at ] weber-gesamtausgabe.de>\n#INSTITUTION: Carl-Maria-von-Weber-Gesamtausgabe (WeGA)\n#DESCRIPTION: Personendatensätze der Carl-Maria-von-Weber-Gesamtausgabe\n#TIMESTAMP: 2025-10-09T03:03:32.841Z"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: https://weber-gesamtausgabe.de/de/gnd/{ID}\n#FEED: http://weber-gesamtausgabe.de/pnd_beacon.txt\n#CONTACT: Peter Stadler <stadler [ at ] weber-gesamtausgabe.de>\n#INSTITUTION: Carl-Maria-von-Weber-Gesamtausgabe (WeGA)\n#DESCRIPTION: Personendatensätze der Carl-Maria-von-Weber-Gesamtausgabe\n#TIMESTAMP: 2025-12-02T04:41:29.039Z"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -2031,7 +2040,7 @@
     "beacon_description": "Korrespondenzpartner bzw. alle genannten Personen in der Edition der Briefe Ferdinand Lassalles (ca. 100/170 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/lassalle/beacon.php\" rel=\"nofollow\">Korrespondenzpartner</a> bzw. <a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/lassalle/beacon_all.php\" rel=\"nofollow\">alle genannten Personen</a> in der <a class=\"external text\" href=\"http://www.historische-kommission-muenchen-editionen.de/lassalle/\" rel=\"nofollow\">Edition der Briefe Ferdinand Lassalles</a>  (ca. 100/170 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/lassalle/anzeige/person.php?pnd={ID}\n#FEED: http://www.historische-kommission-muenchen-editionen.de/lassalle/beacon.php\n#PREFIX: http://d-nb.info/gnd/\n#CONTACT: matthias.reinert@hk.badw.de\n#MESSAGE: Personen in der Onlinefassung: Ferdinand Lassalle - Nachgelassene Briefe und Schriften\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften.\n#DESCRIPTION: alle Personen in der Onlinefassung: Ferdinand Lassalle - Nachgelassene Briefe und Schriften (99)\n#DATE: 2025-10-10T11:11:11\n#REVISIT: 2026-04-10T11:11:11"
+    "beacon_header": "#FORMAT: BEACON\n#TARGET: http://www.historische-kommission-muenchen-editionen.de/lassalle/anzeige/person.php?pnd={ID}\n#FEED: http://www.historische-kommission-muenchen-editionen.de/lassalle/beacon.php\n#PREFIX: http://d-nb.info/gnd/\n#CONTACT: matthias.reinert@hk.badw.de\n#MESSAGE: Personen in der Onlinefassung: Ferdinand Lassalle - Nachgelassene Briefe und Schriften\n#INSTITUTION: Historische Kommission bei der Bayerischen Akademie der Wissenschaften.\n#DESCRIPTION: alle Personen in der Onlinefassung: Ferdinand Lassalle - Nachgelassene Briefe und Schriften (99)\n#DATE: 2025-12-03T11:11:11\n#REVISIT: 2026-06-03T11:11:11"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -2094,7 +2103,7 @@
     "beacon_description": "BEACON-Feed des Projekts Hidden Kosmos — Reconstructing Alexander von Humboldt's »Kosmos-Lectures« , Edition sämtlicher Nachschriften der sog. Kosmos-Vorträge Alexander von Humboldts; Kooperation der Humboldt-Universität zu Berlin und des Deutschen Textarchivs. (742 Einträge) NB: Der BEACON-Feed enthält nur die Personen, zu denen GND-Nummern ermittelt werden konnten; das gesamte Personenregister findet man hier .",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.deutschestextarchiv.de/kosmos/person/beacon\" rel=\"nofollow\">BEACON-Feed</a> des Projekts <a class=\"external text\" href=\"http://www.culture.hu-berlin.de/hidden-kosmos\" rel=\"nofollow\">Hidden Kosmos — Reconstructing Alexander von Humboldt's »Kosmos-Lectures«</a>, Edition sämtlicher Nachschriften der sog. Kosmos-Vorträge Alexander von Humboldts; Kooperation der Humboldt-Universität zu Berlin und des Deutschen Textarchivs. (742 Einträge) <i>NB: Der BEACON-Feed enthält nur die Personen, zu denen GND-Nummern ermittelt werden konnten; das gesamte Personenregister findet man <a class=\"external text\" href=\"http://www.deutschestextarchiv.de/kosmos/person\" rel=\"nofollow\">hier</a>.</i></li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#FEED: http://www.deutschestextarchiv.de/kosmos/person/beacon\n#INSTITUTION: Berlin-Brandenburgische Akademie der Wissenschaften\n#NAME: Hidden Kosmos\n#CONTACT: Frank Wiegand <wiegand@bbaw.de>\n#TIMESTAMP: 2025-10-10T11:25:40Z\n#TARGET: http://www.deutschestextarchiv.de/kosmos/person#gnd-{ID}"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#FEED: http://www.deutschestextarchiv.de/kosmos/person/beacon\n#INSTITUTION: Berlin-Brandenburgische Akademie der Wissenschaften\n#NAME: Hidden Kosmos\n#CONTACT: Frank Wiegand <wiegand@bbaw.de>\n#TIMESTAMP: 2025-12-03T15:53:18Z\n#TARGET: http://www.deutschestextarchiv.de/kosmos/person#gnd-{ID}"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -2130,7 +2139,7 @@
     "beacon_description": "Personen im Register der edition humboldt digital hg. v. Ottmar Ette. Berlin-Brandenburgische Akademie der Wissenschaften.",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://edition-humboldt.de/api/v1/beacon.xql\" rel=\"nofollow\">Personen</a> im Register der <i><a class=\"external text\" href=\"https://edition-humboldt.de\" rel=\"nofollow\">edition humboldt digital</a></i> hg. v. Ottmar Ette. Berlin-Brandenburgische Akademie der Wissenschaften.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://edition-humboldt.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/{ID}\n#FEED: https://edition-humboldt.de/register/personen/beacon.xql?type=all&authority=gnd\n#CONTACT: dumont@bbaw.de\n#INSTITUTION: Berlin-Brandenburgische Akademie der Wissenschaften\n#NAME: edition humboldt digital hg. von Ottmar Ette\n#DESCRIPTION: Alle mit Norm-ID versehenen Datensätze im Personenregister \n#TIMESTAMP:  "
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://edition-humboldt.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/{ID}\n#FEED: https://edition-humboldt.de/register/personen/beacon.xql?type=all&authority=gnd\n#CONTACT: dumont@bbaw.de\n#INSTITUTION: Berlin-Brandenburgische Akademie der Wissenschaften\n#NAME: edition humboldt digital hg. von Ottmar Ette\n#DESCRIPTION: Alle mit Norm-ID versehenen Datensätze im Personenregister \n#TIMESTAMP:  \n"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -2139,7 +2148,7 @@
     "beacon_description": "Personen im Register von August Wilhelm Ifflands dramaturgisches Archiv bearbeitet von Klaus Gerlach. Berlin-Brandenburgische Akademie der Wissenschaften.",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://iffland.bbaw.de/api/beacon.xql\" rel=\"nofollow\">Personen</a> im Register von <i><a class=\"external text\" href=\"https://iffland.bbaw.de\" rel=\"nofollow\">August Wilhelm Ifflands dramaturgisches Archiv</a></i> bearbeitet von Klaus Gerlach. Berlin-Brandenburgische Akademie der Wissenschaften.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/{ID}\n#FEED: https://iffland.bbaw.de/register/personen/beacon.xql?type=all&authority=gnd\n#CONTACT: dumont@bbaw.de\n#INSTITUTION: Berlin-Brandenburgische Akademie der Wissenschaften\n#NAME: August Wilhelm Ifflands dramaturgisches Archiv\n#DESCRIPTION: Alle mit Norm-ID versehenen Datensätze im Personenregister \n#TIMESTAMP:  "
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/{ID}\n#FEED: https://iffland.bbaw.de/register/personen/beacon.xql?type=all&authority=gnd\n#CONTACT: dumont@bbaw.de\n#INSTITUTION: Berlin-Brandenburgische Akademie der Wissenschaften\n#NAME: August Wilhelm Ifflands dramaturgisches Archiv\n#DESCRIPTION: Alle mit Norm-ID versehenen Datensätze im Personenregister \n#TIMESTAMP:  \n"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -2148,7 +2157,7 @@
     "beacon_description": "Personen im Register von Lebenswelten, Erfahrungsräume und politische Horizonte der ostpreußischen Adelsfamilie Lehndorff vom 18. bis in das 20.Jahrhundert. Digitale Edition bearbeitet von Gaby Huch. Berlin-Brandenburgische Akademie der Wissenschaften.",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://lebenswelten-lehndorff.bbaw.de/api/beacon.xql\" rel=\"nofollow\">Personen</a> im Register von <i><a class=\"external text\" href=\"https://lebenswelten-lehndorff.bbaw.de\" rel=\"nofollow\">Lebenswelten, Erfahrungsräume und politische Horizonte der ostpreußischen Adelsfamilie Lehndorff vom 18. bis in das 20.Jahrhundert. Digitale Edition</a></i>  bearbeitet von Gaby Huch. Berlin-Brandenburgische Akademie der Wissenschaften.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://lebenswelten-digital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/{ID}\n#FEED: https://lebenswelten-digital.bbaw.de/api/beacon.xql?type=all&authority=gnd\n#CONTACT: telota@bbaw.de\n#INSTITUTION: Berlin-Brandenburgische Akademie der Wissenschaften\n#NAME: Adlige und bäuerliche Lebenswelten in den Akten ostpreußischer Gutsarchive (2017-2023)\n#UPDATE: August 2023 "
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://lebenswelten-digital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/{ID}\n#FEED: https://lebenswelten-digital.bbaw.de/api/beacon.xql?type=all&authority=gnd\n#CONTACT: telota@bbaw.de\n#INSTITUTION: Berlin-Brandenburgische Akademie der Wissenschaften\n#NAME: Adlige und bäuerliche Lebenswelten in den Akten ostpreußischer Gutsarchive (2017-2023)\n#UPDATE: August 2023 \n"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -2166,7 +2175,7 @@
     "beacon_description": "Personen im Register der Edition DER STURM. Digitale Quellenedition zur Geschichte der Internationalen Avantgarde . Akademie der Wissenschaften und der Literatur Mainz.",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://sturm-edition.de/beacon/personen.txt\" rel=\"nofollow\">Personen</a> im Register der Edition <i><a class=\"external text\" href=\"https://sturm-edition.de\" rel=\"nofollow\">DER STURM. Digitale Quellenedition zur Geschichte der Internationalen Avantgarde</a></i>. Akademie der Wissenschaften und der Literatur Mainz.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#DESCRIPTION: DER STURM. Digitale Quellenedition zur Geschichte der internationalen Avantgarde\n#CREATOR: Torsten Schrade &lt;Torsten.Schrade@adwmainz.de&gt;\n#CONTACT: Torsten Schrade &lt;Torsten.Schrade@adwmainz.de&gt;\n#FEED: https://sturm-edition.de/beacon/personen.txt\n#UPDATE: monthly\n#INSTITUTION: Digital Academy - Academy of Sciences and Literature Mainz"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#DESCRIPTION: DER STURM. Digitale Quellenedition zur Geschichte der internationalen Avantgarde\n#CREATOR: Torsten Schrade &lt;Torsten.Schrade@adwmainz.de&gt;\n#CONTACT: Torsten Schrade &lt;Torsten.Schrade@adwmainz.de&gt;\n#FEED: https://sturm-edition.de/beacon/personen.txt\n#UPDATE: monthly\n#INSTITUTION: Digital Academy - Academy of Sciences and Literature Mainz\n"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -2193,7 +2202,7 @@
     "beacon_description": "Personen, Institutionen, Publikationen der Editions- und Forschungsplattform hallerNet (> 15'000 Einträge, im Aufbau)",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://hallernet.org/lod/gnd\" rel=\"nofollow\">Personen, Institutionen, Publikationen</a> der Editions- und Forschungsplattform <a class=\"external text\" href=\"https://hallernet.org\" rel=\"nofollow\">hallerNet</a> (&gt; 15'000 Einträge, im Aufbau)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Editions- und Forschungsplattform hallerNet\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://hallernet.org/{ID}\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#FEED: https://hallernet.org/lod/gnd\n#CONTACT: <tech@hallernet.org> (Christian Forney, Peter Dängeli)\n#MESSAGE: Eintrag auf der Editions- und Forschungsplattform hallerNet\n#DESCRIPTION: Eintrag auf der Editions- und Forschungsplattform hallerNet\n#INSTITUTION: Editions- und Forschungsplattform hallerNet, Universität Bern\n#TIMESTAMP: 2025-10-10T13:25:42.09+02:00\n#UPDATE: always\n#EXAMPLES: 118643657|person_00002"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Editions- und Forschungsplattform hallerNet\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://hallernet.org/{ID}\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#FEED: https://hallernet.org/lod/gnd\n#CONTACT: <tech@hallernet.org> (Christian Forney, Peter Dängeli)\n#MESSAGE: Eintrag auf der Editions- und Forschungsplattform hallerNet\n#DESCRIPTION: Eintrag auf der Editions- und Forschungsplattform hallerNet\n#INSTITUTION: Editions- und Forschungsplattform hallerNet, Universität Bern\n#TIMESTAMP: 2025-12-03T16:53:17.668+01:00\n#UPDATE: always\n#EXAMPLES: 118643657|person_00002"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -2202,7 +2211,7 @@
     "beacon_description": "Personen, Werke, Orte der digitalen Edition von Hermann Burgers Lokalbericht .",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.lokalbericht.ch/lod/BEACON-GND-LB.txt\" rel=\"nofollow\">Personen, Werke, Orte</a> der digitalen Edition von Hermann Burgers <a class=\"external text\" href=\"http://www.lokalbericht.ch\" rel=\"nofollow\">Lokalbericht</a>.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Hermann Burger. Lokalbericht. Digitale Edition\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://www.lokalbericht.ch/\n#FEED: http://www.lokalbericht.ch/lod/BEACON-GND-LB.txt\n#CONTACT: Peter DÃ¤ngeli <edition-lokalbericht@uni-koeln.de>\n#MESSAGE: ErwÃ¤hnung in der digitalen Edition \"Lokalbericht\"\n#DESCRIPTION: TBD\n#INSTITUTION: Schweizerisches Literaturarchiv (SLA)\n#ISIL: CH-000015-0\n#RELATION: http://www.w3.org/2002/07/owl#sameAs\n#TIMESTAMP: 2025-10-10T11:25:39.003Z\n#EXAMPLES: TBD"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: Hermann Burger. Lokalbericht. Digitale Edition\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://www.lokalbericht.ch/\n#FEED: http://www.lokalbericht.ch/lod/BEACON-GND-LB.txt\n#CONTACT: Peter DÃ¤ngeli <edition-lokalbericht@uni-koeln.de>\n#MESSAGE: ErwÃ¤hnung in der digitalen Edition \"Lokalbericht\"\n#DESCRIPTION: TBD\n#INSTITUTION: Schweizerisches Literaturarchiv (SLA)\n#ISIL: CH-000015-0\n#RELATION: http://www.w3.org/2002/07/owl#sameAs\n#TIMESTAMP: 2025-12-03T15:53:14.775Z\n#EXAMPLES: TBD\n"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -2211,7 +2220,7 @@
     "beacon_description": "Personen im Register der digitalen Briefedition \"Industriegeschichte Privat: Die Familie Engels in Briefen. Kritische kommentierte Online-Edition . Briefe 1791–1858\" (> 100 Einträge, im Aufbau).",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://api.familie-engels-briefe.de/beacon.txt\" rel=\"nofollow\">Personen</a> im Register der digitalen Briefedition \"Industriegeschichte Privat: Die Familie Engels in Briefen. Kritische kommentierte <a class=\"external text\" href=\"https://familie-engels-briefe.de\" rel=\"nofollow\">Online-Edition</a>. Briefe 1791–1858\" (&gt; 100 Einträge, im Aufbau).</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://api.familie-engels-briefe.de/gnd/{ID}\n#VERSION: 1.0\n#FEED: https://api.familie-engels-briefe.de/beacon.txt\n#INSTITUTION: Bergische Universität Wuppertal\n#NAME: Industriegeschichte Privat: Die Familie Engels in Briefen. Kritische kommentierte Online-Edition\n#TIMESTAMP: 2025-10-10\n#CONTACT: tim.helfensdoerfer@uni-wuppertal.de"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://api.familie-engels-briefe.de/gnd/{ID}\n#VERSION: 1.0\n#FEED: https://api.familie-engels-briefe.de/beacon.txt\n#INSTITUTION: Bergische Universität Wuppertal\n#NAME: Industriegeschichte Privat: Die Familie Engels in Briefen. Kritische kommentierte Online-Edition\n#TIMESTAMP: 2025-12-03\n#CONTACT: tim.helfensdoerfer@uni-wuppertal.de"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -2220,7 +2229,7 @@
     "beacon_description": "Personen , Orte und Sachbegriffe in den Registern der Edition Die sozinianischen Briefwechsel. Zwischen Theologie, frühmoderner Naturwissenschaft und politischer Korrespondenz . Akademie der Wissenschaften und der Literatur Mainz.",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://gitlab.rlp.net/adwmainz/digicademy/sbw/csv-data-dump/-/raw/main/data/beacon/persons.txt\" rel=\"nofollow\">Personen</a>, <a class=\"external text\" href=\"https://gitlab.rlp.net/adwmainz/digicademy/sbw/csv-data-dump/-/raw/main/data/beacon/places.txt\" rel=\"nofollow\">Orte</a> und <a class=\"external text\" href=\"https://gitlab.rlp.net/adwmainz/digicademy/sbw/csv-data-dump/-/raw/main/data/beacon/terms.txt\" rel=\"nofollow\">Sachbegriffe</a> in den Registern der Edition <i><a class=\"external text\" href=\"https://sozinianer.de\" rel=\"nofollow\">Die sozinianischen Briefwechsel. Zwischen Theologie, frühmoderner Naturwissenschaft und politischer Korrespondenz</a></i>. Akademie der Wissenschaften und der Literatur Mainz.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#DESCRIPTION: Die sozinianischen Briefwechsel. Zwischen Theologie, frühmoderner Naturwissenschaft und politischer Korrespondenz\n#CREATOR: Julian Jarosch <Julian.Jarosch@adwmainz.de>\n#CONTACT: <sbw@adwmainz.de>\n#FEED: https://gitlab.rlp.net/adwmainz/digicademy/sbw/csv-data-dump/-/raw/main/data/beacon/persons.txt\n#UPDATE: monthly\n#INSTITUTION: Digital Academy – Academy of Sciences and Literature Mainz"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#DESCRIPTION: Die sozinianischen Briefwechsel. Zwischen Theologie, frühmoderner Naturwissenschaft und politischer Korrespondenz\n#CREATOR: Julian Jarosch <Julian.Jarosch@adwmainz.de>\n#CONTACT: <sbw@adwmainz.de>\n#FEED: https://gitlab.rlp.net/adwmainz/digicademy/sbw/csv-data-dump/-/raw/main/data/beacon/persons.txt\n#UPDATE: monthly\n#INSTITUTION: Digital Academy – Academy of Sciences and Literature Mainz\n"
   },
   {
     "provider_type": "Editionsprojekte",
@@ -2238,7 +2247,7 @@
     "beacon_description": "Akteure (Personen und Organisationen) der Karl Barth-Gesamtausgabe",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://kbga.karl-barth.ch/api/actors/beacon\" rel=\"nofollow\">Akteure (Personen und Organisationen)</a> der <i><a class=\"external text\" href=\"https://kbga.karl-barth.ch\" rel=\"nofollow\">Karl Barth-Gesamtausgabe</a></i></li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://kbga.karl-barth.ch/actors/{ID}\n#FEED: https://kbga.karl-barth.ch/api/actors/beacon\n#INSTITUTION: Karl Barth-Archiv\n#CONTACT: Karl Barth-Archiv <bartharchiv-theol@unibas.ch>\n#TimeStamp: 2025-10-10T13:25:41.4+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://kbga.karl-barth.ch/actors/{ID}\n#FEED: https://kbga.karl-barth.ch/api/actors/beacon\n#INSTITUTION: Karl Barth-Archiv\n#CONTACT: Karl Barth-Archiv <bartharchiv-theol@unibas.ch>\n#TimeStamp: 2025-12-03T16:53:15.915+01:00"
   },
   {
     "provider_type": "Volltextsammlungen",
@@ -2301,7 +2310,7 @@
     "beacon_description": "Wikisource Autoren- und Themenseiten (> 5.600 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://tools.wmflabs.org/persondata/beacon/dewikisource.txt\">Wikisource Autoren- und Themenseiten</a> (&gt; 5.600 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: http://persondata.toolforge.org/redirect/gnd/ws/{ID}\n#FEED: http://persondata.toolforge.org/beacon/dewikisource.txt\n#CONTACT: Christian Thiele <apper@apper.de>\n#INSTITUTION: Wikisource\n#TIMESTAMP: 2025-10-10T05:07:06"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: http://persondata.toolforge.org/redirect/gnd/ws/{ID}\n#FEED: http://persondata.toolforge.org/beacon/dewikisource.txt\n#CONTACT: Christian Thiele <apper@apper.de>\n#INSTITUTION: Wikisource\n#TIMESTAMP: 2025-12-03T04:54:41"
   },
   {
     "provider_type": "Volltextsammlungen",
@@ -2328,7 +2337,7 @@
     "beacon_description": "Deutsches Textarchiv - Autoren (1247 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.deutschestextarchiv.de/api/beacon\" rel=\"nofollow\">Deutsches Textarchiv - Autoren</a> (1247 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#FEED: https://www.deutschestextarchiv.de/api/beacon\n#INSTITUTION: Berlin-Brandenburgische Akademie der Wissenschaften\n#NAME: Deutsches Textarchiv\n#CONTACT: Frank Wiegand <wiegand@bbaw.de>\n#TIMESTAMP: 2025-10-10T11:25:43Z\n#TARGET: https://www.deutschestextarchiv.de/api/pnd/{ID}"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#FEED: https://www.deutschestextarchiv.de/api/beacon\n#INSTITUTION: Berlin-Brandenburgische Akademie der Wissenschaften\n#NAME: Deutsches Textarchiv\n#CONTACT: Frank Wiegand <wiegand@bbaw.de>\n#TIMESTAMP: 2025-12-03T15:53:17Z\n#TARGET: https://www.deutschestextarchiv.de/api/pnd/{ID}"
   },
   {
     "provider_type": "Noten",
@@ -2364,7 +2373,7 @@
     "beacon_description": "Wikimedia Commons (> 31.000 Einträge, z. B. Abraham Lincoln ; zur Zeit nur für Personen, für die ein Artikel in de.wikipedia existiert, der mit den Commons verknüpft ist)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://tools.wmflabs.org/persondata/beacon/dewiki_commons.txt\">Wikimedia Commons</a> (&gt; 31.000 Einträge, z. B. <a class=\"external text\" href=\"//tools.wmflabs.org/persondata/p/Abraham_Lincoln\">Abraham Lincoln</a>; zur Zeit nur für Personen, für die ein Artikel in de.wikipedia existiert, der mit den Commons verknüpft ist)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: https://persondata.toolforge.org/redirect/gnd/commons/{ID}\n#FEED: http://persondata.toolforge.org/beacon/dewiki_commons.txt\n#CONTACT: Christian Thiele <apper@apper.de>\n#INSTITUTION: Wikimedia Commons\n#TIMESTAMP: 2025-10-10T05:06:54"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: https://persondata.toolforge.org/redirect/gnd/commons/{ID}\n#FEED: http://persondata.toolforge.org/beacon/dewiki_commons.txt\n#CONTACT: Christian Thiele <apper@apper.de>\n#INSTITUTION: Wikimedia Commons\n#TIMESTAMP: 2025-12-03T04:54:29"
   },
   {
     "provider_type": "Portraits, Abbildungen von Werken, Audiodateien",
@@ -2373,7 +2382,7 @@
     "beacon_description": "Virtuelles Kupferstichkabinett der Herzog-August-Bibliothek Wolfenbüttel und des Herzog-Anton-Ulrich-Museums Braunschweig (ca. 5000 PND-Personen, insgesamt sind rund 40.000 Blätter digitalisiert und erschlossen)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.virtuelles-kupferstichkabinett.de/beacon.php\" rel=\"nofollow\">Virtuelles Kupferstichkabinett</a> der Herzog-August-Bibliothek Wolfenbüttel und des Herzog-Anton-Ulrich-Museums Braunschweig (ca. 5000 PND-Personen, insgesamt sind rund 40.000 Blätter digitalisiert und erschlossen)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#FEED: http://www.virtuelles-kupferstichkabinett.de/service/beacon\n#TARGET: http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd={ID}\n#PREFIX: http://d-nb.info/gnd/\n#NAME: Virtuelles Kupferstichkabinett\n#DESCRIPTION: Digitalisierung und Erschließung der graphischen Sammlungen des HAUM und der HAB\n#CONTACT: Wolfenbütteler Digitale Bibliothek (maus@hab.de)\n#INSTITUTION: Herzog August Bibliothek Wolfenbuettel\n#INSTITUTION: Herzog Anton Ulrich Museum Braunschweig\n#ISIL: DE-23\n#MESSAGE: Eintrag im Virtuellen Kupferstichkabinett (VKK)\n#UPDATE: weekly\n#TIMESTAMP: 2025-10-10T13:25:42+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#FEED: http://www.virtuelles-kupferstichkabinett.de/service/beacon\n#TARGET: http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd={ID}\n#PREFIX: http://d-nb.info/gnd/\n#NAME: Virtuelles Kupferstichkabinett\n#DESCRIPTION: Digitalisierung und Erschließung der graphischen Sammlungen des HAUM und der HAB\n#CONTACT: Wolfenbütteler Digitale Bibliothek (maus@hab.de)\n#INSTITUTION: Herzog August Bibliothek Wolfenbuettel\n#INSTITUTION: Herzog Anton Ulrich Museum Braunschweig\n#ISIL: DE-23\n#MESSAGE: Eintrag im Virtuellen Kupferstichkabinett (VKK)\n#UPDATE: weekly\n#TIMESTAMP: 2025-12-03T16:53:16+01:00"
   },
   {
     "provider_type": "Portraits, Abbildungen von Werken, Audiodateien",
@@ -2382,7 +2391,7 @@
     "beacon_description": "Digitaler Portraitindex druckgraphischer Bildnisse der Frühen Neuzeit, bereitgestellt vom Deutschen Dokumentationszentrum für Kunstgeschichte - Bildarchiv Foto Marburg (ca. 208.000 Blätter mit 40.400 verschiedenen GND-referenzierten Dargestellten und Künstlern; oder BEACON-Datei ausschließlich der Dargestellten (ca. 164.000 Blätter mit 30.300 verschiedenen GND-referenzierten Personen). Beispiel: Anna Amalia von Braunschweig-Wolfenbüttel )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.portraitindex.de/pnd_beacon.txt\" rel=\"nofollow\">Digitaler Portraitindex</a> druckgraphischer Bildnisse der Frühen Neuzeit, bereitgestellt vom <a class=\"external text\" href=\"http://www.fotomarburg.de\" rel=\"nofollow\">Deutschen Dokumentationszentrum für Kunstgeschichte - Bildarchiv Foto Marburg</a> (ca. 208.000 Blätter mit 40.400 verschiedenen GND-referenzierten Dargestellten und Künstlern; oder <a class=\"external text\" href=\"http://www.portraitindex.de/pnd_beacon_portrait.txt\" rel=\"nofollow\">BEACON-Datei ausschließlich der Dargestellten</a> (ca. 164.000 Blätter mit 30.300 verschiedenen GND-referenzierten Personen). Beispiel: <a class=\"external text\" href=\"http://www.portraitindex.de/dokumente/pnd/118649485\" rel=\"nofollow\">Anna Amalia von Braunschweig-Wolfenbüttel</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#TARGET: https://www.portraitindex.de/dokumente/pnd/{ID}\n#CONTACT: c.glorius@fotomarburg.de\n#FORMAT: PND-BEACON\n#PREFIX: https://d-nb.info/gnd/\n#INSTITUTION: Deutsches Dokumentationszentrum fuer Kunstgeschichte - Bildarchiv Foto Marburg\n#DESCRIPTION: Digitaler Portraitindex - Alle Personen\n#TIMESTAMP: 2025-10-10T03:20:49Z\n#FEED: https://www.portraitindex.de/pnd_beacon.txt"
+    "beacon_header": "#TARGET: https://www.portraitindex.de/dokumente/pnd/{ID}\n#CONTACT: c.glorius@fotomarburg.de\n#FORMAT: PND-BEACON\n#PREFIX: https://d-nb.info/gnd/\n#INSTITUTION: Deutsches Dokumentationszentrum fuer Kunstgeschichte - Bildarchiv Foto Marburg\n#DESCRIPTION: Digitaler Portraitindex - Alle Personen\n#TIMESTAMP: 2025-12-03T03:20:49Z\n#FEED: https://www.portraitindex.de/pnd_beacon.txt"
   },
   {
     "provider_type": "Portraits, Abbildungen von Werken, Audiodateien",
@@ -2462,8 +2471,8 @@
     "beacon_name": "Die Gesichter des Deutschen Kunstarchivs",
     "beacon_description": "Die Gesichter des Deutschen Kunstarchivs des Germanischen Nationalmuseums (> 550 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://gesichter-des-dka.gnm.de/resolver?beacon\" rel=\"nofollow\">Die Gesichter des Deutschen Kunstarchivs</a> des Germanischen Nationalmuseums (&gt; 550 Einträge)</li>",
-    "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#FEED: http://gesichter-des-dka.gnm.de/resolver?beacon\n#TARGET: http://gesichter-des-dka.gnm.de/resolver?gnd={ID}\n#CONTACT: Juliane Hamisch <archive@gnm.de>\n#INSTITUTION: Germanisches Nationalmuseum - Deutsches Kunstarchiv\n#NAME: Virtuelle Ausstellung 'Die Gesichter des Deutschen Kunstarchivs'\n#HOMEPAGE: http://gesichter-des-dka.gnm.de\n#TIMESTAMP: 2025-10-10\n#UPDATE: always"
+    "beacon_alive": false,
+    "beacon_header": ""
   },
   {
     "provider_type": "Portraits, Abbildungen von Werken, Audiodateien",
@@ -2472,7 +2481,7 @@
     "beacon_description": "Artemis Bilddatenbank (> 1500 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://artemis.lmu.de/beacon\" rel=\"nofollow\">Artemis Bilddatenbank</a> (&gt; 1500 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://artemis.lmu.de/beacon/\n#TARGET: https://artemis.lmu.de/Q/GND={ID}\n#CONTACT: Prof. Dr. Ulrich Pfisterer <ulrich.pfisterer@lmu.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München - Institut für Kunstgeschichte\n#NAME: Artemis Bilddatenbank\n#TIMESTAMP: 2025-10-10T13:25:43+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: https://artemis.lmu.de/beacon/\n#TARGET: https://artemis.lmu.de/Q/GND={ID}\n#CONTACT: Prof. Dr. Ulrich Pfisterer <ulrich.pfisterer@lmu.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München - Institut für Kunstgeschichte\n#NAME: Artemis Bilddatenbank\n#TIMESTAMP: 2025-12-03T16:53:18+01:00"
   },
   {
     "provider_type": "Portraits, Abbildungen von Werken, Audiodateien",
@@ -2481,7 +2490,7 @@
     "beacon_description": "Bildindex der Kunst und Architektur , bereitgestellt vom Deutschen Dokumentationszentrum für Kunstgeschichte - Bildarchiv Foto Marburg (GND-Referenzen zu ca. 44.400 verschiedenen Personen, Körperschaften, Sachbegriffen, Bau- und Kunstwerken. Beispiel: Jagdschloss Falkenlust )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://www.bildindex.de/gnd_beacon.txt\" rel=\"nofollow\">Bildindex der Kunst und Architektur</a>, bereitgestellt vom <a class=\"external text\" href=\"http://www.fotomarburg.de\" rel=\"nofollow\">Deutschen Dokumentationszentrum für Kunstgeschichte - Bildarchiv Foto Marburg</a> (GND-Referenzen zu ca. 44.400 verschiedenen Personen, Körperschaften, Sachbegriffen, Bau- und Kunstwerken. Beispiel: <a class=\"external text\" href=\"http://www.bildindex.de/document/obj20098013\" rel=\"nofollow\">Jagdschloss Falkenlust</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#TARGET: https://www.bildindex.de/gnd-beacon/{ID}\n#CONTACT: c.glorius@fotomarburg.de\n#FORMAT: PND-BEACON\n#INSTITUTION: Deutsches Dokumentationszentrum fuer Kunstgeschichte - Bildarchiv Foto Marburg\n#DESCRIPTION: Bildindex der Kunst und Architektur - GND-referenzierte Personen, Koerperschaften, Geografika, Werke, Sachschlagworte\n#TIMESTAMP: 2025-10-03T21:00:01Z\n#FEED: https://www.bildindex.de/gnd_beacon.txt"
+    "beacon_header": "#TARGET: https://www.bildindex.de/gnd-beacon/{ID}\n#CONTACT: c.glorius@fotomarburg.de\n#FORMAT: PND-BEACON\n#INSTITUTION: Deutsches Dokumentationszentrum fuer Kunstgeschichte - Bildarchiv Foto Marburg\n#DESCRIPTION: Bildindex der Kunst und Architektur - GND-referenzierte Personen, Koerperschaften, Geografika, Werke, Sachschlagworte\n#TIMESTAMP: 2025-11-28T21:00:01Z\n#FEED: https://www.bildindex.de/gnd_beacon.txt"
   },
   {
     "provider_type": "Portraits, Abbildungen von Werken, Audiodateien",
@@ -2490,7 +2499,7 @@
     "beacon_description": "Graphikportal: an der Herstellung und Publikation grafischer Werke beteiligte Personen (ca. 12.200 Einträge, Beispiel Michelangelo Buoarroti ) und dargestellte Personen (ca. 3.800 Einträge, Beispiel Napoléon ), bereitgestellt vom Deutschen Dokumentationszentrum für Kunstgeschichte - Bildarchiv Foto Marburg",
     "beacon_raw": "<li>Graphikportal: an der <a class=\"external text\" href=\"https://graphikportal.org/gnd_beacon_event.txt\" rel=\"nofollow\">Herstellung und Publikation grafischer Werke beteiligte Personen</a> (ca. 12.200 Einträge, Beispiel <a class=\"external text\" href=\"https://www.graphikportal.org/gnd-beacon/118582143\" rel=\"nofollow\">Michelangelo Buoarroti</a>) und <a class=\"external text\" href=\"https://graphikportal.org/gnd_beacon_subject.txt\" rel=\"nofollow\">dargestellte Personen</a> (ca. 3.800 Einträge, Beispiel <a class=\"external text\" href=\"https://www.graphikportal.org/gnd-beacon/118586408\" rel=\"nofollow\">Napoléon</a>), bereitgestellt vom <a class=\"external text\" href=\"http://www.fotomarburg.de\" rel=\"nofollow\">Deutschen Dokumentationszentrum für Kunstgeschichte - Bildarchiv Foto Marburg</a></li>",
     "beacon_alive": true,
-    "beacon_header": "#TARGET: https://www.graphikportal.org/gnd-beacon/{ID}\n#CONTACT: bulle@fotomarburg.de\n#FORMAT: PND-BEACON\n#INSTITUTION: Deutsches Dokumentationszentrum fuer Kunstgeschichte - Bildarchiv Foto Marburg\n#DESCRIPTION: Graphikportal - Akteure (KÃ¼nstler, Verleger, Auftraggeber etc.)\n#TIMESTAMP: 2025-10-03T20:00:00Z\n#FEED: https://www.graphikportal.org/gnd_beacon_event.txt"
+    "beacon_header": "#TARGET: https://www.graphikportal.org/gnd-beacon/{ID}\n#CONTACT: bulle@fotomarburg.de\n#FORMAT: PND-BEACON\n#INSTITUTION: Deutsches Dokumentationszentrum fuer Kunstgeschichte - Bildarchiv Foto Marburg\n#DESCRIPTION: Graphikportal - Akteure (KÃ¼nstler, Verleger, Auftraggeber etc.)\n#TIMESTAMP: 2025-11-28T20:00:00Z\n#FEED: https://www.graphikportal.org/gnd_beacon_event.txt"
   },
   {
     "provider_type": "Blogs",
@@ -2616,7 +2625,7 @@
     "beacon_description": "ZUCCARO Datenbank für Kunst- und Architekturgeschichte, insbesondere der Stadt Rom , Bibliotheca Hertziana, Max-Planck-Institut für Kunstgeschichte, (ca. 3000 Personen)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://fm.biblhertz.it/fmi/xsl/beacon-person.xsl\" rel=\"nofollow\">ZUCCARO Datenbank für Kunst- und Architekturgeschichte, insbesondere der Stadt Rom</a>, Bibliotheca Hertziana, Max-Planck-Institut für Kunstgeschichte, (ca. 3000 Personen)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: GND-BEACON\n#INSTITUTION: Bibliotheca Hertziana - Max-Planck-Institut für Kunstgeschichte, Rom\n#CONTACT: Martin Raspe <raspe@biblhertz.it>\n#FEED: http://fm.biblhertz.it/fmi/xsl/beacon-person.xsl\n#VERSION: 0.1\n#NAME: ZUCCARO <http://zuccaro.biblhertz.it>\n#DESCRIPTION: In der Datenbank enthaltene Personen mit GND-Identifier\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://fm.biblhertz.it/fmi/xsl/persrecord.xsl?-lay=www&-find=&ID_GND={ID}\n#DATE: 2025-10-10T13:25:51+02:00"
+    "beacon_header": "#FORMAT: GND-BEACON\n#INSTITUTION: Bibliotheca Hertziana - Max-Planck-Institut für Kunstgeschichte, Rom\n#CONTACT: Martin Raspe <raspe@biblhertz.it>\n#FEED: http://fm.biblhertz.it/fmi/xsl/beacon-person.xsl\n#VERSION: 0.1\n#NAME: ZUCCARO <http://zuccaro.biblhertz.it>\n#DESCRIPTION: In der Datenbank enthaltene Personen mit GND-Identifier\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: http://fm.biblhertz.it/fmi/xsl/persrecord.xsl?-lay=www&-find=&ID_GND={ID}\n#DATE: 2025-12-03T16:53:27+01:00\n"
   },
   {
     "provider_type": "Sonstiges",
@@ -2661,7 +2670,7 @@
     "beacon_description": "BBLD (>4.100 Einträge [2021-04-11] (exakt: 4113) in ' BBLD - Baltisches Biografisches Lexikon digital')",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://bbld.de/beacon.isni.txt\" rel=\"nofollow\">BBLD</a> (&gt;4.100 Einträge [2021-04-11] (exakt: 4113) in '<a class=\"mw-redirect\" href=\"/wiki/BBLD\" title=\"BBLD\">BBLD</a> - Baltisches Biografisches Lexikon digital')</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: BBLD - Baltisches biografisches Lexikon digital\n#PREFIX: http://isni.org/isni/\n#TARGET: https://bbld.de/\n#FEED: https://bbld.de/beacon.isni.txt\n#CONTACT:\n#MESSAGE: Eintrag in: BBLD - Baltisches biografisches Lexikon digital\n#DESCRIPTION:\n#INSTITUTION: Baltische Historische Kommission\n#TIMESTAMP: 2025-10-10T11:25:44.685453+00:00\n#REVISIT:\n#REMARK:\n#QUANTITY: 3008"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#NAME: BBLD - Baltisches biografisches Lexikon digital\n#PREFIX: http://isni.org/isni/\n#TARGET: https://bbld.de/\n#FEED: https://bbld.de/beacon.isni.txt\n#CONTACT:\n#MESSAGE: Eintrag in: BBLD - Baltisches biografisches Lexikon digital\n#DESCRIPTION:\n#INSTITUTION: Baltische Historische Kommission\n#TIMESTAMP: 2025-12-03T15:53:20.038861+00:00\n#REVISIT:\n#REMARK:\n#QUANTITY: 3007"
   },
   {
     "provider_type": "Körperschaften, Orte etc. (GND)",
@@ -2670,7 +2679,7 @@
     "beacon_description": "Münchner Musik Lexikon (MUK) , das Digitale Nachlagewerk zu den Institutionen des Münchner Musiklebens (ca. 380 Einträge)",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://muk.gwi.uni-muenchen.de/beacon/\" rel=\"nofollow\">Münchner Musik Lexikon (MUK)</a>, das <i>Digitale Nachlagewerk zu den Institutionen des Münchner Musiklebens</i> (ca. 380 Einträge)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: http://muk.gwi.uni-muenchen.de/beacon/\n#TARGET: http://muk.gwi.uni-muenchen.de/Q/Normdaten={ID}\n#CONTACT: Prof. Dr. Josef Focht <mimul@uni-leipzig.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München - Musikwissenschaft - Bayerisches Musiker-Lexikon Online\n#NAME: Münchner Musik-Lexikon (MUK)\n#ISIL: DE-M512\n#TIMESTAMP: 2025-10-10T13:25:44+02:00\n#REVISIT: 2025-10-11T02:00:00+02:00"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#FEED: http://muk.gwi.uni-muenchen.de/beacon/\n#TARGET: http://muk.gwi.uni-muenchen.de/Q/Normdaten={ID}\n#CONTACT: Prof. Dr. Josef Focht <mimul@uni-leipzig.de>\n#INSTITUTION: Ludwig-Maximilians-Universität München - Musikwissenschaft - Bayerisches Musiker-Lexikon Online\n#NAME: Münchner Musik-Lexikon (MUK)\n#ISIL: DE-M512\n#TIMESTAMP: 2025-12-03T16:53:20+01:00\n#REVISIT: 2025-12-04T01:00:00+01:00"
   },
   {
     "provider_type": "Körperschaften, Orte etc. (GND)",
@@ -2697,7 +2706,7 @@
     "beacon_description": "Landesarchiv Baden-Württemberg, Online-Findmittelsystem",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www2.landesarchiv-bw.de/beacon/labw_gnd_orte.txt\" rel=\"nofollow\">Landesarchiv Baden-Württemberg, Online-Findmittelsystem</a></li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www2.landesarchiv-bw.de/gnd/?id={ID}\n#VERSION: 0.1\n#FEED: https://www2.landesarchiv-bw.de/beacon/labw_gnd_orte.txt\n#INSTITUTION: Landesarchiv Baden-Württemberg\n#CONTACT: Email: landesarchiv@la-bw.de\n#DESCRIPTION: Diese Datei enthält normdatenreferenzierte Ortsbezuege (Referenz: GND = Geminsame Normdatei der deutschen Nationalbibliothek) in den Erschliessungsinformationen des Online-Findmittelsystems des Landesarchivs Baden-Wuerttemberg\n#MESSAGE: Online-Findmittelsystem, Landesarchiv Baden-Wuerttemberg\n#TIMESTAMP: 2025/10/05"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www2.landesarchiv-bw.de/gnd/?id={ID}\n#VERSION: 0.1\n#FEED: https://www2.landesarchiv-bw.de/beacon/labw_gnd_orte.txt\n#INSTITUTION: Landesarchiv Baden-Württemberg\n#CONTACT: Email: landesarchiv@la-bw.de\n#DESCRIPTION: Diese Datei enthält normdatenreferenzierte Ortsbezuege (Referenz: GND = Geminsame Normdatei der deutschen Nationalbibliothek) in den Erschliessungsinformationen des Online-Findmittelsystems des Landesarchivs Baden-Wuerttemberg\n#MESSAGE: Online-Findmittelsystem, Landesarchiv Baden-Wuerttemberg\n#TIMESTAMP: 2025/11/30"
   },
   {
     "provider_type": "Körperschaften, Orte etc. (GND)",
@@ -2733,7 +2742,7 @@
     "beacon_description": "GND-Verschlagwortung in der Nordrhein-Westfälische Bibliographie (NWBib) (> 100.000 Einträge, Kontakt )",
     "beacon_raw": "<li><a class=\"external text\" href=\"http://lobid.org/download/beacons/nwbibSubjects.bf\" rel=\"nofollow\">GND-Verschlagwortung in der Nordrhein-Westfälische Bibliographie (NWBib)</a> (&gt; 100.000 Einträge, <a class=\"external text\" href=\"http://lobid.org/contact\" rel=\"nofollow\">Kontakt</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F{ID}\n#FEED: https://lobid.org/download/beacons/nwbibSubjects.bf\n#CONTACT: lobid-Team im hbz <lobid-admin at hbz-nrw.de>\n#NAME: Nordrhein-Westfälische Bibliographie (NWBib)\n#INSTITUTION: Hochschulbibliothekszentrum des Landes Nordrhein-Westfalen (hbz)\n#MESSAGE Literatur über diese Ressource in der Nordrhein-Westfälischen Bibliographie (NWBib)\n#DESCRIPTION: This is an automatically generated BEACON file for all contributors of works catalogued in the Northrhine-Westphalian Bibliography.\n#TIMESTAMP: 2025-09-13\n#REVISIT: 2025-10-13\n#UPDATE: monthly\n#LINK: https://xmlns.com/foaf/0.1/isPrimaryTopicOf\n#EXAMPLES: 118515470"
+    "beacon_header": "#FORMAT: BEACON\n#VERSION: 0.1\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F{ID}\n#FEED: https://lobid.org/download/beacons/nwbibSubjects.bf\n#CONTACT: lobid-Team im hbz <lobid-admin at hbz-nrw.de>\n#NAME: Nordrhein-Westfälische Bibliographie (NWBib)\n#INSTITUTION: Hochschulbibliothekszentrum des Landes Nordrhein-Westfalen (hbz)\n#MESSAGE Literatur über diese Ressource in der Nordrhein-Westfälischen Bibliographie (NWBib)\n#DESCRIPTION: This is an automatically generated BEACON file for all contributors of works catalogued in the Northrhine-Westphalian Bibliography.\n#TIMESTAMP: 2025-11-21\n#REVISIT: 2025-12-21\n#UPDATE: monthly\n#LINK: https://xmlns.com/foaf/0.1/isPrimaryTopicOf\n#EXAMPLES: 118515470\n"
   },
   {
     "provider_type": "Körperschaften, Orte etc. (GND)",
@@ -2751,7 +2760,7 @@
     "beacon_description": "Organisationen aus der Carl-Maria-von-Weber-Gesamtausgabe (> 150 Einträge, z. B. Berliner Liedertafel , Kontakt )",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://weber-gesamtausgabe.de/gkd_beacon.txt\" rel=\"nofollow\">Organisationen aus der Carl-Maria-von-Weber-Gesamtausgabe</a> (&gt; 150 Einträge, z. B. <a class=\"external text\" href=\"https://weber-gesamtausgabe.de/de/gnd/1078717923\" rel=\"nofollow\">Berliner Liedertafel</a>, <a href=\"/wiki/Benutzer:Stadlerpeter\" title=\"Benutzer:Stadlerpeter\">Kontakt</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: https://weber-gesamtausgabe.de/de/gnd/{ID}\n#FEED: http://weber-gesamtausgabe.de/gkd_beacon.txt\n#CONTACT: Peter Stadler <stadler [ at ] weber-gesamtausgabe.de>\n#INSTITUTION: Carl-Maria-von-Weber-Gesamtausgabe (WeGA)\n#DESCRIPTION: Datensätze Organisationen/Körperschaften der Carl-Maria-von-Weber-Gesamtausgabe\n#TIMESTAMP: 2025-10-08T14:29:45.243Z"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: https://weber-gesamtausgabe.de/de/gnd/{ID}\n#FEED: http://weber-gesamtausgabe.de/gkd_beacon.txt\n#CONTACT: Peter Stadler <stadler [ at ] weber-gesamtausgabe.de>\n#INSTITUTION: Carl-Maria-von-Weber-Gesamtausgabe (WeGA)\n#DESCRIPTION: Datensätze Organisationen/Körperschaften der Carl-Maria-von-Weber-Gesamtausgabe\n#TIMESTAMP: 2025-12-03T15:53:21.598Z"
   },
   {
     "provider_type": "Körperschaften, Orte etc. (GND)",
@@ -2760,7 +2769,7 @@
     "beacon_description": "Werkdatensätze der Carl-Maria-von-Weber-Gesamtausgabe (> 480 Einträge, z. B. Der Freischütz , Kontakt )",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://weber-gesamtausgabe.de/works_beacon.txt\" rel=\"nofollow\">Werkdatensätze der Carl-Maria-von-Weber-Gesamtausgabe</a> (&gt; 480 Einträge, z. B. <a class=\"external text\" href=\"https://weber-gesamtausgabe.de/de/gnd/30017148X\" rel=\"nofollow\">Der Freischütz</a>, <a href=\"/wiki/Benutzer:Stadlerpeter\" title=\"Benutzer:Stadlerpeter\">Kontakt</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: https://weber-gesamtausgabe.de/de/gnd/{ID}\n#FEED: http://weber-gesamtausgabe.de/works_beacon.txt\n#CONTACT: Peter Stadler <stadler [ at ] weber-gesamtausgabe.de>\n#INSTITUTION: Carl-Maria-von-Weber-Gesamtausgabe (WeGA)\n#DESCRIPTION: Werkdatensätze der Carl-Maria-von-Weber-Gesamtausgabe\n#TIMESTAMP: 2025-10-08T13:03:36.058Z"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: http://d-nb.info/gnd/\n#VERSION: 0.1\n#TARGET: https://weber-gesamtausgabe.de/de/gnd/{ID}\n#FEED: http://weber-gesamtausgabe.de/works_beacon.txt\n#CONTACT: Peter Stadler <stadler [ at ] weber-gesamtausgabe.de>\n#INSTITUTION: Carl-Maria-von-Weber-Gesamtausgabe (WeGA)\n#DESCRIPTION: Werkdatensätze der Carl-Maria-von-Weber-Gesamtausgabe\n#TIMESTAMP: 2025-12-01T04:53:07.922Z"
   },
   {
     "provider_type": "Körperschaften, Orte etc. (GND)",
@@ -2769,7 +2778,7 @@
     "beacon_description": "Organisationenseiten in der Deutschen Digitalen Bibliothek (> 95.000 Körperschaften, Beispiel: Wikimedia Deutschland , Ansprechpartner: Michael Büchner ): Die Deutsche Digitale Bibliothek (DDB) ist das Portal für Kultur und Wissenschaft in Deutschland. Sie präsentiert und vernetzt digitale Angebote aus Bibliotheken, Archiven, Museen, Denkmalpflege, Mediatheken sowie Forschungs- und Wissenschaftseinrichtungen.",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/organisation/all/latest\" rel=\"nofollow\">Organisationenseiten in der Deutschen Digitalen Bibliothek</a> (&gt; 95.000 Körperschaften, Beispiel: <a class=\"external text\" href=\"https://www.deutsche-digitale-bibliothek.de/organization/gnd/6078157-9\" rel=\"nofollow\">Wikimedia Deutschland</a>, Ansprechpartner: <a href=\"/wiki/Benutzer:Hanshandlampe\" title=\"Benutzer:Hanshandlampe\">Michael Büchner</a>): Die <a href=\"/wiki/Deutsche_Digitale_Bibliothek\" title=\"Deutsche Digitale Bibliothek\">Deutsche Digitale Bibliothek (DDB)</a> ist das Portal für Kultur und Wissenschaft in Deutschland. Sie präsentiert und vernetzt digitale Angebote aus Bibliotheken, Archiven, Museen, Denkmalpflege, Mediatheken sowie Forschungs- und Wissenschaftseinrichtungen.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.deutsche-digitale-bibliothek.de/organization/gnd/{ID}\n#MESSAGE: Organisationenseite in der Deutschen Digitalen Bibliothek\n#RELATION: http://schema.org/sameAs\n#FEED: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/organisation/all/latest\n#CREATOR: Beagen <https://github.com/mbuechner/beagen>\n#CONTACT: Michael Büchner <m.buechner@dnb.de>\n#INSTITUTION: Deutsche Digitale Bibliothek\n#DESCRIPTION: Organisationenseiten in der Deutschen Digitalen Bibliothek\n#PERMALINK: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4194\n#TIMESTAMP: 2025-10-07T04:00:00Z\n#UPDATE: monthly"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://d-nb.info/gnd/\n#TARGET: https://www.deutsche-digitale-bibliothek.de/organization/gnd/{ID}\n#MESSAGE: Organisationenseite in der Deutschen Digitalen Bibliothek\n#RELATION: http://schema.org/sameAs\n#FEED: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/organisation/all/latest\n#CREATOR: Beagen <https://github.com/mbuechner/beagen>\n#CONTACT: Michael Büchner <m.buechner@dnb.de>\n#INSTITUTION: Deutsche Digitale Bibliothek\n#DESCRIPTION: Organisationenseiten in der Deutschen Digitalen Bibliothek\n#PERMALINK: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4237\n#TIMESTAMP: 2025-12-02T04:00:00Z\n#UPDATE: monthly"
   },
   {
     "provider_type": "Körperschaften, Orte etc. (GND)",
@@ -2796,7 +2805,7 @@
     "beacon_description": "Regionalgeschichte.Net Webseite mit Artikeln zur Ortsgeschichte von Städten und Dörfern auf dem Gebiet des heutigen Rheinland-Pfalz und dem Saarland (Beispiel: Mainz-Mombach )",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://www.regionalgeschichte.net/beacons/places.txt\" rel=\"nofollow\">Regionalgeschichte.Net</a> Webseite mit Artikeln zur Ortsgeschichte von Städten und Dörfern auf dem Gebiet des heutigen Rheinland-Pfalz und dem Saarland (Beispiel: <a class=\"external text\" href=\"https://www.regionalgeschichte.net/index.php?id=2779\" rel=\"nofollow\">Mainz-Mombach</a>)</li>",
     "beacon_alive": true,
-    "beacon_header": "#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www.regionalgeschichte.net/link/gnd/{ID}\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#DESCRIPTION: GND identifiers in the project regionalgeschichte.net (villages and cities)\n#CREATOR: Maximilian Wegner <mawegner@uni-mainz.de>, Simeon Guthier <guthier@uni-mainz.de>\n#CONTACT: Maximilian Wegner, Victor Westrich <regionet@uni-mainz.de>\n#FEED:https://www.regionalgeschichte.net/beacons/places.txt\n#UPDATE: daily, last update: 2025/10/09\n#INSTITUTION: Institut fuer Geschichtliche Landeskunde an der Universitaet Mainz e.V."
+    "beacon_header": "#PREFIX: http://d-nb.info/gnd/\n#TARGET: https://www.regionalgeschichte.net/link/gnd/{ID}\n#RELATION: http://www.w3.org/2000/01/rdf-schema#seeAlso\n#DESCRIPTION: GND identifiers in the project regionalgeschichte.net (villages and cities)\n#CREATOR: Maximilian Wegner <mawegner@uni-mainz.de>, Simeon Guthier <guthier@uni-mainz.de>\n#CONTACT: Maximilian Wegner, Victor Westrich <regionet@uni-mainz.de>\n#FEED:https://www.regionalgeschichte.net/beacons/places.txt\n#UPDATE: daily, last update: 2025/12/02\n#INSTITUTION: Institut fuer Geschichtliche Landeskunde an der Universitaet Mainz e.V."
   },
   {
     "provider_type": "Periodika ( ZDB )",
@@ -2805,6 +2814,6 @@
     "beacon_description": "Zeitungstitel im Deutschen Zeitungsportal der Deutschen Digitalen Bibliothek (> 250 Zeitungstitel, Beispiel: Sozialistische Warte, Blätter für kritisch-aktiven Sozialismus , Ansprechpartner: Michael Büchner ): Die Deutsche Digitale Bibliothek (DDB) ist das Portal für Kultur und Wissenschaft in Deutschland. Sie präsentiert und vernetzt digitale Angebote aus Bibliotheken, Archiven, Museen, Denkmalpflege, Mediatheken sowie Forschungs- und Wissenschaftseinrichtungen.",
     "beacon_raw": "<li><a class=\"external text\" href=\"https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/newspaper/all/latest\" rel=\"nofollow\">Zeitungstitel im Deutschen Zeitungsportal der Deutschen Digitalen Bibliothek</a> (&gt; 250 Zeitungstitel, Beispiel: <a class=\"external text\" href=\"https://www.deutsche-digitale-bibliothek.de/newspaper/2149974-3\" rel=\"nofollow\">Sozialistische Warte, Blätter für kritisch-aktiven Sozialismus</a>, Ansprechpartner: <a href=\"/wiki/Benutzer:Hanshandlampe\" title=\"Benutzer:Hanshandlampe\">Michael Büchner</a>): Die <a href=\"/wiki/Deutsche_Digitale_Bibliothek\" title=\"Deutsche Digitale Bibliothek\">Deutsche Digitale Bibliothek (DDB)</a> ist das Portal für Kultur und Wissenschaft in Deutschland. Sie präsentiert und vernetzt digitale Angebote aus Bibliotheken, Archiven, Museen, Denkmalpflege, Mediatheken sowie Forschungs- und Wissenschaftseinrichtungen.</li>",
     "beacon_alive": true,
-    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://ld.zdb-services.de/resource/\n#TARGET: https://www.deutsche-digitale-bibliothek.de/newspaper/{ID}\n#MESSAGE: Zeitungstitel im Deutschen Zeitungsportal\n#RELATION: http://schema.org/sameAs\n#FEED: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/newspaper/all/latest\n#CREATOR: Beagen <https://github.com/mbuechner/beagen>\n#CONTACT: Michael Büchner <m.buechner@dnb.de>\n#INSTITUTION: Deutsche Digitale Bibliothek\n#DESCRIPTION: Zeitungstitel im Deutschen Zeitungsportal der Deutschen Digitalen Bibliothek\n#PERMALINK: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4193\n#TIMESTAMP: 2025-10-04T04:00:00Z\n#UPDATE: monthly"
+    "beacon_header": "#FORMAT: BEACON\n#PREFIX: https://ld.zdb-services.de/resource/\n#TARGET: https://www.deutsche-digitale-bibliothek.de/newspaper/{ID}\n#MESSAGE: Zeitungstitel im Deutschen Zeitungsportal\n#RELATION: http://schema.org/sameAs\n#FEED: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/newspaper/all/latest\n#CREATOR: Beagen <https://github.com/mbuechner/beagen>\n#CONTACT: Michael Büchner <m.buechner@dnb.de>\n#INSTITUTION: Deutsche Digitale Bibliothek\n#DESCRIPTION: Zeitungstitel im Deutschen Zeitungsportal der Deutschen Digitalen Bibliothek\n#PERMALINK: https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4229\n#TIMESTAMP: 2025-11-20T04:00:00Z\n#UPDATE: monthly"
   }
 ]
