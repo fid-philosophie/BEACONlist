@@ -19,7 +19,7 @@ def main():
 
     # --- 1) Copy newest refined to latest/BEACONlist_refined.json ---
     newest_refined = newest_file(REFINED_DIR, "BEACONlist_*_refined.json")
-    refined_target = LATEST_DIR / "BEACONlist_refined.json"
+    refined_target = LATEST_DIR / "BEACONlist.json"
     shutil.copy2(newest_refined, refined_target)
 
     print("Copied refined file:")
