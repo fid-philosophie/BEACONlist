@@ -13,12 +13,11 @@ A list of BEACONs scraped from https://de.wikipedia.org/wiki/Wikipedia:BEACON.
 * note: so far only https://de.wikipedia.org/wiki/Wikipedia:BEACON is used to generate BEACONlist.json
 
 ### workflow
-1) makeBEACONlist.ipynb (will be substituted by makeBEACONlist.py)
-2) refineBEACONlist.py  - refine scraped list (!data model work in progress!)
-3) analyseBEACONlist.py - get some insights
-4) optional: compareBEACONlist.py - compares the latest 2 _refined.json (e.g. added/removed/modified BEACONs)
-5) latestBEACONlist.py - moves the latest files to...`latest` folder => _refined.json will be base for aggregation
-
+1) makeBEACONlist.ipynb (will be substituted by makeBEACONlist.py) - stores e.g. `BEACONlist_20251203-1653_scraped.json` in `/data/scraped`
+2) refineBEACONlist.py  - refine scraped list (!data model work in progress!) from `/data/scraped` into e.g. `BEACONlist_20251203-1653_refined.json` in `/data/refined`
+3) analyseBEACONlist.py - get some insights, by default uses the last files found in `/data/scraped` and `/data/refined`
+4) optional: compareBEACONlist.py - compares the latest 2 _refined.json from `/data/refined` (e.g. added/removed/modified BEACONs) - only works/makes sense if you have done 2 scrapings locally
+5) latestBEACONlist.py - copies the latest files from `/data/scraped` and `/data/refined` to...`latest` folder => _refined.json will be base for aggregation
 
 ### BEACONlist_scraped.json e.g.
 ```
