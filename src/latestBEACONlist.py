@@ -8,7 +8,6 @@ def main():
     LATEST_DIR = BASE_DIR / "latest"
 
     REFINED_DIR = DATA_DIR / "refined"
-    SCRAPED_DIR = DATA_DIR / "scraped"
 
     # --- Helper: return newest file in a folder with a given pattern ---
     def newest_file(folder: Path, pattern: str) -> Path:
@@ -26,16 +25,6 @@ def main():
     print("Copied refined file:")
     print("  source:", newest_refined)
     print("  target:", refined_target)
-
-
-    # --- 2) Copy newest scraped to latest/BEACONlist.json ---
-    newest_scraped = newest_file(SCRAPED_DIR, "BEACONlist_*_scraped.json")
-    scraped_target = LATEST_DIR / "BEACONlist_scraped.json"
-    shutil.copy2(newest_scraped, scraped_target)
-
-    print("\nCopied scraped file:")
-    print("  source:", newest_scraped)
-    print("  target:", scraped_target)
 
 if __name__ == "__main__":
     main()
