@@ -10,34 +10,36 @@ def parse_beacon_header(header: str) -> dict:
 
     Returns a dict like:
         {"FIELDNAME": "value", ...}
+
+    If a field occurs multiple times, concatenate the values using '###'.
     """
     fields = {}
 
     if not header:
         return fields
 
-    for line in header.splitlines():
+    for line in header:
         line = line.strip()
         if not line:
             continue
         if not line.startswith("#"):
-            # skip lines that don't follow the expected format
             continue
 
-        # Drop the leading '#'
         without_hash = line[1:]
 
-        # Split on the first colon only
         if ":" not in without_hash:
-            # malformed line, skip
             continue
 
         key, value = without_hash.split(":", 1)
         key = key.strip()
-        value = value.strip()  # strips the whitespace after ':'
+        value = value.strip()
 
         if key:
-            fields[key] = value
+            if key in fields:
+                # Append using delimiter for repeated fields
+                fields[key] = f"{fields[key]}###{value}"
+            else:
+                fields[key] = value
 
     return fields
 
