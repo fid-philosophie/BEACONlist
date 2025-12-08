@@ -15,7 +15,8 @@ TEST_URLS = [
     "https://geschichte.charite.de/aeik/beacon.txt",
     "https://www.historische-kommission-muenchen-editionen.de/beacond/bsb_personen.php?beacon",
     "http://www.andreas-praefcke.de/temp/BEACON-GND-WillkommenOe-Video.txt",
-    "http://www.ixtheo.de/docs/ixtheo-beacon.txt"
+    "http://www.ixtheo.de/docs/ixtheo-beacon.txt",
+    "https://web.judaicalink.org/datasets/beacon-persons/"
 ]
 
 def test_fetch_beacon_header():
