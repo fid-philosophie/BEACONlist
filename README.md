@@ -10,14 +10,29 @@ A list of BEACONs scraped from https://de.wikipedia.org/wiki/Wikipedia:BEACON.
 * BEACONlist_refined.json: a list of BEACONs as JSON objects, refined
 * analyseBEACONlist.ipynb: for some statistics/numbers (if you dislike jupyter notebook,s you can run analyseBEACONlist.py for a console printout)
 * compareBEACONlist.py/.ipynb: compare a new version with an older one and (try to) see what changed
-* note: so far only https://de.wikipedia.org/wiki/Wikipedia:BEACON is used to generate BEACONlist.json
+* note: so far only the list in https://de.wikipedia.org/wiki/Wikipedia:BEACON is used to generate BEACONlist.json
 
 ### workflow
-1) makeBEACONlist.ipynb (will be substituted by makeBEACONlist.py) - stores e.g. `BEACONlist_20251203-1653_scraped.json` in `/data/scraped`
-2) refineBEACONlist.py  - refine scraped list (!data model work in progress!) from `/data/scraped` into e.g. `BEACONlist_20251203-1653_refined.json` in `/data/refined`
+1) makeBEACONlist.py - stores e.g. `BEACONlist_20251203-1653_scraped.json` in `/data/scraped`
+```
+python src/makeBEACONlist.py
+```
+2) refineBEACONlist.py  - refine scraped list (!data model work in progress!) from `/data/scraped` into e.g. `BEACONlist_20251203-1653_refined.json` in `/data/refined` - **not parallelised yet => takes about 10min**
+```
+python src/refineBEACONlist.py
+```
 3) analyseBEACONlist.py - get some insights, by default uses the last files found in `/data/scraped` and `/data/refined`
-4) optional: compareBEACONlist.py - compares the latest 2 _refined.json from `/data/refined` (e.g. added/removed/modified BEACONs) - only works/makes sense if you have done 2 scrapings locally
+```
+python src/analyseBEACONlist.py
+```
+4) optional: compareBEACONlist.py - compares the latest 2 _refined.json from `/data/refined` (e.g. added/removed/modified BEACONs) - only works/makes sense if you have done 2 scrapings (+ refined) locally
+```
+python src/compareBEACONlist.py
+```
 5) latestBEACONlist.py - copies the latest files from `/data/scraped` and `/data/refined` to...`latest` folder => _refined.json will be base for aggregation
+```
+python src/latestBEACONlist.py
+```
 
 ### BEACONlist_scraped.json e.g.
 ```
@@ -33,6 +48,8 @@ A list of BEACONs scraped from https://de.wikipedia.org/wiki/Wikipedia:BEACON.
 ```
 
 ### fields/structure of BEACONlist_scraped.json
+#### provider_type (string)
+The type of the providing institution. There are different types of providers (e.g. libraries) of BEACONs.
 #### beacon_url (string)
 The BEACON's URL.
 #### beacon_name (string)
@@ -45,11 +62,13 @@ The raw HTML of the scraped list item.
 Whether the BEACON URL itself is alive or dead. BEWARE: No statement about whether the BEACON is still functional (i.e. that links generated from a BEACON are still alive)!
 #### beacon_header (string)
 The BEACON's header / meta data - i.e. the first lines at the top with a leading `#`. BEWARE: Cannot be retrieved automatically from all BEACONs!
-#### provider_type (string)
-The type of the providing institution. There are different types of providers (e.g. libraries) of BEACONs.
+#### beacon_link_examples (array: string)
+Lists the first 10 links of a BEACON.
 
 
 ### fields/structure of BEACONlist_refined.json (work in progress)
+#### provider_type (string)
+The type of the providing institution. There are different types of providers (e.g. libraries) of BEACONs.
 #### beacon_url (string)
 The BEACON's URL.
 #### beacon_name (string)
@@ -62,7 +81,11 @@ The raw HTML of the scraped list item.
 Whether the BEACON URL itself is alive or dead. BEWARE: No statement about whether the BEACON is still functional (i.e. that links generated from a BEACON are still alive)!
 #### beacon_header (string)
 The BEACON's header / meta data - i.e. the first lines at the top with a leading `#`. BEWARE: Cannot be retrieved automatically from all BEACONs!
-#### provider_type (string)
-The type of the providing institution. There are different types of providers (e.g. libraries) of BEACONs.
-#### beacon_header_fields
+#### beacon_header_fields (dict: string)
 The header fields as a JSON object (i.e. a conversion of beacon_header).
+#### beacon_link_examples (array: string)
+Lists the first 10 links of a BEACON.
+#### beacon_resolved_examples (array: string)
+beaccon_link_examples resolved to URLs.
+#### beacon_functional_examples (integer)
+The number of beacon_link_examples that did not throw an error - i.e. number of links that are alive, 0-10, should ideally be 10.

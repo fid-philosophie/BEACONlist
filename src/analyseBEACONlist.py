@@ -60,14 +60,16 @@ def refined_header_stats(data):
         obj
         for obj in data
         if isinstance(obj, dict)
-        and isinstance(obj.get("beacon_header"), str)
-        and obj.get("beacon_header") != ""
+        and isinstance(obj.get("beacon_header"), list)
+        and all(isinstance(h, str) for h in obj["beacon_header"])
+        and obj["beacon_header"]  # non-empty list
     ]
 
     # stats_entries = list of (obj, num_fields, field_names_list)
     stats_entries = []
 
     for obj in objects_with_header:
+        
         header_fields = obj.get("beacon_header_fields") or {}
         if not isinstance(header_fields, dict):
             continue
