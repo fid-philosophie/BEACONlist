@@ -1,8 +1,9 @@
 {
   "metadata": {
-    "curated_at": "2025-12-16T12:45:17.244Z",
-    "curated_timestamp_label": "20251216-1345",
-    "source_url": "https://raw.githubusercontent.com/fid-philosophie/BEACONlist/main/latest/BEACONlist.json",
+    "curated_at": "2026-01-13T11:50:46.822Z",
+    "curated_timestamp_label": "20260113-1250",
+    "source_url": "https://raw.githubusercontent.com/fid-philosophie/BEACONlist/main/latest/BEACONlist_curated.json",
+    "source_label": "Uploaded curated BEACONlist",
     "total_entries": 313,
     "filter": {
       "statuses": [
@@ -13,10 +14,10 @@
       "min_functional_examples": 0
     },
     "categories": {
-      "active": 20,
-      "not_avaialable": 6,
-      "not_processable": 3,
-      "unassigned": 284
+      "active": 32,
+      "not_avaialable": 17,
+      "not_processable": 9,
+      "unassigned": 255
     }
   },
   "entries": [
@@ -836,7 +837,7 @@
         "https://manuscripta.at/bibliotheken_search.php?gnd=100094848"
       ],
       "beacon_functional_examples": 10,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -881,7 +882,7 @@
         "http://archivdatenbank-online.ethz.ch/hsa/#/search?q=116005580"
       ],
       "beacon_functional_examples": 10,
-      "category": "unassigned"
+      "category": "not_avaialable"
     },
     {
       "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -926,7 +927,7 @@
         "https://handschriftencensus.de/beacon/personen/118500740"
       ],
       "beacon_functional_examples": 10,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -995,7 +996,7 @@
         "https://archives.georgfischer.com/actors/631"
       ],
       "beacon_functional_examples": 10,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -1037,7 +1038,7 @@
         "https://besenval.anton.ch/actors/227"
       ],
       "beacon_functional_examples": 10,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -1079,7 +1080,7 @@
         "https://gosteli.anton.ch/actors/83"
       ],
       "beacon_functional_examples": 10,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -1120,7 +1121,7 @@
         "https://ores.klassik-stiftung.de/ords/f?p=900:3:::::GND:100010385"
       ],
       "beacon_functional_examples": 10,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -1165,7 +1166,7 @@
         "https://www.herder-institut.de/bildkatalog/gnd/4011882-4"
       ],
       "beacon_functional_examples": 10,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -1210,7 +1211,7 @@
         "https://www.herder-institut.de/bildkatalog/wikidata/Q80295"
       ],
       "beacon_functional_examples": 10,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -1299,7 +1300,7 @@
         "100027008"
       ],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_processable"
     },
     {
       "provider_type": "Bibliographien",
@@ -1398,7 +1399,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_avaialable"
     },
     {
       "provider_type": "Bibliographien",
@@ -1883,7 +1884,7 @@
         "/person/gnd/100343694"
       ],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_processable"
     },
     {
       "provider_type": "Bibliographien",
@@ -2014,7 +2015,7 @@
         "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/115634061%22"
       ],
       "beacon_functional_examples": 10,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Bibliographien",
@@ -2069,7 +2070,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_processable"
     },
     {
       "provider_type": "Bibliographien",
@@ -2640,7 +2641,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_avaialable"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -2688,7 +2689,7 @@
         "https://bbld.de/GND"
       ],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_processable"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -2742,7 +2743,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_avaialable"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -3226,7 +3227,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -3324,7 +3325,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_avaialable"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -3565,7 +3566,7 @@
         "#INSTITUTION: Haus der Bayerischen Geschichte, Augsburg"
       ],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_processable"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -3833,7 +3834,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_avaialable"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -3959,7 +3960,7 @@
         "https://hait.tu-dresden.de/ext/forschung/der-freiheitskampf-personen-artikel.asp?gndp=133302741"
       ],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_avaialable"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -4053,7 +4054,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_avaialable"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -4064,7 +4065,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -4075,7 +4076,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_avaialable"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -4374,7 +4375,7 @@
         "Oesterle-SchwerinJutta_1987-02-18"
       ],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_avaialable"
     },
     {
       "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -4470,7 +4471,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "active"
     },
     {
       "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
@@ -4517,7 +4518,7 @@
         "100234526"
       ],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_processable"
     },
     {
       "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
@@ -4669,7 +4670,7 @@
       "beacon_header_fields": {},
       "beacon_resolved_examples": [],
       "beacon_functional_examples": 0,
-      "category": "unassigned"
+      "category": "not_avaialable"
     },
     {
       "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
