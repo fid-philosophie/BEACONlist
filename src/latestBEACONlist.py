@@ -25,6 +25,7 @@ def main():
     BASE_DIR = Path(__file__).resolve().parent.parent
     DATA_DIR = BASE_DIR / "data"
     LATEST_DIR = BASE_DIR / "latest"
+    Path.mkdir(LATEST_DIR, exist_ok=True)
 
     REFINED_DIR = DATA_DIR / "refined"
 

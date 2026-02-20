@@ -130,6 +130,10 @@ def main():
     SCRAPED_DIR = DATA_DIR / "scraped"
     REFINED_DIR = DATA_DIR / "refined"
 
+    Path.mkdir(DATA_DIR, exist_ok=True)
+    Path.mkdir(SCRAPED_DIR, exist_ok=True)
+    Path.mkdir(REFINED_DIR, exist_ok=True)
+
     # Get all scraped files
     scraped_files = sorted(SCRAPED_DIR.glob("BEACONlist_*_scraped.json"))
 

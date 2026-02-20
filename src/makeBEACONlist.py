@@ -17,6 +17,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
 OUTPUT_PATH = DATA_DIR / "scraped"
 
+Path.mkdir(DATA_DIR, exist_ok=True)
+Path.mkdir(OUTPUT_PATH, exist_ok=True)
+
 BASE_URL = "https://de.wikipedia.org"
 
 # Config

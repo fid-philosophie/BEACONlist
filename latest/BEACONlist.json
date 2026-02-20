@@ -128,46 +128,11 @@
     "provider_type": "Bibliotheken, Verbünde, Archive",
     "beacon_url": "https://lobid.org/download/beacons/hbzlod-pndbeacon.txt",
     "beacon_name": "hbz-Verbundkatalog",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "1008243-8|64746",
-      "2029377-X|55550",
-      "2028072-5|55040",
-      "2028730-6|54719",
-      "11850553X|54702",
-      "2029749-X|54112",
-      "2027457-9|53421",
-      "2028149-3|52753",
-      "2027475-0|52438",
-      "118540238|43591"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "VERSION": "0.1",
-      "NAME": "GND-Personen und -Körperschaften im hbz-Verbundkatalog (lobid-resources)",
-      "MESSAGE": "HBZ-Verbundkatalog",
-      "PREFIX": "https://d-nb.info/gnd/",
-      "TARGET": "https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F{ID}\"",
-      "DESCRIPTION": "Personen und Körperschaften der Formalerschließung monatlich erstellt mit https://lobid.org/resources",
-      "FEED": "https://lobid.org/download/beacons/hbzlod-pndbeacon.txt",
-      "REVISIT": "2025-12-22",
-      "TIMESTAMP": "2025-11-21",
-      "UPDATE": "monthly",
-      "EXAMPLES": "1049709292"
-    },
-    "beacon_resolved_examples": [
-      "https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F1008243-8\"",
-      "https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F2029377-X\"",
-      "https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F2028072-5\"",
-      "https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F2028730-6\"",
-      "https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F11850553X\"",
-      "https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F2029749-X\"",
-      "https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F2027457-9\"",
-      "https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F2028149-3\"",
-      "https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F2027475-0\"",
-      "https://lobid.org/resources/search?q=contribution.agent.id%3A\"https%3A%2F%2Fd-nb.info%2Fgnd%2F118540238\""
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -261,7 +226,7 @@
       "http://opacplus.bsb-muenchen.de/search?pnd=$PND",
       "http://opacplus.bsb-muenchen.de/search?pnd=$PND"
     ],
-    "beacon_functional_examples": 10
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -269,23 +234,23 @@
     "beacon_name": "Kalliope, Verbundkatalog Nachlässe, Autographensammlungen und Verlagsarchive",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "11646853X",
+      "119220377",
+      "118596276",
+      "1034377-5",
+      "134511549",
+      "118864068",
+      "2019310-5",
+      "1356271987",
+      "13480399X",
       "onlyotherid",
-      "116883405",
-      "116047305",
-      "141978090",
-      "117256870",
-      "115555862",
-      "1243805633",
-      "118679228",
-      "1243831723"
+      "118512099"
     ],
     "beacon_header_fields": {
       "FORMAT": "GND-BEACON",
       "PREFIX": "http://d-nb.info/gnd/",
       "VERSION": "0.1",
       "UPDATE": "hourly",
-      "TIMESTAMP": "2025-12-08T10:17:13Z",
+      "TIMESTAMP": "2026-02-20T07:17:52Z",
       "INSTITUTION": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
       "ISIL": "DE-611",
       "TARGET": "https://kalliope-verbund.info/gnd/{ID}",
@@ -294,16 +259,16 @@
       "FEED": "http://kalliope-verbund.info/beacon/beacon.txt"
     },
     "beacon_resolved_examples": [
-      "https://kalliope-verbund.info/gnd/11646853X",
+      "https://kalliope-verbund.info/gnd/119220377",
+      "https://kalliope-verbund.info/gnd/118596276",
+      "https://kalliope-verbund.info/gnd/1034377-5",
+      "https://kalliope-verbund.info/gnd/134511549",
+      "https://kalliope-verbund.info/gnd/118864068",
+      "https://kalliope-verbund.info/gnd/2019310-5",
+      "https://kalliope-verbund.info/gnd/1356271987",
+      "https://kalliope-verbund.info/gnd/13480399X",
       "https://kalliope-verbund.info/gnd/onlyotherid",
-      "https://kalliope-verbund.info/gnd/116883405",
-      "https://kalliope-verbund.info/gnd/116047305",
-      "https://kalliope-verbund.info/gnd/141978090",
-      "https://kalliope-verbund.info/gnd/117256870",
-      "https://kalliope-verbund.info/gnd/115555862",
-      "https://kalliope-verbund.info/gnd/1243805633",
-      "https://kalliope-verbund.info/gnd/118679228",
-      "https://kalliope-verbund.info/gnd/1243831723"
+      "https://kalliope-verbund.info/gnd/118512099"
     ],
     "beacon_functional_examples": 10
   },
@@ -465,7 +430,7 @@
       "INSTITUTION": "Richard-Strauss-Institut Garmisch-Partenkirchen",
       "NAME": "Richard-Strauss-Quellenverzeichnis (RSQV)",
       "ISIL": "DE-Gp1",
-      "TIMESTAMP": "2025-12-08T10:55:18+01:00"
+      "TIMESTAMP": "2026-02-20T19:34:29+01:00"
     },
     "beacon_resolved_examples": [
       "https://rsqv.de/Qn/GND=100146694",
@@ -488,15 +453,15 @@
     "beacon_alive": true,
     "beacon_link_examples": [
       "1|1",
-      "118|1",
-      "1092|1",
-      "1114|1",
-      "1136|3",
-      "10249|1",
-      "10823|1",
-      "10858|2",
-      "11047|4",
-      "11367|1"
+      "00187497|1",
+      "10128358|1",
+      "100000231|4",
+      "100001343|2",
+      "100001718|3",
+      "100002307|2",
+      "100006000|19",
+      "100006434|3",
+      "100010423|1"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -507,19 +472,19 @@
       "INSTITUTION": "Landesarchiv Baden-Württemberg",
       "DESCRIPTION": "Diese Datei enthaelt normdatenreferenzierte Personenbezuege (Referenz: GND = Gemeinsame Normdatei der deutschen Nationalbibliothek) in den Erschliessungsinformationen des Online-Findmittelsystems des Landesarchivs Baden-Wuerttemberg",
       "MESSAGE": "Online-Findmittelsystem, Landesarchiv Baden-Wuerttemberg",
-      "TIMESTAMP": "2025/12/07"
+      "TIMESTAMP": "2026/02/15"
     },
     "beacon_resolved_examples": [
       "https://www2.landesarchiv-bw.de/gnd/?id=1",
-      "https://www2.landesarchiv-bw.de/gnd/?id=118",
-      "https://www2.landesarchiv-bw.de/gnd/?id=1092",
-      "https://www2.landesarchiv-bw.de/gnd/?id=1114",
-      "https://www2.landesarchiv-bw.de/gnd/?id=1136",
-      "https://www2.landesarchiv-bw.de/gnd/?id=10249",
-      "https://www2.landesarchiv-bw.de/gnd/?id=10823",
-      "https://www2.landesarchiv-bw.de/gnd/?id=10858",
-      "https://www2.landesarchiv-bw.de/gnd/?id=11047",
-      "https://www2.landesarchiv-bw.de/gnd/?id=11367"
+      "https://www2.landesarchiv-bw.de/gnd/?id=00187497",
+      "https://www2.landesarchiv-bw.de/gnd/?id=10128358",
+      "https://www2.landesarchiv-bw.de/gnd/?id=100000231",
+      "https://www2.landesarchiv-bw.de/gnd/?id=100001343",
+      "https://www2.landesarchiv-bw.de/gnd/?id=100001718",
+      "https://www2.landesarchiv-bw.de/gnd/?id=100002307",
+      "https://www2.landesarchiv-bw.de/gnd/?id=100006000",
+      "https://www2.landesarchiv-bw.de/gnd/?id=100006434",
+      "https://www2.landesarchiv-bw.de/gnd/?id=100010423"
     ],
     "beacon_functional_examples": 10
   },
@@ -567,8 +532,8 @@
       "INSTITUTION": "University library of Heidelberg",
       "NAME": "Bibliothekskatalog Universität Heidelberg",
       "MESSAGE": "Literatur im Katalog der Universitätsbibliothek Heidelberg",
-      "TIMESTAMP": "2025/12/02T07:20:01Z",
-      "REVISIT": "2025/12/09T07:20:01Z"
+      "TIMESTAMP": "2026/02/17T07:20:01Z",
+      "REVISIT": "2026/02/24T07:20:01Z"
     },
     "beacon_resolved_examples": [
       "http://katalog.ub.uni-heidelberg.de/cgi-bin/search.cgi?sort=1&query=au%3A100000193",
@@ -590,16 +555,16 @@
     "beacon_name": "Personenseiten in der Deutschen Digitalen Bibliothek",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "118561715|41154",
+      "118561715|41120",
       "117759473|33946",
-      "118756249|33010",
-      "118540238|29786",
-      "118575449|26954",
-      "118810863|24325",
+      "118756249|33003",
+      "118540238|26925",
+      "118810863|24323",
+      "118575449|20956",
       "117757640|19981",
-      "118661620|19918",
-      "118535749|19333",
-      "122054946|19239"
+      "118661620|19909",
+      "122054946|19239",
+      "118669915|18718"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -610,8 +575,8 @@
       "FEED": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/person/all/latest",
       "INSTITUTION": "Deutsche Digitale Bibliothek",
       "DESCRIPTION": "Personenseiten in der Deutschen Digitalen Bibliothek",
-      "PERMALINK": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4210",
-      "TIMESTAMP": "2025-10-31T04:00:00Z",
+      "PERMALINK": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4318",
+      "TIMESTAMP": "2026-02-18T04:00:00Z",
       "UPDATE": "monthly"
     },
     "beacon_resolved_examples": [
@@ -619,12 +584,12 @@
       "https://www.deutsche-digitale-bibliothek.de/person/gnd/117759473",
       "https://www.deutsche-digitale-bibliothek.de/person/gnd/118756249",
       "https://www.deutsche-digitale-bibliothek.de/person/gnd/118540238",
-      "https://www.deutsche-digitale-bibliothek.de/person/gnd/118575449",
       "https://www.deutsche-digitale-bibliothek.de/person/gnd/118810863",
+      "https://www.deutsche-digitale-bibliothek.de/person/gnd/118575449",
       "https://www.deutsche-digitale-bibliothek.de/person/gnd/117757640",
       "https://www.deutsche-digitale-bibliothek.de/person/gnd/118661620",
-      "https://www.deutsche-digitale-bibliothek.de/person/gnd/118535749",
-      "https://www.deutsche-digitale-bibliothek.de/person/gnd/122054946"
+      "https://www.deutsche-digitale-bibliothek.de/person/gnd/122054946",
+      "https://www.deutsche-digitale-bibliothek.de/person/gnd/118669915"
     ],
     "beacon_functional_examples": 10
   },
@@ -634,16 +599,16 @@
     "beacon_name": "Personenseiten im Archivportal-D",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "118561715|40897",
+      "118561715|40863",
       "117759473|2",
-      "118756249|32906",
-      "118540238|8161",
-      "118575449|366",
-      "118810863|24080",
+      "118756249|32900",
+      "118540238|7878",
+      "118810863|24078",
+      "118575449|285",
       "117757640|5",
-      "118661620|19447",
-      "118535749|389",
-      "122054946|19094"
+      "118661620|19438",
+      "122054946|19094",
+      "118669915|18606"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -654,8 +619,8 @@
       "FEED": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/person/archive/latest",
       "INSTITUTION": "Deutsche Digitale Bibliothek",
       "DESCRIPTION": "Personenseiten der Kultursparte Archiv der Deutschen Digitalen Bibliothek im Archivportal-D",
-      "PERMALINK": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4211",
-      "TIMESTAMP": "2025-10-31T04:00:00Z",
+      "PERMALINK": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4263",
+      "TIMESTAMP": "2025-12-17T04:00:00Z",
       "UPDATE": "monthly"
     },
     "beacon_resolved_examples": [
@@ -663,12 +628,12 @@
       "https://www.archivportal-d.de/person/gnd/117759473",
       "https://www.archivportal-d.de/person/gnd/118756249",
       "https://www.archivportal-d.de/person/gnd/118540238",
-      "https://www.archivportal-d.de/person/gnd/118575449",
       "https://www.archivportal-d.de/person/gnd/118810863",
+      "https://www.archivportal-d.de/person/gnd/118575449",
       "https://www.archivportal-d.de/person/gnd/117757640",
       "https://www.archivportal-d.de/person/gnd/118661620",
-      "https://www.archivportal-d.de/person/gnd/118535749",
-      "https://www.archivportal-d.de/person/gnd/122054946"
+      "https://www.archivportal-d.de/person/gnd/122054946",
+      "https://www.archivportal-d.de/person/gnd/118669915"
     ],
     "beacon_functional_examples": 10
   },
@@ -781,7 +746,7 @@
       "INSTITUTION": "Abteilung Schrift und Buchwesen, IMAFO, Österreichische Akademie der Wissenschaften",
       "NAME": "manuscripta.at",
       "UPDATE": "quarterly",
-      "TIMESTAMP": "2025-01-15"
+      "TIMESTAMP": "2025-12-19"
     },
     "beacon_resolved_examples": [
       "https://manuscripta.at/bibliotheken_search.php?gnd=11859746",
@@ -866,9 +831,9 @@
       "TARGET": "https://handschriftencensus.de/beacon/personen/{ID}",
       "FEED": "https://handschriftencensus.de/beacon/personen.txt",
       "MESSAGE": "handschriftencensus.de – Eine Bestandsaufnahme der handschriftlichen Überlieferung deutschsprachiger Texte des Mittelalters",
-      "DESCRIPTION": "There are currently 1954 person entries in the HSC database that are referenced to a GND id.",
+      "DESCRIPTION": "There are currently 1963 person entries in the HSC database that are referenced to a GND id.",
       "INSTITUTION": "Academy of Sciences and Literature Mainz / Philipps University of Marburg (Germany)",
-      "TIMESTAMP": "2025-12-08",
+      "TIMESTAMP": "2026-02-20",
       "REVISIT": "monthly"
     },
     "beacon_resolved_examples": [
@@ -917,16 +882,16 @@
     "beacon_name": "Konzernarchiv der Georg Fischer AG",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "2139069-1|17269|316",
-      "7644248-2|1965|269",
-      "41118-8|1372|271",
-      "1085948331|837|49",
-      "114118091X|742|319",
+      "2139069-1|17628|316",
+      "7644248-2|1980|269",
+      "41118-8|1365|271",
+      "1181973228|1305|6013",
+      "1085948331|838|49",
+      "114118091X|766|319",
       "1086485661|732|1288",
       "134241-1|730|858",
       "1031298304|673|567",
-      "10155558-1|499|550",
-      "5005710-8|464|631"
+      "10155558-1|500|550"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -936,19 +901,19 @@
       "INSTITUTION": "Konzernarchiv der Georg Fischer AG",
       "RELATION": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
       "ANNOTATION": "http://purl.org/dc/terms/extent",
-      "TIMESTAMP": "2025-12-08T10:55:19+01:00"
+      "TIMESTAMP": "2026-02-20T19:34:30+01:00"
     },
     "beacon_resolved_examples": [
       "https://archives.georgfischer.com/actors/316",
       "https://archives.georgfischer.com/actors/269",
       "https://archives.georgfischer.com/actors/271",
+      "https://archives.georgfischer.com/actors/6013",
       "https://archives.georgfischer.com/actors/49",
       "https://archives.georgfischer.com/actors/319",
       "https://archives.georgfischer.com/actors/1288",
       "https://archives.georgfischer.com/actors/858",
       "https://archives.georgfischer.com/actors/567",
-      "https://archives.georgfischer.com/actors/550",
-      "https://archives.georgfischer.com/actors/631"
+      "https://archives.georgfischer.com/actors/550"
     ],
     "beacon_functional_examples": 10
   },
@@ -964,8 +929,8 @@
       "101890508|73|548",
       "1048371891|63|355",
       "103136363|30|414",
-      "143799878|22|43",
       "118897578|22|5",
+      "143799878|22|43",
       "119415410|17|25",
       "12932082X|14|227"
     ],
@@ -977,7 +942,7 @@
       "INSTITUTION": "",
       "RELATION": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
       "ANNOTATION": "http://purl.org/dc/terms/extent",
-      "TIMESTAMP": "2025-12-08T10:55:19+01:00"
+      "TIMESTAMP": "2026-02-20T19:34:30+01:00"
     },
     "beacon_resolved_examples": [
       "https://besenval.anton.ch/actors/20",
@@ -986,8 +951,8 @@
       "https://besenval.anton.ch/actors/548",
       "https://besenval.anton.ch/actors/355",
       "https://besenval.anton.ch/actors/414",
-      "https://besenval.anton.ch/actors/43",
       "https://besenval.anton.ch/actors/5",
+      "https://besenval.anton.ch/actors/43",
       "https://besenval.anton.ch/actors/25",
       "https://besenval.anton.ch/actors/227"
     ],
@@ -999,12 +964,12 @@
     "beacon_name": "Gosteli-Stiftung. Archiv zur Geschichte der schweizerischen Frauenbewegung",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "307551-5|149|374",
+      "307551-5|151|374",
+      "128346159|46|75",
       "127648267|36|838",
       "1116285738|35|809",
       "11936249X|34|855",
       "1020828021|33|522",
-      "128346159|29|75",
       "108390519|19|150",
       "1056334770|17|521",
       "125973454|13|771",
@@ -1015,18 +980,18 @@
       "PREFIX": "https://d-nb.info/gnd/",
       "TARGET": "https://gosteli.anton.ch/actors/{ID}",
       "FEED": "https://gosteli.anton.ch/api/actors?format=beacon",
-      "INSTITUTION": "Gosteli-Archiv. Geschichte der schweizerischen Frauenbewegungen",
+      "INSTITUTION": "Gosteli-Archiv. Geschichte schweizerischer Frauenbewegungen",
       "RELATION": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
       "ANNOTATION": "http://purl.org/dc/terms/extent",
-      "TIMESTAMP": "2025-12-08T10:55:19+01:00"
+      "TIMESTAMP": "2026-02-20T19:34:30+01:00"
     },
     "beacon_resolved_examples": [
       "https://gosteli.anton.ch/actors/374",
+      "https://gosteli.anton.ch/actors/75",
       "https://gosteli.anton.ch/actors/838",
       "https://gosteli.anton.ch/actors/809",
       "https://gosteli.anton.ch/actors/855",
       "https://gosteli.anton.ch/actors/522",
-      "https://gosteli.anton.ch/actors/75",
       "https://gosteli.anton.ch/actors/150",
       "https://gosteli.anton.ch/actors/521",
       "https://gosteli.anton.ch/actors/771",
@@ -1058,7 +1023,7 @@
       "FEED": "https://ores.klassik-stiftung.de/ksw/sofie/beacon.txt",
       "INSTITUTION": "Klassik Stiftung Weimar",
       "DESCRIPTION": "Forschungsdatenbank so:fie Personen",
-      "TIMESTAMP": "2025-12-07"
+      "TIMESTAMP": "2026-01-31"
     },
     "beacon_resolved_examples": [
       "https://ores.klassik-stiftung.de/ords/f?p=900:3:::::GND:100000231",
@@ -1072,7 +1037,7 @@
       "https://ores.klassik-stiftung.de/ords/f?p=900:3:::::GND:100010113",
       "https://ores.klassik-stiftung.de/ords/f?p=900:3:::::GND:100010385"
     ],
-    "beacon_functional_examples": 10
+    "beacon_functional_examples": 9
   },
   {
     "provider_type": "Bibliotheken, Verbünde, Archive",
@@ -1101,8 +1066,8 @@
       "NAME": "Bildkatalog-GND (Bildarchiv / Herder-Institut)",
       "ISIL": "DE-2310",
       "DESCRIPTION": "GND-Entitaeten (Geografika, Koerperschaften, Personen, Sachbegriffe)",
-      "COUNT": "7006",
-      "TIMESTAMP": "2025-12-08T09:55:19+00:00"
+      "COUNT": "7062",
+      "TIMESTAMP": "2026-02-20T18:34:31+00:00"
     },
     "beacon_resolved_examples": [
       "https://www.herder-institut.de/bildkatalog/gnd/4015701-5",
@@ -1145,8 +1110,8 @@
       "NAME": "Bildkatalog-Wikidata (Bildarchiv / Herder-Institut)",
       "ISIL": "DE-2310",
       "DESCRIPTION": "Wikidata-Entitaeten (Geografika, Koerperschaften, Personen, Sachbegriffe)",
-      "COUNT": "13386",
-      "TIMESTAMP": "2025-12-08T09:55:19+00:00"
+      "COUNT": "13499",
+      "TIMESTAMP": "2026-02-20T18:34:31+00:00"
     },
     "beacon_resolved_examples": [
       "https://www.herder-institut.de/bildkatalog/wikidata/Q81011",
@@ -1168,10 +1133,10 @@
     "beacon_name": "Karl Barth-Archiv",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "118506803|64731|3",
-      "118821954|15143|101",
-      "118622439|1847|158",
-      "1015523617|1123|184",
+      "118506803|64730|3",
+      "118821954|15147|101",
+      "118622439|1848|158",
+      "1015523617|1124|184",
       "11880698X|958|163",
       "115761179|877|10054",
       "111345103|821|160",
@@ -1187,7 +1152,7 @@
       "INSTITUTION": "Karl Barth-Archiv",
       "RELATION": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
       "ANNOTATION": "http://purl.org/dc/terms/extent",
-      "TIMESTAMP": "2025-12-08T10:55:19+01:00"
+      "TIMESTAMP": "2026-02-20T19:34:31+01:00"
     },
     "beacon_resolved_examples": [
       "https://kba.karl-barth.ch/actors/3",
@@ -1411,8 +1376,8 @@
       "MESSAGE": "Die Rektoren der Rektoratsreden.",
       "INSTITUTION": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften.",
       "DESCRIPTION": "Rektoren, genannt in den Rektoratsreden.",
-      "DATE": "2025-12-08T11:11:11",
-      "REVISIT": "2026-06-08T11:11:11"
+      "DATE": "2026-02-20T11:11:11",
+      "REVISIT": "2026-08-20T11:11:11"
     },
     "beacon_resolved_examples": [
       "http://www.historische-kommission-muenchen-editionen.de/rektoratsreden/anzeige/index.php?type=rektor&id=rektor&pnd=117308560",
@@ -1432,48 +1397,11 @@
     "provider_type": "Bibliographien",
     "beacon_url": "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_pndbeacon=x",
     "beacon_name": "Katalog der studentischen Stammbücher in der Universitätsbibliothek Gießen",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "100017177",
-      "100130186",
-      "100168337",
-      "10022394X",
-      "100254861",
-      "100351387",
-      "100753329",
-      "100793118",
-      "100868878",
-      "100978231"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "PND-BEACON",
-      "VERSION": "0.1",
-      "PREFIX": "http://d-nb.info/gnd/",
-      "MESSAGE": "{hits} Dokumente",
-      "TIMESTAMP": "2025-12-08T09:55:19Z",
-      "ISIL": "DE-26",
-      "INSTITUTION": "Universitätsbibliohtek Gießen",
-      "NAME": "Katalog der studentischen Stammbücher in der Universitätsbibliothek Gießen",
-      "DESCRIPTION": "Studentische Stammbücher des 18. Jahrhunderts in der UB Giessen",
-      "UPDATE": "unregelmaessig",
-      "REVISIT": "2026-03-08T09:55:19Z",
-      "TARGET": "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:{ID}",
-      "EXAMPLES": "10022394X | 116144971",
-      "FEED": "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_pndbeacon=x"
-    },
-    "beacon_resolved_examples": [
-      "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:100017177",
-      "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:100130186",
-      "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:100168337",
-      "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:10022394X",
-      "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:100254861",
-      "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:100351387",
-      "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:100753329",
-      "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:100793118",
-      "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:100868878",
-      "http://digibib.ub.uni-giessen.de/cgi-bin/populo/stb.pl?t_tunnel=idn&present=auto&idn=PND:100978231"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Bibliographien",
@@ -1501,7 +1429,7 @@
       "PREFIX": "http://d-nb.info/gnd/",
       "MESSAGE": "Autoren auf www.geschichtsquellen.de (Repertorium «Geschichtsquellen des deutschen Mittelalters» )",
       "INSTITUTION": "Bayerische Akademie der Wissenschaften",
-      "DESCRIPTION": "GND - ID Auszug: 1489",
+      "DESCRIPTION": "GND - ID Auszug: 1493",
       "TIMESTAMP": "2021-01-25",
       "REVISIT": "2020-10-14"
     },
@@ -1544,7 +1472,7 @@
       "PREFIX": "http://d-nb.info/gnd/",
       "MESSAGE": "Erwähnte Personen auf www.geschichtsquellen.de (Repertorium «Geschichtsquellen des deutschen Mittelalters» )",
       "INSTITUTION": "Bayerische Akademie der Wissenschaften",
-      "DESCRIPTION": "GND-ID Auszug: 2646",
+      "DESCRIPTION": "GND-ID Auszug: 2652",
       "TIMESTAMP": "2023-08-13",
       "REVISIT": "2024-08-14"
     },
@@ -1704,11 +1632,11 @@
       "100448852|1",
       "1011159422|3",
       "1011160471|1",
-      "1011160714|2",
+      "1011160714|4",
       "1011161176|1",
       "1011175304|2",
       "1011184443|2",
-      "1011194961|31",
+      "1011194961|32",
       "1011207044|24",
       "1011249111|10"
     ],
@@ -1721,8 +1649,8 @@
       "INSTITUTION": "University library of Heidelberg",
       "NAME": "Universitätsbibliographie Heidelberg",
       "MESSAGE": "HeiBIB: Universitätsbibliographie Heidelberg",
-      "TIMESTAMP": "2025/12/02T07:20:01Z",
-      "REVISIT": "2025/12/09T07:20:01Z"
+      "TIMESTAMP": "2026/02/17T07:20:01Z",
+      "REVISIT": "2026/02/24T07:20:01Z"
     },
     "beacon_resolved_examples": [
       "http://katalog.ub.uni-heidelberg.de/profil/100448852",
@@ -1825,40 +1753,42 @@
     "beacon_name": "Index Theologicus",
     "beacon_alive": true,
     "beacon_link_examples": [
+      "1368381987|1",
+      "1337303488|1",
+      "1336036613|1",
       "1327485044|1",
       "1322101337|1",
+      "1306331021|1",
       "1298041619|1",
       "1288671857|1",
-      "1283654989|1",
-      "1278891161|1",
       "1273657241|1",
-      "1270432974|1",
-      "1258809923|2",
-      "1253485933|1"
+      "1270432974|1"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
       "PREFIX": "http://d-nb.info/gnd/",
       "TARGET": "https://ixtheo.de/Search/Results?lookfor={ID}&Type=GND",
+      "FEED": "https://ixtheo.de/docs/ixtheo-beacon.txt",
       "NAME": "INDEX THEOLOGICUS (IxTheo)",
       "MESSAGE": "INDEX THEOLOGICUS: Publikationen im IxTheo",
       "DESCRIPTION": "Die Datenbank \"Index Theologicus\" (IxTheo: https://ixtheo.de) ist eine internationale, open access Bibliographie für Theologie und Religionswissenschaft. Ausgewertet werden alle Mediengattungen wie Monographien, Aufsätze (aus mehr als 1.300 theologischen und religionswissenschaftlichen Zeitschriften sowie Aufsätze aus Sammelschriften, z.B. Festschriften und Kongressschriften), Rezensionen, Lexikonartikel, Websites, Weblogs, Datenbanken, Archivmaterial und Nachlässe, Forschungsdaten etc. Statistik: mehr als 430.000 Personen- und Körperschafts-GND, mehr als 3,5 Mio Titel (Stand März 2023).",
       "INSTITUTION": "Universitätsbibliothek Tübingen",
-      "TIMESTAMP": "2025-12-07"
+      "UPDATE": "daily",
+      "TIMESTAMP": "2026-02-19"
     },
     "beacon_resolved_examples": [
+      "https://ixtheo.de/Search/Results?lookfor=1368381987&Type=GND",
+      "https://ixtheo.de/Search/Results?lookfor=1337303488&Type=GND",
+      "https://ixtheo.de/Search/Results?lookfor=1336036613&Type=GND",
       "https://ixtheo.de/Search/Results?lookfor=1327485044&Type=GND",
       "https://ixtheo.de/Search/Results?lookfor=1322101337&Type=GND",
+      "https://ixtheo.de/Search/Results?lookfor=1306331021&Type=GND",
       "https://ixtheo.de/Search/Results?lookfor=1298041619&Type=GND",
       "https://ixtheo.de/Search/Results?lookfor=1288671857&Type=GND",
-      "https://ixtheo.de/Search/Results?lookfor=1283654989&Type=GND",
-      "https://ixtheo.de/Search/Results?lookfor=1278891161&Type=GND",
       "https://ixtheo.de/Search/Results?lookfor=1273657241&Type=GND",
-      "https://ixtheo.de/Search/Results?lookfor=1270432974&Type=GND",
-      "https://ixtheo.de/Search/Results?lookfor=1258809923&Type=GND",
-      "https://ixtheo.de/Search/Results?lookfor=1253485933&Type=GND"
+      "https://ixtheo.de/Search/Results?lookfor=1270432974&Type=GND"
     ],
-    "beacon_functional_examples": 10
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Bibliographien",
@@ -1909,14 +1839,14 @@
     "beacon_link_examples": [
       "1008243-8|1007",
       "2012232-9|823",
-      "122650417|557",
+      "122650417|559",
+      "10068934-6|550",
       "5154078-2|549",
-      "142469408|544",
-      "4040608-8|534",
-      "10068934-6|534",
-      "113241917|460",
-      "7763337-4|457",
-      "115634061|423"
+      "142469408|549",
+      "4040608-8|535",
+      "7763337-4|466",
+      "113241917|463",
+      "115634061|428"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -1927,8 +1857,8 @@
       "NAME": "Nordrhein-Westfaelische Bibliographie (NWBib)",
       "INSTITUTION": "Hochschulbibliothekszentrum des Landes Nordrhein-Westfalen (hbz)",
       "DESCRIPTION": "This is an automatically generated BEACON file for all contributors of works catalogued in the Northrhine-Westphalian Bibliography.",
-      "TIMESTAMP": "2025-11-21",
-      "REVISIT": "2025-12-21",
+      "TIMESTAMP": "2026-02-13",
+      "REVISIT": "2026-03-13",
       "UPDATE": "monthly",
       "LINK": "https://www.w3.org/2000/01/rdf-schema#seeAlso",
       "EXAMPLES": "118515470"
@@ -1937,12 +1867,12 @@
       "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/1008243-8%22",
       "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/2012232-9%22",
       "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/122650417%22",
+      "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/10068934-6%22",
       "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/5154078-2%22",
       "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/142469408%22",
       "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/4040608-8%22",
-      "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/10068934-6%22",
-      "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/113241917%22",
       "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/7763337-4%22",
+      "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/113241917%22",
       "https://nwbib.de/search?q=contribution.agent.id:%22https://d-nb.info/gnd/115634061%22"
     ],
     "beacon_functional_examples": 10
@@ -1994,7 +1924,7 @@
     "beacon_name": "Hochschulbibliographie Bochum",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"shortcut icon\" href=\"/favicon.ico?v=2\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link id=\"app-color-mandant\" rel=\"stylesheet\" href=\"/themes/rub.css\"><link id=\"app-theme\" rel=\"stylesheet\" href=\"/themes/theme.css\"><link id=\"app-style\" rel=\"stylesheet\" href=\"/style/style.css\"><link id=\"app-style-mandant\" rel=\"stylesheet\" href=\"/style/style.css\"><link rel=\"manifest\" href=\"/manifest.json\"/><title>Hochschulbibliographie</title><script defer=\"defer\" src=\"/static/js/runtime~main.3795933a.js\"></script><script defer=\"defer\" src=\"/static/js/912.729b977f.js\"></script><script defer=\"defer\" src=\"/static/js/main.b704ab3b.js\"></script><link href=\"/static/css/912.59f900bd.css\" rel=\"stylesheet\"><link href=\"/static/css/main.30ea3ac2.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
+      "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"/><link rel=\"shortcut icon\" href=\"/favicon.ico?v=2\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1,shrink-to-fit=no\"/><meta name=\"theme-color\" content=\"#000000\"/><link id=\"app-color-mandant\" rel=\"stylesheet\" href=\"/themes/rub.css\"><link id=\"app-theme\" rel=\"stylesheet\" href=\"/themes/theme.css\"><link id=\"app-style\" rel=\"stylesheet\" href=\"/style/style.css\"><link id=\"app-style-mandant\" rel=\"stylesheet\" href=\"/style/style.css\"><link rel=\"manifest\" href=\"/manifest.json\"/><title>Hochschulbibliographie</title><script defer=\"defer\" src=\"/static/js/runtime~main.3795933a.js\"></script><script defer=\"defer\" src=\"/static/js/912.a5e3073c.js\"></script><script defer=\"defer\" src=\"/static/js/main.555fce8e.js\"></script><link href=\"/static/css/912.59f900bd.css\" rel=\"stylesheet\"><link href=\"/static/css/main.30ea3ac2.css\" rel=\"stylesheet\"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id=\"root\"></div></body></html>"
     ],
     "beacon_header_fields": {},
     "beacon_resolved_examples": [],
@@ -2022,10 +1952,10 @@
       "PREFIX": "http://d-nb.info/gnd/",
       "TARGET": "http://www.steinheim-institut.de/kalonymos/query.html?text1={ID}&kategorie1=gnd",
       "MESSAGE": "Kalonymos. Beiträge zur deutsch-jüdischen Geschichte aus dem Salomon Ludwig Steinheim-Institut an der Universität Duisburg-Essen",
-      "DESCRIPTION": "Quartalsschrift seit 1998, erscheint gedruckt und online (294 Einträge in der BEACON-Datei)",
+      "DESCRIPTION": "Quartalsschrift seit 1998, erscheint gedruckt und online (295 Einträge in der BEACON-Datei)",
       "NAME": "Kalonymos. Beiträge zur deutsch-jüdischen Geschichte aus dem Salomon Ludwig Steinheim-Institut",
       "INSTITUTION": "Steinheim-Institut",
-      "TIMESTAMP": "2025-06-15T00:43:24.525Z",
+      "TIMESTAMP": "2025-12-23T01:47:00.218Z",
       "FEED": "http://www.steinheim-institut.de/kalonymos/kalonymos-beacon.txt"
     },
     "beacon_resolved_examples": [
@@ -2149,7 +2079,7 @@
       "INSTITUTION": "LWL-Literaturkommission für Westfalen",
       "NAME": "Lexikon Westfälischer Autorinnen und Autoren 1750 - 1950",
       "DESCRIPTION": "Informationen zu über 2.000 westfälischen Schriftstellerinnen und Schriftstellern.",
-      "TIMESTAMP": "2025-12-08T09:55:34+00:00",
+      "TIMESTAMP": "2026-02-20T18:34:37+00:00",
       "UPDATE": "weekly",
       "TARGET": "https://www.lexikon-westfaelischer-autorinnen-und-autoren.de/gnd/{ID}"
     },
@@ -2316,7 +2246,7 @@
       "TARGET": "http://persondata.toolforge.org/redirect/gnd/ws-adb/{ID}",
       "FEED": "http://persondata.toolforge.org/beacon/dewikisource_adb.txt",
       "INSTITUTION": "Allgemeine Deutsche Biographie (Wikisource)",
-      "TIMESTAMP": "2025-12-08T04:56:15"
+      "TIMESTAMP": "2026-02-20T05:57:32"
     },
     "beacon_resolved_examples": [
       "http://persondata.toolforge.org/redirect/gnd/ws-adb/118500503",
@@ -2530,8 +2460,8 @@
       "ISIL": "DE-2520",
       "DESCRIPTION": "Entries at the archINFORM Architecture Database (persons, bodies, buildings & projects, keywords, places)",
       "MESSAGE": "Entry at archINFORM Architecture Database",
-      "TIMESTAMP": "Sat, 06 Dec 2025 16:22:44 +0000",
-      "COUNT": "46741"
+      "TIMESTAMP": "Fri, 20 Feb 2026 16:04:20 +0000",
+      "COUNT": "47239"
     },
     "beacon_resolved_examples": [
       "https://www.archinform.net/gnd/10000022-8",
@@ -2584,11 +2514,11 @@
       "MESSAGE": "GND-based BBLD ID - Entry or GND-Redirect : BBLD - Baltisches biografisches Lexikon digital",
       "DESCRIPTION": "",
       "INSTITUTION": "Baltische Historische Kommission",
-      "TIMESTAMP": "2025-12-08T09:55:21.952986+00:00",
+      "TIMESTAMP": "2026-02-20T18:34:32.732548+00:00",
       "REVISIT": "",
       "REMARK": "",
       "EXAMPLE": "https://bbld.de/GND111085845 - redirect to https://bbld.de/0000000116564490###https://bbld.de/GND1193756588 - return result html page",
-      "QUANTITY": "13859"
+      "QUANTITY": "13858"
     },
     "beacon_resolved_examples": [
       "https://bbld.de/GND",
@@ -2630,7 +2560,7 @@
       "INSTITUTION": "Ludwig-Maximilians-Universität München - Musikwissenschaft - Bayerisches Musiker-Lexikon Online",
       "NAME": "Bayerisches Musiker-Lexikon Online (BMLO)",
       "ISIL": "DE-M512",
-      "TIMESTAMP": "2025-12-08T10:55:22+01:00"
+      "TIMESTAMP": "2026-02-20T19:34:32+01:00"
     },
     "beacon_resolved_examples": [
       "https://bmlo.de/Q/GND=100001718",
@@ -2682,7 +2612,7 @@
       "NAME": "Germania Sacra Personendatenbank",
       "DESCRIPTION": "",
       "INSTITUTION": "Germania Sacra, Niedersaechsische Akademie der Wissenschaften zu Goettingen",
-      "TIMESTAMP": "2025-12-07T22:21:02+0100"
+      "TIMESTAMP": "2026-02-20T07:24:05+0100"
     },
     "beacon_resolved_examples": [
       "https://personendatenbank.germania-sacra.de/index/gnd/12852734X",
@@ -2696,7 +2626,7 @@
       "https://personendatenbank.germania-sacra.de/index/gnd/118601946",
       "https://personendatenbank.germania-sacra.de/index/gnd/120657651"
     ],
-    "beacon_functional_examples": 10
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -2723,7 +2653,7 @@
       "FEED": "https://www.lagis-hessen.de/gnd.txt",
       "INSTITUTION": "Hessisches Institut fuer Landesgeschichte (HIL)",
       "NAME": "Hessische Biografie",
-      "TIMESTAMP": "2025-12-08T02:53:03+01:00"
+      "TIMESTAMP": "2026-02-20T02:53:03+01:00"
     },
     "beacon_resolved_examples": [
       "https://www.lagis-hessen.de/pnd/100009360",
@@ -2765,7 +2695,7 @@
       "MESSAGE": "LEO-BW - Landeskundliches Informationssystem Baden-Württemberg",
       "DESCRIPTION": "In LEO-BW enthaltene Teile der biografischen Sammelwerke der Kommission für geschichtliche Landeskunde in Baden-Württemberg",
       "INSTITUTION": "Landesarchiv Baden-Württemberg//Kommission für geschichtliche Landeskunde in Baden-Württemberg",
-      "TIMESTAMP": "2025-12-08"
+      "TIMESTAMP": "2026-02-20"
     },
     "beacon_resolved_examples": [
       "http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/kgl_biographien/101044917/biografie",
@@ -2808,8 +2738,8 @@
       "INSTITUTION": "Hochschule für Musik und Theater Hamburg",
       "MESSAGE": "Eintrag bei MUGI (Musik und Gender im Internet)",
       "UPDATE": "will be rebuilt on every request",
-      "TIMESTAMP": "2025-12-08T09:55:22Z",
-      "REVISIT": "2025-12-15T09:55:22Z"
+      "TIMESTAMP": "2026-02-20T18:34:33Z",
+      "REVISIT": "2026-02-27T18:34:33Z"
     },
     "beacon_resolved_examples": [
       "https://mugi.hfmt-hamburg.de/receive/mugi_person_00000017",
@@ -2851,9 +2781,9 @@
       "DESCRIPTION": "Biographische Informationen zu Komponisten, Arrangeuren, Autoren, Interpreten usw. mit detaillierten Informationen zu ihren Werken.",
       "MESSAGE": "Eintrag in MusicaInfo.net",
       "UPDATE": "weekly",
-      "TIMESTAMP": "1737385206",
-      "REVISIT": "1738076406",
-      "EXAMPLES": "123997550|123624231|13488731X|134407520|135208653|134695887|103937803"
+      "TIMESTAMP": "1771516900",
+      "REVISIT": "1772208100",
+      "EXAMPLES": "134564316|134659309|134641388|134773748|134449371|134978005|134963520"
     },
     "beacon_resolved_examples": [
       "https://musicainfo.net/pnd.php?pnd=100470106",
@@ -2935,7 +2865,7 @@
       "TARGET": "https://persondata.toolforge.org/redirect/gnd/ws-blkoe/{ID}",
       "FEED": "https://persondata.toolforge.org/beacon/dewikisource_blkoe.txt",
       "INSTITUTION": "Biographisches Lexikon des Kaiserthums Oesterreich (Wikisource)",
-      "TIMESTAMP": "2025-12-08T04:56:14"
+      "TIMESTAMP": "2026-02-20T05:57:31"
     },
     "beacon_resolved_examples": [
       "https://persondata.toolforge.org/redirect/gnd/ws-blkoe/139084428",
@@ -2949,7 +2879,7 @@
       "https://persondata.toolforge.org/redirect/gnd/ws-blkoe/117460087",
       "https://persondata.toolforge.org/redirect/gnd/ws-blkoe/139694404"
     ],
-    "beacon_functional_examples": 10
+    "beacon_functional_examples": 4
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -2978,7 +2908,7 @@
       "MESSAGE": "Kurzbiographien zu Personen, die dem Gebiet des heutigen Rheinland-Pfalz zugerechnet werden",
       "UPDATE": "daily",
       "FEED": "https://rppd.lobid.org/beacon.txt",
-      "TIMESTAMP": "20251208_041454"
+      "TIMESTAMP": "20260220_025308"
     },
     "beacon_resolved_examples": [
       "http://www.rppd-rlp.de/116324899",
@@ -3016,7 +2946,7 @@
       "FORMAT": "BEACON",
       "INSTITUTION": "Sächsische Biografie",
       "TARGET": "http://saebi.isgv.de/gnd/{ID}",
-      "TIMESTAMP": "1765187722",
+      "TIMESTAMP": "1771612473",
       "VERSION": "0.1",
       "COUNT": "12568"
     },
@@ -3102,7 +3032,7 @@
       "FEED": "http://persondata.toolforge.org/beacon/dewiki.txt",
       "INSTITUTION": "Deutschsprachige Wikipedia",
       "DESCRIPTION": "Wikipedia-Personenartikel",
-      "TIMESTAMP": "2025-12-08T04:55:57"
+      "TIMESTAMP": "2026-02-20T05:57:15"
     },
     "beacon_resolved_examples": [
       "http://persondata.toolforge.org/redirect/gnd/de/10000002-2",
@@ -3269,37 +3199,37 @@
     "beacon_name": "Datenbank der Mitarbeiter und Mitarbeiterinnen der MGH seit ihrer Gründung 1819",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "107955646X|Zinsmeyer, Helga|https://data.mgh.de/databases/mghmit/idno/pnd107955646X",
-      "120816725|Klötzer, Wolfgang|https://data.mgh.de/databases/mghmit/idno/pnd120816725",
-      "1067979905|Schröder, Isolde|https://data.mgh.de/databases/mghmit/idno/pnd1067979905",
-      "106140353|Schmugge, Ludwig|https://data.mgh.de/databases/mghmit/idno/pnd106140353",
-      "1037379977|Schmitz, Gerhard|https://data.mgh.de/databases/mghmit/idno/pnd1037379977",
-      "1160647747|Schilling, Beate|https://data.mgh.de/databases/mghmit/idno/pnd1160647747",
-      "1033226033|Rzihacek, Andrea (Rzihacek-Bedő, Andrea)|https://data.mgh.de/databases/mghmit/idno/pnd1033226033",
-      "120353245|Riedmann, Josef|https://data.mgh.de/databases/mghmit/idno/pnd120353245",
-      "13399953X|Pferschy-Maleczek, Bettina (geb. Pferschy, Bettina)|https://data.mgh.de/databases/mghmit/idno/pnd13399953X",
-      "12107904X|Patschovsky, Alexander|https://data.mgh.de/databases/mghmit/idno/pnd12107904X"
+      "140749411|Abegg, Elisabeth|https://data.mgh.de/databases/mghmit/idno/pnd140749411",
+      "118500406|Acht, Peter|https://data.mgh.de/databases/mghmit/idno/pnd118500406",
+      "1074894499|Ackermann, Josef|https://data.mgh.de/databases/mghmit/idno/pnd1074894499",
+      "116275324|Albareda, Anselmo|https://data.mgh.de/databases/mghmit/idno/pnd116275324",
+      "122486455|Albrecht, Dieter|https://data.mgh.de/databases/mghmit/idno/pnd122486455",
+      "115513205|Althoff, Gerd|https://data.mgh.de/databases/mghmit/idno/pnd115513205",
+      "115781870|Angenendt, Arnold|https://data.mgh.de/databases/mghmit/idno/pnd115781870",
+      "1041789238|Annas, Gabriele|https://data.mgh.de/databases/mghmit/idno/pnd1041789238",
+      "132539446|Appelt, Heinrich|https://data.mgh.de/databases/mghmit/idno/pnd132539446",
+      "116319658|Arbusow, Leonid|https://data.mgh.de/databases/mghmit/idno/pnd116319658"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
       "PREFIX": "http://d-nb.info/gnd/",
-      "FEED": "http://www.mgh.de/ext/beacon/mitarb.txt",
+      "FEED": "https://data.mgh.de/databases/mghmit/data/beacon/mgh_emp_beacon.txt",
       "MESSAGE": "Datenbank der Mitarbeiter und Mitarbeiterinnen der MGH seit ihrer Gründung 1819",
       "INSTITUTION": "Monumenta Germaniae Historica",
-      "DESCRIPTION": "https://data.mgh.de/databases/mghmit/idno/",
-      "TIMESTAMP": "2025-09-03T11:24:09.674+02:00"
+      "DESCRIPTION": "https://data.mgh.de/databases/mghmit",
+      "TIMESTAMP": "2026-02-04T07:20:27.843+01:00"
     },
     "beacon_resolved_examples": [
-      "https://data.mgh.de/databases/mghmit/idno/pnd107955646X",
-      "https://data.mgh.de/databases/mghmit/idno/pnd120816725",
-      "https://data.mgh.de/databases/mghmit/idno/pnd1067979905",
-      "https://data.mgh.de/databases/mghmit/idno/pnd106140353",
-      "https://data.mgh.de/databases/mghmit/idno/pnd1037379977",
-      "https://data.mgh.de/databases/mghmit/idno/pnd1160647747",
-      "https://data.mgh.de/databases/mghmit/idno/pnd1033226033",
-      "https://data.mgh.de/databases/mghmit/idno/pnd120353245",
-      "https://data.mgh.de/databases/mghmit/idno/pnd13399953X",
-      "https://data.mgh.de/databases/mghmit/idno/pnd12107904X"
+      "https://data.mgh.de/databases/mghmit/idno/pnd140749411",
+      "https://data.mgh.de/databases/mghmit/idno/pnd118500406",
+      "https://data.mgh.de/databases/mghmit/idno/pnd1074894499",
+      "https://data.mgh.de/databases/mghmit/idno/pnd116275324",
+      "https://data.mgh.de/databases/mghmit/idno/pnd122486455",
+      "https://data.mgh.de/databases/mghmit/idno/pnd115513205",
+      "https://data.mgh.de/databases/mghmit/idno/pnd115781870",
+      "https://data.mgh.de/databases/mghmit/idno/pnd1041789238",
+      "https://data.mgh.de/databases/mghmit/idno/pnd132539446",
+      "https://data.mgh.de/databases/mghmit/idno/pnd116319658"
     ],
     "beacon_functional_examples": 10
   },
@@ -3410,7 +3340,7 @@
       "NAME": "Kaiser und Höfe (KH)",
       "DESCRIPTION": "Personendatenbank der Höflinge der österreichischen Habsburger der kaiserlichen Linie sowie der Nebenlinien des 16. und 17. Jahrhunderts",
       "ISIL": "DE-2335",
-      "TIMESTAMP": "2025-12-08T10:55:23+01:00"
+      "TIMESTAMP": "2026-02-20T19:34:34+01:00"
     },
     "beacon_resolved_examples": [
       "https://kaiserhof.geschichte.lmu.de/Q/GND=100007929",
@@ -3567,8 +3497,8 @@
       "MESSAGE": "Biographien im Frankfurter Personenlexikon",
       "INSTITUTION": "Frankfurter Buergerstiftung im Holzhausenschloesschen",
       "DESCRIPTION": "Frankfurter Personenlexikon - Die Frankfurter Biographie laesst die handelnden Personen als bewegende Kraefte der Frankfurter Geschichte lebendig werden",
-      "DATE": "2025-11-24",
-      "REVISIT": "2025-12-24"
+      "DATE": "2026-02-11",
+      "REVISIT": "2026-3-11"
     },
     "beacon_resolved_examples": [
       "https://frankfurter-personenlexikon.de/beacon/beacon.php?1138887048",
@@ -3679,11 +3609,11 @@
       "100107346",
       "100185398",
       "10018541X",
+      "100186734",
       "100192742",
       "100214630",
       "100237703",
-      "100254144",
-      "10027031X"
+      "100254144"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -3693,7 +3623,7 @@
       "TARGET": "https://mmlo.de/Q/GND={ID}",
       "INSTITUTION": "Ludwig-Maximilians-Universität München - Historisches Seminar - Geschichte der Frühen Neuzeit",
       "NAME": "Biographisches Lexikon der Münzmeister und Wardeine, Stempelschneider und Medailleure (MMLO)",
-      "TIMESTAMP": "2025-12-08T10:55:23+01:00"
+      "TIMESTAMP": "2026-02-20T19:34:34+01:00"
     },
     "beacon_resolved_examples": [
       "https://mmlo.de/Q/GND=100058345",
@@ -3701,11 +3631,11 @@
       "https://mmlo.de/Q/GND=100107346",
       "https://mmlo.de/Q/GND=100185398",
       "https://mmlo.de/Q/GND=10018541X",
+      "https://mmlo.de/Q/GND=100186734",
       "https://mmlo.de/Q/GND=100192742",
       "https://mmlo.de/Q/GND=100214630",
       "https://mmlo.de/Q/GND=100237703",
-      "https://mmlo.de/Q/GND=100254144",
-      "https://mmlo.de/Q/GND=10027031X"
+      "https://mmlo.de/Q/GND=100254144"
     ],
     "beacon_functional_examples": 10
   },
@@ -3725,39 +3655,39 @@
     "beacon_name": "Franckesche Stiftungen zu Halle",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "1079179879",
-      "1011305968",
-      "1053095112",
-      "1145971911",
-      "118507036",
-      "118537458",
-      "118625179",
-      "118647377",
-      "118660829",
-      "119142953"
+      "100911218",
+      "125726835X",
+      "100008143",
+      "100011780",
+      "10001349X",
+      "100018343",
+      "100019552",
+      "100021549",
+      "100023223",
+      "100029752"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
-      "PREFIX": "https://d-nb.info/gnd",
+      "PREFIX": "http://d-nb.info/gnd",
       "TARGET": "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/{ID}",
       "VERSION": "0.1",
-      "TIMESTAMP": "Wed, 03 Jul 2024 12:12:18 GMT",
+      "TIMESTAMP": "Tue, 13 Jan 2026 13:54:26 GMT",
       "INSTITUTION": "Franckesche Stiftungen zu Halle",
       "NAME": "Bio-bibliographisches Register zum Archiv der Franckeschen Stiftungen",
       "FEED": "https://francke-halle.de/beacon/beacon.txt",
       "UPDATE": "yearly"
     },
     "beacon_resolved_examples": [
-      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/1079179879",
-      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/1011305968",
-      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/1053095112",
-      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/1145971911",
-      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/118507036",
-      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/118537458",
-      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/118625179",
-      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/118647377",
-      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/118660829",
-      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/119142953"
+      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/100911218",
+      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/125726835X",
+      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/100008143",
+      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/100011780",
+      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/10001349X",
+      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/100018343",
+      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/100019552",
+      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/100021549",
+      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/100023223",
+      "https://archiv.francke-halle.de/zeig_start.fau?prj=ifaust8_afst&dm=Archiv&listex=GND &zeig=https://d-nb.info/gnd/100029752"
     ],
     "beacon_functional_examples": 10
   },
@@ -3865,7 +3795,7 @@
       "RELATION": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
       "DESCRIPTION": "GND identifiers in the project regionalgeschichte.net (biographies)",
       "FEED": "https://www.regionalgeschichte.net/beacons/persons.txt",
-      "UPDATE": "daily, last update: 2025/12/07",
+      "UPDATE": "daily, last update: 2026/02/19",
       "INSTITUTION": "Institut fuer Geschichtliche Landeskunde an der Universitaet Mainz e.V."
     },
     "beacon_resolved_examples": [
@@ -3907,7 +3837,7 @@
       "TARGET": "https://mira.geschichte.lmu.de/Q/GND={ID}",
       "INSTITUTION": "Ludwig-Maximilians-Universität München",
       "NAME": "German Refugee Rabbis in the United States of America (MIRA)",
-      "TIMESTAMP": "2025-12-08T10:55:23+01:00"
+      "TIMESTAMP": "2026-02-20T19:34:35+01:00"
     },
     "beacon_resolved_examples": [
       "https://mira.geschichte.lmu.de/Q/GND=107346192",
@@ -3937,11 +3867,44 @@
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
     "beacon_url": "https://www.saw-leipzig.de/beacon.txt",
     "beacon_name": "Mitglieder- und Mitarbeiterdatenbank",
-    "beacon_alive": false,
-    "beacon_link_examples": [],
-    "beacon_header_fields": {},
-    "beacon_resolved_examples": [],
-    "beacon_functional_examples": 0
+    "beacon_alive": true,
+    "beacon_link_examples": [
+      "100158218",
+      "100615376",
+      "101211031",
+      "101231261",
+      "101234414",
+      "101320566",
+      "101324510",
+      "1013353242",
+      "101349777",
+      "101352336"
+    ],
+    "beacon_header_fields": {
+      "FORMAT": "BEACON",
+      "VERSION": "0.1",
+      "LINK": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
+      "PREFIX": "http://d-nb.info/gnd/",
+      "TARGET": "https://www.saw-leipzig.de/resolvegnd/{ID}",
+      "FEED": "https://www.saw-leipzig.de/beacon.txt",
+      "INSTITUTION": "Sächsische Akademie der Wissenschaften zu Leipzig",
+      "MESSAGE": "Mitglieder- und Mitarbeiterdatenbank der Sächsischen Akademie der Wissenschaften zu Leipzig",
+      "TIMESTAMP": "2026-02-20T19:34:35+01:00",
+      "UPDATE": "always"
+    },
+    "beacon_resolved_examples": [
+      "https://www.saw-leipzig.de/resolvegnd/100158218",
+      "https://www.saw-leipzig.de/resolvegnd/100615376",
+      "https://www.saw-leipzig.de/resolvegnd/101211031",
+      "https://www.saw-leipzig.de/resolvegnd/101231261",
+      "https://www.saw-leipzig.de/resolvegnd/101234414",
+      "https://www.saw-leipzig.de/resolvegnd/101320566",
+      "https://www.saw-leipzig.de/resolvegnd/101324510",
+      "https://www.saw-leipzig.de/resolvegnd/1013353242",
+      "https://www.saw-leipzig.de/resolvegnd/101349777",
+      "https://www.saw-leipzig.de/resolvegnd/101352336"
+    ],
+    "beacon_functional_examples": 10
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
@@ -3979,7 +3942,7 @@
       "NAME": "Wissensaggregator Mittelalter und Frühe Neuzeit",
       "DESCRIPTION": "",
       "INSTITUTION": "Germania Sacra, Akademie der Wissenschaften zu Goettingen",
-      "TIMESTAMP": "2025-12-08T10:55:24+01:00"
+      "TIMESTAMP": "2026-02-20T19:34:35+01:00"
     },
     "beacon_resolved_examples": [
       "https://wiag-vocab.adw-goe.de/gnd/4003616-9",
@@ -4020,7 +3983,7 @@
       "PREFIX": "http://d-nb.info/gnd/",
       "TARGET": "https://musixplora.de/gnd/{ID}",
       "FEED": "https://musixplora.de/beacon.txt",
-      "TIMESTAMP": "2025-12-07T02:01:50Z",
+      "TIMESTAMP": "2026-02-15T01:45:00Z",
       "UPDATE": "weekly"
     },
     "beacon_resolved_examples": [
@@ -4062,7 +4025,7 @@
       "FEED": "https://www.lagis-hessen.de/kurlisten_homburg.txt",
       "INSTITUTION": "Hessisches Institut fuer Landesgeschichte (HIL)",
       "NAME": "Homburger Kur- und Badelisten",
-      "TIMESTAMP": "2025-12-08T02:53:23+01:00"
+      "TIMESTAMP": "2026-02-20T02:54:20+01:00"
     },
     "beacon_resolved_examples": [
       "https://www.lagis-hessen.de/de/klhg/xsearch?gnd=014576687",
@@ -4147,7 +4110,7 @@
       "MESSAGE": "Personen im Pastorenverzeichnis Schleswig-Holstein",
       "DESCRIPTION": "Online-Sammlung biografischer und NS-bezogener Informationen mit weiterführenden Quellen- und Literaturangaben zu allen schleswig-holsteinischen Pastoren der NS-Zeit.",
       "REVISIT": "weekly",
-      "TIMESTAMP": "2024-11-19"
+      "TIMESTAMP": "2026-02-12"
     },
     "beacon_resolved_examples": [
       "https://pastorenverzeichnis.de/person/martin-carl-clasen/",
@@ -4228,7 +4191,7 @@
       "MESSAGE": "Verzeichnis aller IDs mit GND in den Fraktionsprotokollen",
       "INSTITUTION": "KGParl (juengerkes@kgparl.de)",
       "DESCRIPTION": "Verzeichnis aller internen Personen-IDs für die eine GND-Nummer besteht. Zugriff auf Personen in der Edition mit GND-Nummer ist auch über https://www.fraktionsprotokolle.de/gnd/{GND-ID} möglich, bspw. https://www.fraktionsprotokolle.de/gnd/116005009",
-      "TIMESTAMP": "2025-12-08+01:00",
+      "TIMESTAMP": "2026-02-20+01:00",
       "EXAMPLE": "11850066X||AdenauerKonrad_1949-09-07"
     },
     "beacon_resolved_examples": [
@@ -4268,7 +4231,7 @@
       "TARGET": "https://www.stadtlexikon-stuttgart.de/dts/index.html?id={ID}",
       "VERSION": "0.1",
       "FEED": "https://www.stadtlexikon-stuttgart.de/dts/rest/beacon",
-      "TIMESTAMP": "2025-12-08T09:55:24.337Z",
+      "TIMESTAMP": "2026-02-20T18:34:35.743Z",
       "INSTITUTION": "Stadtarchiv Stuttgart"
     },
     "beacon_resolved_examples": [
@@ -4291,22 +4254,22 @@
     "beacon_name": "Niedersächsische Personen",
     "beacon_alive": true,
     "beacon_link_examples": [
+      "1390754952",
+      "1389524469",
+      "1024875601",
+      "133287300",
+      "1384834613",
+      "142391182",
       "1383272956",
-      "143407538",
-      "1051680360",
-      "1378988876",
-      "1055852174",
-      "136943985",
-      "1377334716",
-      "1374707694",
-      "1170930611",
-      "1377338916"
+      "130812242",
+      "1263728669",
+      "1378684443"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
       "PREFIX": "http://d-nb.info/gnd/",
       "TARGET": "https://personen.niedersaechsische-bibliographie.de/person/gnd/{ID}",
-      "TIMESTAMP": "2025-12-08T02:07:46Z",
+      "TIMESTAMP": "2026-02-20T02:08:19Z",
       "NAME": "Niedersaechsische Personen",
       "INSTITUTION": "Gottfried Wilhelm Leibniz Bibliothek - Niedersaechsische Landesbibliothek (GWLB)",
       "MESSAGE": "GND-Nummern zu Personenseiten der Datenbank Niedersaechsische Personen.",
@@ -4315,28 +4278,59 @@
       "UPDATE": "daily"
     },
     "beacon_resolved_examples": [
+      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1390754952",
+      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1389524469",
+      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1024875601",
+      "https://personen.niedersaechsische-bibliographie.de/person/gnd/133287300",
+      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1384834613",
+      "https://personen.niedersaechsische-bibliographie.de/person/gnd/142391182",
       "https://personen.niedersaechsische-bibliographie.de/person/gnd/1383272956",
-      "https://personen.niedersaechsische-bibliographie.de/person/gnd/143407538",
-      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1051680360",
-      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1378988876",
-      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1055852174",
-      "https://personen.niedersaechsische-bibliographie.de/person/gnd/136943985",
-      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1377334716",
-      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1374707694",
-      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1170930611",
-      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1377338916"
+      "https://personen.niedersaechsische-bibliographie.de/person/gnd/130812242",
+      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1263728669",
+      "https://personen.niedersaechsische-bibliographie.de/person/gnd/1378684443"
     ],
-    "beacon_functional_examples": 10
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Direkt (durch die Betreiber der jeweiligen Angebote bereitgestellte, „offizielle“ BEACON-Dateien)",
     "beacon_url": "https://nppm.ub.uni-tuebingen.de/beacon/beacon.txt",
     "beacon_name": "NPPM - Namen, Personen und Personengruppen des Mittelalters",
-    "beacon_alive": false,
-    "beacon_link_examples": [],
-    "beacon_header_fields": {},
-    "beacon_resolved_examples": [],
-    "beacon_functional_examples": 0
+    "beacon_alive": true,
+    "beacon_link_examples": [
+      "1076011535|5",
+      "1364604019|11",
+      "1333853017|73",
+      "1333853017|14",
+      "130275220|4",
+      "138529671|19",
+      "102419353|84",
+      "11883889X|3",
+      "119503948|32",
+      "135880882|8"
+    ],
+    "beacon_header_fields": {
+      "FORMAT": "BEACON",
+      "PREFIX": "http://d-nb.info/gnd/",
+      "TARGET": "https://nppm.ub.uni-tuebingen.de/gnd/{ID}",
+      "NAME": "Namen, Personen und Personengruppen des Mittelalters (NPPM)",
+      "MESSAGE": "Namen, Personen und Personengruppen des Mittelalters (NPPM): GND-Referenzen",
+      "DESCRIPTION": "In dieser Datenbank können Sie zurzeit auf insgesamt ca. 450.000 Belege für Personennamen aus dem europäischen Raum des 4. bis 12. Jahrhunderts zugreifen. (Stand August 2025).",
+      "INSTITUTION": "Universitätsbibliothek Tübingen",
+      "TIMESTAMP": "2026-02-19"
+    },
+    "beacon_resolved_examples": [
+      "https://nppm.ub.uni-tuebingen.de/gnd/1076011535",
+      "https://nppm.ub.uni-tuebingen.de/gnd/1364604019",
+      "https://nppm.ub.uni-tuebingen.de/gnd/1333853017",
+      "https://nppm.ub.uni-tuebingen.de/gnd/1333853017",
+      "https://nppm.ub.uni-tuebingen.de/gnd/130275220",
+      "https://nppm.ub.uni-tuebingen.de/gnd/138529671",
+      "https://nppm.ub.uni-tuebingen.de/gnd/102419353",
+      "https://nppm.ub.uni-tuebingen.de/gnd/11883889X",
+      "https://nppm.ub.uni-tuebingen.de/gnd/119503948",
+      "https://nppm.ub.uni-tuebingen.de/gnd/135880882"
+    ],
+    "beacon_functional_examples": 10
   },
   {
     "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
@@ -6589,7 +6583,6 @@
     "beacon_name": "Personeneinträge bei LEO-BW",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "018430253",
       "100010350",
       "100010423",
       "100011071",
@@ -6598,7 +6591,8 @@
       "100020666",
       "100021174",
       "100021549",
-      "100027385"
+      "100027385",
+      "100030564"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -6609,10 +6603,9 @@
       "MESSAGE": "LEO-BW - Landeskundliches Informationssystem Baden-Württemberg",
       "DESCRIPTION": "In LEO-BW enthaltene Personendatenbank der Landesbibliographie Baden-Württemberg",
       "INSTITUTION": "Landesarchiv Baden-Württemberg//Badische Landesbibliothek Karlsruhe, Württembergische Landesbibliothek Stuttgart",
-      "TIMESTAMP": "2025-12-08"
+      "TIMESTAMP": "2026-02-20"
     },
     "beacon_resolved_examples": [
-      "http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/018430253/person",
       "http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/100010350/person",
       "http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/100010423/person",
       "http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/100011071/person",
@@ -6621,7 +6614,8 @@
       "http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/100020666/person",
       "http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/100021174/person",
       "http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/100021549/person",
-      "http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/100027385/person"
+      "http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/100027385/person",
+      "http://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/wlbblb_personen/100030564/person"
     ],
     "beacon_functional_examples": 10
   },
@@ -6716,231 +6710,51 @@
     "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
     "beacon_url": "https://web.archive.org/web/20150907/http://www.beaconquest.net/beacons/openlibrary_org_beacon.txt",
     "beacon_name": "The Open Library - Autorenseiten]",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "14223012X|Abdul Kahar Muzakar (1921-1965)|https://openlibrary.org/authors/OL100450A",
-      "136430457|Carl Oscar Borg (1879-1947)|https://openlibrary.org/authors/OL1006859A",
-      "118937839|Ralph E. Piper (1912-)|https://openlibrary.org/authors/OL1008075A",
-      "107521660|Peter Knapp (1944-)|https://openlibrary.org/authors/OL1008336A",
-      "170678547|Walter E. Wiest (1920-)|https://openlibrary.org/authors/OL1009766A",
-      "132698765|J. Frank Yates (1945-)|https://openlibrary.org/authors/OL1009991A",
-      "136740561|Paul E. Rinzler (1953-)|https://openlibrary.org/authors/OL1010140A",
-      "170522113|Moore, Carl H. (1916-)|https://openlibrary.org/authors/OL1011059A",
-      "118154141|Albert Damblon (1947-)|https://openlibrary.org/authors/OL1019608A",
-      "11937983X|Stanisław Wasylewski (1885-1953)|https://openlibrary.org/authors/OL1021791A"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "PREFIX": "http://d-nb.info/gnd/",
-      "TARGET": "",
-      "FEED": "http://www.beaconquest.net/beacons/openlibrary_org_beacon.txt",
-      "VERSION": "0.1",
-      "MESSAGE": "Open Library - Autorenseite",
-      "DESCRIPTION": "The Open Library - Autorenseite (https://openlibrary.org)",
-      "INSTITUTION": "The Open Library (https://openlibrary.org)",
-      "TIMESTAMP": "2014-03-08T09:00:00",
-      "UPDATE": "infrequently",
-      "EXAMPLES": "118607626",
-      "REMARK": "maschineller Abgleich des Autoren-Dumps (28.02.2014), Sätze wurden nur bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen."
-    },
-    "beacon_resolved_examples": [
-      "https://openlibrary.org/authors/OL100450A",
-      "https://openlibrary.org/authors/OL1006859A",
-      "https://openlibrary.org/authors/OL1008075A",
-      "https://openlibrary.org/authors/OL1008336A",
-      "https://openlibrary.org/authors/OL1009766A",
-      "https://openlibrary.org/authors/OL1009991A",
-      "https://openlibrary.org/authors/OL1010140A",
-      "https://openlibrary.org/authors/OL1011059A",
-      "https://openlibrary.org/authors/OL1019608A",
-      "https://openlibrary.org/authors/OL1021791A"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
     "beacon_url": "https://web.archive.org/web/20150629/http://www.beaconquest.net/beacons/artnet_de_beacon.txt",
     "beacon_name": "artnet.de Künstler A-Z",
     "beacon_alive": true,
-    "beacon_link_examples": [
-      "171460049|A Ge (1948-)|http://www.artnet.de/Künstler/a+ge/",
-      "116000058|Pierre van der Aa (1659-1733)|http://www.artnet.de/Künstler/pierre+van+der-aa/",
-      "139493891|Jorgen Aabye (1868-1959)|http://www.artnet.de/Künstler/jorgen-aabye/",
-      "118643525|Hans von Aachen (1552-1615)|http://www.artnet.de/Künstler/hans+von-aachen/",
-      "136757286|Peder Pedersen Aadnäs (1739-1792)|http://www.artnet.de/Künstler/peder+pedersen-aadn%c3%a4s/",
-      "121348830|Aino Aalto (1894-1949)|http://www.artnet.de/Künstler/aino-aalto/",
-      "118500023|Alvar Aalto (1898-1976)|http://www.artnet.de/Künstler/alvar-aalto/",
-      "174345801|Wäinö Aaltonen (1894-1966)|http://www.artnet.de/Künstler/w%c3%a4in%c3%b6-aaltonen/",
-      "129691968|Kaija Aarikka (1929-)|http://www.artnet.de/Künstler/kaija-aarikka/",
-      "129570494|Eero Aarnio (1932-)|http://www.artnet.de/Künstler/eero-aarnio/"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "VERSION": "0.1",
-      "NAME": "artnet.de Künstler A-Z",
-      "PREFIX": "http://d-nb.info/gnd/",
-      "TARGET": "",
-      "FEED": "http://www.beaconquest.net/beacons/artnet_de_beacon.txt",
-      "MESSAGE": "artnet.de Künstler A-Z",
-      "DESCRIPTION": "Künstler A-Z",
-      "INSTITUTION": "artnet.de",
-      "TIMESTAMP": "2014-01-26T12:00:00",
-      "UPDATE": "infrequently",
-      "REVISIT": "monthly",
-      "EXAMPLES": "118541064|118542443",
-      "REMARK": "maschineller Abgleich des Index (http://www.artnet.de/k%C3%BCnstler/), Sätze wurden nur bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen."
-    },
-    "beacon_resolved_examples": [
-      "http://www.artnet.de/Künstler/a+ge/",
-      "http://www.artnet.de/Künstler/pierre+van+der-aa/",
-      "http://www.artnet.de/Künstler/jorgen-aabye/",
-      "http://www.artnet.de/Künstler/hans+von-aachen/",
-      "http://www.artnet.de/Künstler/peder+pedersen-aadn%c3%a4s/",
-      "http://www.artnet.de/Künstler/aino-aalto/",
-      "http://www.artnet.de/Künstler/alvar-aalto/",
-      "http://www.artnet.de/Künstler/w%c3%a4in%c3%b6-aaltonen/",
-      "http://www.artnet.de/Künstler/kaija-aarikka/",
-      "http://www.artnet.de/Künstler/eero-aarnio/"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
     "beacon_url": "https://web.archive.org/web/20150703/http://www.beaconquest.net/beacons/prdl_org_beacons.txt",
     "beacon_name": "The Post-Reformation Digital Library (prdl.org)",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "118500244|14|http://www.prdl.org/author_view.php?a_id=2427",
-      "100002307|174|http://www.prdl.org/author_view.php?a_id=2",
-      "118643568|3|http://www.prdl.org/author_view.php?a_id=3443",
-      "117761583|13|http://www.prdl.org/author_view.php?a_id=20",
-      "11850004X|22|http://www.prdl.org/author_view.php?a_id=1176",
-      "12232319X|139|http://www.prdl.org/author_view.php?a_id=627",
-      "128739282|8|http://www.prdl.org/author_view.php?a_id=3259",
-      "118646605|1|http://www.prdl.org/author_view.php?a_id=3431",
-      "118646613|8|http://www.prdl.org/author_view.php?a_id=4736",
-      "102480311|1|http://www.prdl.org/author_view.php?a_id=1729"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "PREFIX": "http://d-nb.info/gnd/",
-      "TARGET": "",
-      "FEED": "http://www.beaconquest.net/beacons/prdl_org_beacons.txt",
-      "VERSION": "0.1",
-      "MESSAGE": "The Post-Reformation Digital Library - Authors",
-      "DESCRIPTION": "The Post-Reformation Digital Library - Authors (http://www.prdl.org)",
-      "INSTITUTION": "The Post-Reformation Digital Library (http://www.prdl.org)",
-      "TIMESTAMP": "2014-08-15T12:00:00",
-      "UPDATE": "infrequently",
-      "REVISIT": "monthly",
-      "EXAMPLES": "12005860X|118644289",
-      "REMARK": "maschineller Abgleich, Sätze wurden nur bei Übereinstimmung von Name und Geburts-und/oder Sterbejahr übernommen."
-    },
-    "beacon_resolved_examples": [
-      "http://www.prdl.org/author_view.php?a_id=2427",
-      "http://www.prdl.org/author_view.php?a_id=2",
-      "http://www.prdl.org/author_view.php?a_id=3443",
-      "http://www.prdl.org/author_view.php?a_id=20",
-      "http://www.prdl.org/author_view.php?a_id=1176",
-      "http://www.prdl.org/author_view.php?a_id=627",
-      "http://www.prdl.org/author_view.php?a_id=3259",
-      "http://www.prdl.org/author_view.php?a_id=3431",
-      "http://www.prdl.org/author_view.php?a_id=4736",
-      "http://www.prdl.org/author_view.php?a_id=1729"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
     "beacon_url": "https://web.archive.org/web/20141030/http://www.beaconquest.net/beacons/wikipaintings_org_beacons.txt",
     "beacon_name": "Wikipaintings.org",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "118500953|Agam Yaacov (1928-)|http://www.wikipaintings.org/en/yaacov-agam",
-      "122113934|Agar Eileen (1899-1991)|http://www.wikipaintings.org/en/eileen-agar",
-      "118501267|Aivazovsky Ivan (1817-1900)|http://www.wikipaintings.org/en/ivan-aivazovsky",
-      "119097257|Albers Anni (1899-1994)|http://www.wikipaintings.org/en/anni-albers",
-      "118501429|Albers Josef (1888-1976)|http://www.wikipaintings.org/en/josef-albers",
-      "119508850|Albright Ivan (1897-1983)|http://www.wikipaintings.org/en/ivan-albright",
-      "11864792X|Alechinsky Pierre (1927-)|http://www.wikipaintings.org/en/pierre-alechinsky",
-      "130492779|Alekseyev Fyodor (1753-1824)|http://www.wikipaintings.org/en/fyodor-alekseyev",
-      "119196085|Almada-Negreiros Jose de (1893-1970)|http://www.wikipaintings.org/en/jose-de-almada-negreiros",
-      "119004305|Alma-Tadema Lawrence (1836-1912)|http://www.wikipaintings.org/en/sir-lawrence-alma-tadema"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "PREFIX": "http://d-nb.info/gnd/",
-      "TARGET": "",
-      "FEED": "http://www.beaconquest.net/beacons/wikipaintings_org_beacons.txt",
-      "VERSION": "0.1",
-      "MESSAGE": "Wikipaintings.org - Artists",
-      "DESCRIPTION": "Wikipaintings.org - Artists (http://www.wikipaintings.org)",
-      "INSTITUTION": "Wikipaintings.org - Artists (http://www.wikipaintings.org)",
-      "TIMESTAMP": "2014-02-25T06:00:00",
-      "UPDATE": "infrequently",
-      "REVISIT": "monthly",
-      "EXAMPLES": "118530895|118522582",
-      "REMARK": "maschineller Abgleich, Sätze wurden nur bei Übereinstimmung von Name und Geburts-und Sterbejahr übernommen."
-    },
-    "beacon_resolved_examples": [
-      "http://www.wikipaintings.org/en/yaacov-agam",
-      "http://www.wikipaintings.org/en/eileen-agar",
-      "http://www.wikipaintings.org/en/ivan-aivazovsky",
-      "http://www.wikipaintings.org/en/anni-albers",
-      "http://www.wikipaintings.org/en/josef-albers",
-      "http://www.wikipaintings.org/en/ivan-albright",
-      "http://www.wikipaintings.org/en/pierre-alechinsky",
-      "http://www.wikipaintings.org/en/fyodor-alekseyev",
-      "http://www.wikipaintings.org/en/jose-de-almada-negreiros",
-      "http://www.wikipaintings.org/en/sir-lawrence-alma-tadema"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Extern (durch Dritte erstellte BEACON-Dateien zu den jeweiligen Angeboten)",
     "beacon_url": "https://web.archive.org/web/20150703/http://www.beaconquest.net/beacons/perlentaucher_de_bauthor_beacon.txt",
     "beacon_name": "Perlentaucher.de - Buchautoren",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "118003380|Lidia Ginsburg|http://www.perlentaucher.de/autor/lidia-ginsburg.html",
-      "1029392293|Alfred Apfel|http://www.perlentaucher.de/autor/alfred-apfel.html",
-      "111536308|Walter Werbeck|http://www.perlentaucher.de/autor/walter-werbeck.html",
-      "118585045|Johannes von Müller|http://www.perlentaucher.de/autor/johannes-von-mueller.html",
-      "132941600|David Engels|http://www.perlentaucher.de/autor/david-engels.html",
-      "140534598|Nathan Larson|http://www.perlentaucher.de/autor/nathan-larson.html",
-      "1019893559|Jenny Jägerfeld|http://www.perlentaucher.de/autor/jenny-jaegerfeld.html",
-      "139893970|Hamideh Mohagheghi|http://www.perlentaucher.de/autor/hamideh-mohagheghi.html",
-      "123289920|Klaus von Stosch|http://www.perlentaucher.de/autor/klaus-von-stosch.html",
-      "124357725|Martin Baltscheit|http://www.perlentaucher.de/autor/martin-baltscheit.html"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "PREFIX": "http://d-nb.info/gnd/",
-      "TARGET": "",
-      "FEED": "http://www.beaconquest.net/beacons/perlentaucher_de_bauthor_beacon.txt",
-      "VERSION": "0.1",
-      "MESSAGE": "Perlentaucher.de - Buchautoren",
-      "DESCRIPTION": "Perlentaucher.de - Buchautoren",
-      "INSTITUTION": "Perlentaucher.de",
-      "TIMESTAMP": "2014-08-15T17:00:00",
-      "UPDATE": "infrequently",
-      "REVISIT": "monthly",
-      "EXAMPLES": "1043193871|122488458",
-      "REMARK": "maschineller Abgleich, Sätze wurden nur bei Übereinstimmung von Name und Geburtsjahr übernommen."
-    },
-    "beacon_resolved_examples": [
-      "http://www.perlentaucher.de/autor/lidia-ginsburg.html",
-      "http://www.perlentaucher.de/autor/alfred-apfel.html",
-      "http://www.perlentaucher.de/autor/walter-werbeck.html",
-      "http://www.perlentaucher.de/autor/johannes-von-mueller.html",
-      "http://www.perlentaucher.de/autor/david-engels.html",
-      "http://www.perlentaucher.de/autor/nathan-larson.html",
-      "http://www.perlentaucher.de/autor/jenny-jaegerfeld.html",
-      "http://www.perlentaucher.de/autor/hamideh-mohagheghi.html",
-      "http://www.perlentaucher.de/autor/klaus-von-stosch.html",
-      "http://www.perlentaucher.de/autor/martin-baltscheit.html"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Historische Lexika und Viten",
@@ -7027,7 +6841,7 @@
       "http://archive.org/stream/lexikonderdeutsc01bruoft#page/57/mode/1up",
       "http://archive.org/stream/lexikonderdeutsc00bruoft#page/152/mode/1up"
     ],
-    "beacon_functional_examples": 9
+    "beacon_functional_examples": 10
   },
   {
     "provider_type": "Historische Lexika und Viten",
@@ -7352,42 +7166,11 @@
     "provider_type": "Online-Enzyklopädien",
     "beacon_url": "https://encyclopedia.1914-1918-online.net/beacon/1914-1918-Online.beacon.txt",
     "beacon_name": "1914-1918-online. International Encyclopedia of the First World War",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "116000244",
-      "1053542860",
-      "1058618695",
-      "116000562",
-      "118646435",
-      "118845888",
-      "120660229",
-      "1051349885",
-      "116003340",
-      "1058388711"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "PREFIX": "http://d-nb.info/gnd/",
-      "TARGET": "http://encyclopedia.1914-1918-online.net/index/names/{ID}",
-      "VERSION": "0.1",
-      "FEED": "http://encyclopedia.1914-1918-online.net/beacon/1914-1918-Online.beacon.txt",
-      "INSTITUTION": "Freie Universität Berlin (Berlin, Germany), Bayerische Staatsbibliothek (Munich, Germany)",
-      "NAME": "Name Index of the International Encyclopedia of the First World War, 1914-1918-Online",
-      "TIMESTAMP": "2015-05-17"
-    },
-    "beacon_resolved_examples": [
-      "http://encyclopedia.1914-1918-online.net/index/names/116000244",
-      "http://encyclopedia.1914-1918-online.net/index/names/1053542860",
-      "http://encyclopedia.1914-1918-online.net/index/names/1058618695",
-      "http://encyclopedia.1914-1918-online.net/index/names/116000562",
-      "http://encyclopedia.1914-1918-online.net/index/names/118646435",
-      "http://encyclopedia.1914-1918-online.net/index/names/118845888",
-      "http://encyclopedia.1914-1918-online.net/index/names/120660229",
-      "http://encyclopedia.1914-1918-online.net/index/names/1051349885",
-      "http://encyclopedia.1914-1918-online.net/index/names/116003340",
-      "http://encyclopedia.1914-1918-online.net/index/names/1058388711"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Online-Enzyklopädien",
@@ -7415,7 +7198,7 @@
       "MESSAGE": "Stormarn Lexikon",
       "INSTITUTION": "Kreisarchiv Stormarn",
       "DESCRIPTION": "",
-      "TIMESTAMP": "2025-12-08"
+      "TIMESTAMP": "2026-02-20"
     },
     "beacon_resolved_examples": [
       "https://www.stormarnlexikon.de/lookup/https://www.stormarnlexikon.de/adligesgutwulksfelde",
@@ -7609,77 +7392,21 @@
     "provider_type": "Museen (Personen und ihre Objekte)",
     "beacon_url": "https://datenbank.museum-kassel.de/gnd-p.txt",
     "beacon_name": "Personen und Körperschaften in den Beständen der Museumslandschaft Hessen Kassel",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "100000649",
-      "10000590X",
-      "100008542",
-      "100010113",
-      "100013376",
-      "100014704",
-      "100015999",
-      "100017495",
-      "100024483",
-      "100027970"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "PREFIX": "https://d-nb.info/gnd/",
-      "TARGET": "https://datenbank.museum-kassel.de/?gnd-p={ID}",
-      "FEED": "https://datenbank.museum-kassel.de/gnd-p.txt",
-      "INSTITUTION": "Museumslandschaft Hessen Kassel (MHK)"
-    },
-    "beacon_resolved_examples": [
-      "https://datenbank.museum-kassel.de/?gnd-p=100000649",
-      "https://datenbank.museum-kassel.de/?gnd-p=10000590X",
-      "https://datenbank.museum-kassel.de/?gnd-p=100008542",
-      "https://datenbank.museum-kassel.de/?gnd-p=100010113",
-      "https://datenbank.museum-kassel.de/?gnd-p=100013376",
-      "https://datenbank.museum-kassel.de/?gnd-p=100014704",
-      "https://datenbank.museum-kassel.de/?gnd-p=100015999",
-      "https://datenbank.museum-kassel.de/?gnd-p=100017495",
-      "https://datenbank.museum-kassel.de/?gnd-p=100024483",
-      "https://datenbank.museum-kassel.de/?gnd-p=100027970"
-    ],
-    "beacon_functional_examples": 9
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Museen (Personen und ihre Objekte)",
     "beacon_url": "https://datenbank.museum-kassel.de/gnd-d.txt",
     "beacon_name": "Dargestellte Personen in den Beständen der Museumslandschaft Hessen Kassel",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "100008542",
-      "100010113",
-      "100013376",
-      "100017495",
-      "100029752",
-      "100041558",
-      "100046797",
-      "100050565",
-      "100065252",
-      "100069924"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "PREFIX": "https://d-nb.info/gnd/",
-      "TARGET": "https://datenbank.museum-kassel.de/?gnd-d={ID}",
-      "FEED": "https://datenbank.museum-kassel.de/gnd-d.txt",
-      "INSTITUTION": "Museumslandschaft Hessen Kassel (MHK)"
-    },
-    "beacon_resolved_examples": [
-      "https://datenbank.museum-kassel.de/?gnd-d=100008542",
-      "https://datenbank.museum-kassel.de/?gnd-d=100010113",
-      "https://datenbank.museum-kassel.de/?gnd-d=100013376",
-      "https://datenbank.museum-kassel.de/?gnd-d=100017495",
-      "https://datenbank.museum-kassel.de/?gnd-d=100029752",
-      "https://datenbank.museum-kassel.de/?gnd-d=100041558",
-      "https://datenbank.museum-kassel.de/?gnd-d=100046797",
-      "https://datenbank.museum-kassel.de/?gnd-d=100050565",
-      "https://datenbank.museum-kassel.de/?gnd-d=100065252",
-      "https://datenbank.museum-kassel.de/?gnd-d=100069924"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Museen (Personen und ihre Objekte)",
@@ -7695,7 +7422,7 @@
       "\tKonzeption, Screen-/UX-Design und technische Umsetzung: www.xmental.de",
       "\tThis website is powered by TYPO3 - inspiring people to share!",
       "\tTYPO3 is a free open source Content Management Framework initially created by Kasper Skaarhoj and licensed under GNU/GPL.",
-      "\tTYPO3 is copyright 1998-2025 of Kasper Skaarhoj. Extensions are copyright of their respective owners.",
+      "\tTYPO3 is copyright 1998-2026 of Kasper Skaarhoj. Extensions are copyright of their respective owners.",
       "\tInformation and contribution at https://typo3.org/"
     ],
     "beacon_header_fields": {},
@@ -7704,7 +7431,7 @@
       "Konzeption, Screen-/UX-Design und technische Umsetzung: www.xmental.de",
       "This website is powered by TYPO3 - inspiring people to share!",
       "TYPO3 is a free open source Content Management Framework initially created by Kasper Skaarhoj and licensed under GNU/GPL.",
-      "TYPO3 is copyright 1998-2025 of Kasper Skaarhoj. Extensions are copyright of their respective owners.",
+      "TYPO3 is copyright 1998-2026 of Kasper Skaarhoj. Extensions are copyright of their respective owners.",
       "Information and contribution at https://typo3.org/"
     ],
     "beacon_functional_examples": 0
@@ -7738,14 +7465,14 @@
     "beacon_link_examples": [
       "119251221|1",
       "11930788X|9",
-      "129068772|37",
+      "129068772|43",
       "119315262|20",
-      "12330492X|3",
+      "12330492X|4",
       "122721888|14",
       "121066762|113",
       "121418294|19",
-      "1175597090|1",
-      "1194021484|1"
+      "119419319|1",
+      "1175597090|1"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -7756,7 +7483,7 @@
       "LINK": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
       "INSTITUTION": "Münzkabinett, Staatliche Museen zu Berlin - Stiftung Preußischer Kulturbesitz",
       "NAME": "Interaktiver Katalog des Münzkabinetts Berlin",
-      "TIMESTAMP": "2025-08-12T09:55:06Z"
+      "TIMESTAMP": "2026-20-02T18:30:59Z"
     },
     "beacon_resolved_examples": [
       "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=gnd&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=119251221",
@@ -7767,8 +7494,8 @@
       "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=gnd&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=122721888",
       "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=gnd&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=121066762",
       "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=gnd&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=121418294",
-      "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=gnd&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=1175597090",
-      "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=gnd&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=1194021484"
+      "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=gnd&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=119419319",
+      "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=gnd&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=1175597090"
     ],
     "beacon_functional_examples": 10
   },
@@ -7780,14 +7507,14 @@
     "beacon_link_examples": [
       "96111898|1",
       "15577365|9",
-      "52758052|37",
+      "52758052|43",
       "18028853|20",
-      "44558905|3",
+      "44558905|4",
       "69817762|14",
       "50072732|113",
       "27926897|19",
-      "34960580|1",
-      "3347156811372945390001|1"
+      "282429538|1",
+      "34960580|1"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -7798,7 +7525,7 @@
       "LINK": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
       "INSTITUTION": "Münzkabinett, Staatliche Museen zu Berlin - Stiftung Preußischer Kulturbesitz",
       "NAME": "Interaktiver Katalog des Münzkabinetts Berlin",
-      "TIMESTAMP": "2025-08-12T09:55:31Z"
+      "TIMESTAMP": "2026-20-02T18:30:59Z"
     },
     "beacon_resolved_examples": [
       "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=viaf&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=96111898",
@@ -7809,8 +7536,8 @@
       "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=viaf&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=69817762",
       "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=viaf&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=50072732",
       "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=viaf&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=27926897",
-      "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=viaf&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=34960580",
-      "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=viaf&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=3347156811372945390001"
+      "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=viaf&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=282429538",
+      "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=viaf&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=34960580"
     ],
     "beacon_functional_examples": 10
   },
@@ -7840,7 +7567,7 @@
       "LINK": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
       "INSTITUTION": "Münzkabinett, Staatliche Museen zu Berlin - Stiftung Preußischer Kulturbesitz",
       "NAME": "Interaktiver Katalog des Münzkabinetts Berlin",
-      "TIMESTAMP": "2025-08-12T09:55:31Z"
+      "TIMESTAMP": "2026-20-02T18:30:59Z"
     },
     "beacon_resolved_examples": [
       "https://ikmk.smb.museum/extended_search?search_type=extended_search&search_values%5Bfilter%5D%5B0%5D%5Bfield%5D=nomisma&search_values%5Bfilter%5D%5B0%5D%5Bvalue%5D=ludwig_gies_(1887-1966)",
@@ -7878,7 +7605,7 @@
       "PREFIX": "https://term.museum-digital.de/md-de/persinst/",
       "TARGET": "http://d-nb.info/gnd/",
       "NAME": "Controlled Vocabularies of museum-digital (md-de / persinst) mapped to gnd",
-      "TIMESTAMP": "2025-12-04T11:18:51Z"
+      "TIMESTAMP": "2026-02-16T04:07:42Z"
     },
     "beacon_resolved_examples": [
       "http://d-nb.info/gnd/",
@@ -7916,7 +7643,7 @@
       "PREFIX": "https://term.museum-digital.de/md-de/place/",
       "TARGET": "http://d-nb.info/gnd/",
       "NAME": "Controlled Vocabularies of museum-digital (md-de / place) mapped to gnd",
-      "TIMESTAMP": "2025-12-07T18:58:02Z"
+      "TIMESTAMP": "2026-02-19T15:16:04Z"
     },
     "beacon_resolved_examples": [
       "http://d-nb.info/gnd/",
@@ -7954,7 +7681,7 @@
       "PREFIX": "https://term.museum-digital.de/md-de/tag/",
       "TARGET": "http://d-nb.info/gnd/",
       "NAME": "Controlled Vocabularies of museum-digital (md-de / tag) mapped to gnd",
-      "TIMESTAMP": "2025-12-05T00:15:39Z"
+      "TIMESTAMP": "2026-02-20T19:30:59Z"
     },
     "beacon_resolved_examples": [
       "http://d-nb.info/gnd/",
@@ -7974,46 +7701,11 @@
     "provider_type": "Universitätsgeschichte und Wissenschaftsgeschichte",
     "beacon_url": "http://uni-helmstedt.hab.de/beacon.php",
     "beacon_name": "Professorenkatalog der Universität Helmstedt (HAB)",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "104106379",
-      "10016191X",
-      "117761702",
-      "140966587",
-      "171960688",
-      "119609312",
-      "124547311",
-      "173146589",
-      "104106441",
-      "101698674"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "VERSION": "0.1",
-      "FEED": "http://uni-helmstedt.hab.de/beacon.php",
-      "TARGET": "http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1={ID}",
-      "PREFIX": "http://d-nb.info/gnd/",
-      "NAME": "Professorenkatalog der Universität Helmstedt",
-      "DESCRIPTION": "Portal des Forschungsprojektes Wissensproduktion an der Universität Helmstedt: Die Entwicklung der philosophischen Fakultät 1576-1810",
-      "INSTITUTION": "Herzog August Bibliothek Wolfenbuettel",
-      "ISIL": "DE-23",
-      "MESSAGE": "Eintrag im Professorenkatalog der Universität Helmstedt",
-      "UPDATE": "updated on request",
-      "TIMESTAMP": "2025-12-08T10:55:31+01:00"
-    },
-    "beacon_resolved_examples": [
-      "http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1=104106379",
-      "http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1=10016191X",
-      "http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1=117761702",
-      "http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1=140966587",
-      "http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1=171960688",
-      "http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1=119609312",
-      "http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1=124547311",
-      "http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1=173146589",
-      "http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1=104106441",
-      "http://uni-helmstedt.hab.de/index.php?cPage=5&sPage=prof&wWidth=1920&wHeight=957&suche1=gnd&pnd1=&muster1=101698674"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Universitätsgeschichte und Wissenschaftsgeschichte",
@@ -8044,8 +7736,8 @@
       "ISIL": "DE-28",
       "MESSAGE": "Eintrag im Catalogus Professorum Rostochiensium (CPR)",
       "UPDATE": "always",
-      "TIMESTAMP": "2025-12-08T09:55:31Z",
-      "REVISIT": "2025-12-15T09:55:31Z"
+      "TIMESTAMP": "2026-02-20T18:34:41Z",
+      "REVISIT": "2026-02-27T18:34:41Z"
     },
     "beacon_resolved_examples": [
       "https://cpr.uni-rostock.de/resolve/gnd/100073263",
@@ -8082,7 +7774,7 @@
       "FORMAT": "BEACON",
       "VERSION": "0.1",
       "PREFIX": "http://d-nb.info/gnd/",
-      "TIMESTAMP": "2025-12-08T09:55:31Z"
+      "TIMESTAMP": "2026-02-20T18:34:41Z"
     },
     "beacon_resolved_examples": [
       "100301940",
@@ -8188,8 +7880,8 @@
       "ISIL": "DE-28",
       "MESSAGE": "Matrikelportal Rostock (MPR) ab 1419",
       "UPDATE": "monthly",
-      "TIMESTAMP": "2025-12-08T09:55:31Z",
-      "REVISIT": "2025-12-22T09:55:31Z"
+      "TIMESTAMP": "2026-02-20T18:34:41Z",
+      "REVISIT": "2026-03-06T18:34:41Z"
     },
     "beacon_resolved_examples": [
       "http://matrikel.uni-rostock.de/gnd/100006132",
@@ -8300,8 +7992,19 @@
     "provider_type": "Universitätsgeschichte und Wissenschaftsgeschichte",
     "beacon_url": "http://www.uni-marburg.de/uniarchiv/pkat/gnd.txt",
     "beacon_name": "Marburger Professorenkatalog online",
-    "beacon_alive": false,
-    "beacon_link_examples": [],
+    "beacon_alive": true,
+    "beacon_link_examples": [
+      "<!doctype html>",
+      "<html class=\"faculty facility cooperation start independent\" lang=\"de\">",
+      "<head>",
+      "  <meta charset=\"utf-8\">",
+      "  <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">",
+      "  <title>Marburger Professorenkatalog online</title>",
+      "  <meta name=\"description\" content=\"Der Marburger Professorenkatalog online bietet biographische Informationen. Er ist nach Fakultäten und Epochen aufgebaut. Zusätzliche existiert eine Suchfunktion.\" />",
+      "  <meta name=\"keywords\" content=\"\" />",
+      "  <meta name=\"viewport\" content=\"width=device-width; initial-scale=1.0;\" />",
+      "  <!--link rel=\"stylesheet\" href=\"/css/pkat/marburg/lib/jquery-ui-1.11.4.min.css\" /-->"
+    ],
     "beacon_header_fields": {},
     "beacon_resolved_examples": [],
     "beacon_functional_examples": 0
@@ -8416,7 +8119,7 @@
       "INSTITUTION": "Abteilung fuer Regionalgeschichte mit Schwerpunkt zur Geschichte Schleswig-Holsteins in Mittelalter und Frueher Neuzeit, Christian-Albrechts-Universitaet zu Kiel",
       "DESCRIPTION": "Online-Sammlung biographischer Daten von Kieler Hochschullehrerinnen und Hochschullehrern.",
       "REVISIT": "weekly",
-      "TIMESTAMP": "2025-12-08"
+      "TIMESTAMP": "2026-02-16"
     },
     "beacon_resolved_examples": [
       "http://gelehrtenverzeichnis.de/c843418a-5289-466e-853e-c375aabfb881",
@@ -8483,15 +8186,15 @@
     "beacon_alive": true,
     "beacon_link_examples": [
       "10012271X",
+      "100171737",
+      "10017969X",
       "100851142",
       "100859038",
       "100958028",
       "101057997",
       "10107722X",
       "101082924",
-      "101085095",
-      "1011278499",
-      "1011300044"
+      "101085095"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -8499,19 +8202,19 @@
       "FEED": "http://www.faulhaber-edition.de/beacon.txt",
       "INSTITUTION": "\"Kritische Online-Edition der Tagebuecher Michael Kardinal Faulhabers (1911-1952)\". Seminar fuer Mittlere und Neuere Kirchengeschichte an der Westfaelischen Wilhelms Universitaet Muenster, Institut fuer Zeitgeschichte Muenchen/Berlin, Erzbischoefliches Archiv Muenchen, DFG",
       "MESSAGE": "Biografien der Kritischen Online-Edition der Tagebuecher Michael Kardinal Faulhabers (1911-1952)",
-      "TIMESTAMP": "2025-03-25T22:21:24.601+01:00026795451"
+      "TIMESTAMP": "2025-12-19T16:43:31.406+01:00026795451"
     },
     "beacon_resolved_examples": [
       "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=10012271X",
+      "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=100171737",
+      "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=10017969X",
       "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=100851142",
       "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=100859038",
       "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=100958028",
       "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=101057997",
       "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=10107722X",
       "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=101082924",
-      "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=101085095",
-      "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=1011278499",
-      "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=1011300044"
+      "http://www.faulhaber-edition.de/kurzbiografie.html?gnd=101085095"
     ],
     "beacon_functional_examples": 10
   },
@@ -8540,7 +8243,7 @@
       "FEED": "http://weber-gesamtausgabe.de/pnd_beacon.txt",
       "INSTITUTION": "Carl-Maria-von-Weber-Gesamtausgabe (WeGA)",
       "DESCRIPTION": "Personendatensätze der Carl-Maria-von-Weber-Gesamtausgabe",
-      "TIMESTAMP": "2025-12-08T09:55:33.34Z"
+      "TIMESTAMP": "2026-02-19T05:45:47.509Z"
     },
     "beacon_resolved_examples": [
       "https://weber-gesamtausgabe.de/de/gnd/1219930385",
@@ -8600,39 +8303,11 @@
     "provider_type": "Editionsprojekte",
     "beacon_url": "http://ta.sandrart.net/services/pnd-beacon/",
     "beacon_name": "Sandrart.net",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "100000231",
-      "100001009",
-      "100002811",
-      "100007724",
-      "100012876",
-      "100013376",
-      "100014704",
-      "100015999",
-      "100023223",
-      "100024483"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "PND-BEACON",
-      "TARGET": "http://ta.sandrart.net/services/pnd-beacon/?pnd={ID}",
-      "VERSION": "0.1",
-      "FEED": "http://ta.sandrart.net/services/pnd-beacon/",
-      "INSTITUTION": "Eintrag in der Online-Edition von Sandrarts \"Teutscher Academie\""
-    },
-    "beacon_resolved_examples": [
-      "http://ta.sandrart.net/services/pnd-beacon/?pnd=100000231",
-      "http://ta.sandrart.net/services/pnd-beacon/?pnd=100001009",
-      "http://ta.sandrart.net/services/pnd-beacon/?pnd=100002811",
-      "http://ta.sandrart.net/services/pnd-beacon/?pnd=100007724",
-      "http://ta.sandrart.net/services/pnd-beacon/?pnd=100012876",
-      "http://ta.sandrart.net/services/pnd-beacon/?pnd=100013376",
-      "http://ta.sandrart.net/services/pnd-beacon/?pnd=100014704",
-      "http://ta.sandrart.net/services/pnd-beacon/?pnd=100015999",
-      "http://ta.sandrart.net/services/pnd-beacon/?pnd=100023223",
-      "http://ta.sandrart.net/services/pnd-beacon/?pnd=100024483"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Editionsprojekte",
@@ -8816,8 +8491,8 @@
       "MESSAGE": "Personen in der Onlinefassung: Ferdinand Lassalle - Nachgelassene Briefe und Schriften",
       "INSTITUTION": "Historische Kommission bei der Bayerischen Akademie der Wissenschaften.",
       "DESCRIPTION": "alle Personen in der Onlinefassung: Ferdinand Lassalle - Nachgelassene Briefe und Schriften (99)",
-      "DATE": "2025-12-08T11:11:11",
-      "REVISIT": "2026-06-08T11:11:11"
+      "DATE": "2026-02-20T11:11:11",
+      "REVISIT": "2026-08-20T11:11:11"
     },
     "beacon_resolved_examples": [
       "http://www.historische-kommission-muenchen-editionen.de/lassalle/anzeige/person.php?pnd=118644033",
@@ -8978,13 +8653,44 @@
   },
   {
     "provider_type": "Editionsprojekte",
-    "beacon_url": "http://correspsearch.bbaw.de/api/v1/gnd-beacon.xql?correspondent=all",
+    "beacon_url": "https://correspsearch.net/api/v2.0/beacon.xql",
     "beacon_name": "Personen",
-    "beacon_alive": false,
-    "beacon_link_examples": [],
-    "beacon_header_fields": {},
-    "beacon_resolved_examples": [],
-    "beacon_functional_examples": 0
+    "beacon_alive": true,
+    "beacon_link_examples": [
+      "#TIMESTAMP: 2023-11-01T12:08:31.453+01:00 ",
+      "103135235",
+      "10050710-4",
+      "117552607",
+      "11897372X",
+      "118573330",
+      "116666269",
+      "117369454",
+      "130249424",
+      "116752475"
+    ],
+    "beacon_header_fields": {
+      "FORMAT": "Beacon",
+      "PREFIX": "http://d-nb.info/gnd/",
+      "TARGET": "https://correspsearch.net/de/suche.html?s=http://d-nb.info/gnd/{ID}",
+      "FEED": "https://correspsearch.net/api/v2.0/beacon.xql",
+      "INSTITUTION": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "NAME": "correspSearch",
+      "DESCRIPTION": "15834 Korrespondenten (Personen und Institutionen) mit URI aus dem Namensraum http://d-nb.info/gnd/, von denen Briefe und Gegenbriefe in correspSearch gefunden wurden",
+      "TIMESTAMP": "2023-11-01T12:08:31.453+01:00"
+    },
+    "beacon_resolved_examples": [
+      "https://correspsearch.net/de/suche.html?s=http://d-nb.info/gnd/#TIMESTAMP: 2023-11-01T12:08:31.453+01:00",
+      "https://correspsearch.net/de/suche.html?s=http://d-nb.info/gnd/103135235",
+      "https://correspsearch.net/de/suche.html?s=http://d-nb.info/gnd/10050710-4",
+      "https://correspsearch.net/de/suche.html?s=http://d-nb.info/gnd/117552607",
+      "https://correspsearch.net/de/suche.html?s=http://d-nb.info/gnd/11897372X",
+      "https://correspsearch.net/de/suche.html?s=http://d-nb.info/gnd/118573330",
+      "https://correspsearch.net/de/suche.html?s=http://d-nb.info/gnd/116666269",
+      "https://correspsearch.net/de/suche.html?s=http://d-nb.info/gnd/117369454",
+      "https://correspsearch.net/de/suche.html?s=http://d-nb.info/gnd/130249424",
+      "https://correspsearch.net/de/suche.html?s=http://d-nb.info/gnd/116752475"
+    ],
+    "beacon_functional_examples": 10
   },
   {
     "provider_type": "Editionsprojekte",
@@ -9009,7 +8715,7 @@
       "FEED": "http://www.deutschestextarchiv.de/kosmos/person/beacon",
       "INSTITUTION": "Berlin-Brandenburgische Akademie der Wissenschaften",
       "NAME": "Hidden Kosmos",
-      "TIMESTAMP": "2025-12-08T09:55:38Z",
+      "TIMESTAMP": "2026-02-20T18:34:50Z",
       "TARGET": "http://www.deutschestextarchiv.de/kosmos/person#gnd-{ID}"
     },
     "beacon_resolved_examples": [
@@ -9161,15 +8867,15 @@
     "beacon_alive": true,
     "beacon_link_examples": [
       "#TIMESTAMP:  ",
-      "117592080",
-      "118636421",
-      "1047603748",
-      "116987367",
-      "119255944",
-      "139862986",
-      "104197102",
-      "118637266",
-      "132477386"
+      "118597256",
+      "100540074",
+      "100540619",
+      "1038489601",
+      "100001718",
+      "104086327",
+      "119010097",
+      "11601847X",
+      "141163372"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -9183,15 +8889,15 @@
     },
     "beacon_resolved_examples": [
       "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/#TIMESTAMP:",
-      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/117592080",
-      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/118636421",
-      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/1047603748",
-      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/116987367",
-      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/119255944",
-      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/139862986",
-      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/104197102",
-      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/118637266",
-      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/132477386"
+      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/118597256",
+      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/100540074",
+      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/100540619",
+      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/1038489601",
+      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/100001718",
+      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/104086327",
+      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/119010097",
+      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/11601847X",
+      "https://iffland.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/141163372"
     ],
     "beacon_functional_examples": 9
   },
@@ -9237,13 +8943,44 @@
   },
   {
     "provider_type": "Editionsprojekte",
-    "beacon_url": "http://megadigital.bbaw.de/api/beacon.xql",
+    "beacon_url": "http://megadigital.bbaw.de/api/v2/beacon.xql",
     "beacon_name": "Personen",
-    "beacon_alive": false,
-    "beacon_link_examples": [],
-    "beacon_header_fields": {},
-    "beacon_resolved_examples": [],
-    "beacon_functional_examples": 0
+    "beacon_alive": true,
+    "beacon_link_examples": [
+      "#TIMESTAMP:  ",
+      "116946768",
+      "1089875339",
+      "1053292562",
+      "116950919",
+      "128798564",
+      "124415245",
+      "1051231760",
+      "118772295",
+      "117592374"
+    ],
+    "beacon_header_fields": {
+      "FORMAT": "BEACON",
+      "PREFIX": "http://d-nb.info/gnd/",
+      "TARGET": "https://megadigital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/{ID}",
+      "FEED": "https://megadigital.bbaw.de/api/v2/beacon.xql?type=all&authority=gnd",
+      "INSTITUTION": "Berlin-Brandenburgische Akademie der Wissenschaften",
+      "NAME": "MEGAdigital - Online-Abteilung der historisch-kritischen Gesamtausgabe von Karl Marx und Friedrich Engels",
+      "DESCRIPTION": "Alle mit Norm-ID versehenen Datensätze im Personenregister",
+      "TIMESTAMP": ""
+    },
+    "beacon_resolved_examples": [
+      "https://megadigital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/#TIMESTAMP:",
+      "https://megadigital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/116946768",
+      "https://megadigital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/1089875339",
+      "https://megadigital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/1053292562",
+      "https://megadigital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/116950919",
+      "https://megadigital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/128798564",
+      "https://megadigital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/124415245",
+      "https://megadigital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/1051231760",
+      "https://megadigital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/118772295",
+      "https://megadigital.bbaw.de/register/personen/detail.xql?normid=http://d-nb.info/gnd/117592374"
+    ],
+    "beacon_functional_examples": 9
   },
   {
     "provider_type": "Editionsprojekte",
@@ -9289,80 +9026,21 @@
     "provider_type": "Editionsprojekte",
     "beacon_url": "https://hainhofer.hab.de/cms/uploads/hainhofer-beacon.txt",
     "beacon_name": "Personenregister",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "118500031||aaron",
-      "12852734X||aba_samuel_koenig_ungarn",
-      "1213929121||abed-nego",
-      "118646575||abel",
-      "1243935332||abel_johann_wilhelm",
-      "133251918||abensperg_niclas",
-      "1221226452||abiram_bibel",
-      "1369562209||abner",
-      "12909997X||abondio_alessandro",
-      "100066801||abraham_bzowski"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "PREFIX": "https://d-nb.info/gnd/",
-      "INSTITUTION": "Herzog August Bibliothek Wolfenbüttel",
-      "NAME": "Personenregister der Edition \"Philipp Hainhofer: Reiseberichte und Sammlungsbeschreibungen 1594–1636\"",
-      "TARGET": "https://hainhofer.hab.de/register/personen/{ID}",
-      "TIMESTAMP": "2025-10-28"
-    },
-    "beacon_resolved_examples": [
-      "https://hainhofer.hab.de/register/personen/aaron",
-      "https://hainhofer.hab.de/register/personen/aba_samuel_koenig_ungarn",
-      "https://hainhofer.hab.de/register/personen/abed-nego",
-      "https://hainhofer.hab.de/register/personen/abel",
-      "https://hainhofer.hab.de/register/personen/abel_johann_wilhelm",
-      "https://hainhofer.hab.de/register/personen/abensperg_niclas",
-      "https://hainhofer.hab.de/register/personen/abiram_bibel",
-      "https://hainhofer.hab.de/register/personen/abner",
-      "https://hainhofer.hab.de/register/personen/abondio_alessandro",
-      "https://hainhofer.hab.de/register/personen/abraham_bzowski"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Editionsprojekte",
     "beacon_url": "http://diglib.hab.de/edoc/ed000228/materialien/TBChristianII_beacon.txt",
     "beacon_name": "Personenregister",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "1052515290||http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abaza_mehmed_pascha",
-      "118646575||http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abel_bibel",
-      "133492834||http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abensberg_babo_i",
-      "133251918||http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abensberg_niklas",
-      "121601811||http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abimelech_bibel_1",
-      "114724524X||http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abimelech_bibel_2",
-      "119193469||http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abischag_bibel",
-      "118500201||http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abraham_bibel",
-      "120527057||http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#absalom_bibel",
-      "118840584||http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#achates"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "PREFIX": "http://d-nb.info/gnd/",
-      "INSTITUTION": "Herzog August Bibliothek Wolfenbüttel",
-      "NAME": "Personenregister \"Digitale Edition und Kommentierung der Tagebücher des Fürsten Christian II. von Anhalt-Bernburg (1599-1656)\"",
-      "FEED": "http://diglib.hab.de/edoc/ed000228/materialien/TBChristianII_beacon.txt",
-      "TARGET": "",
-      "TIMESTAMP": "2025-12-04+01:00"
-    },
-    "beacon_resolved_examples": [
-      "http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abaza_mehmed_pascha",
-      "http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abel_bibel",
-      "http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abensberg_babo_i",
-      "http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abensberg_niklas",
-      "http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abimelech_bibel_1",
-      "http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abimelech_bibel_2",
-      "http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abischag_bibel",
-      "http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#abraham_bibel",
-      "http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#absalom_bibel",
-      "http://diglib.hab.de/edoc/ed000228/register/listPerson_A.html#achates"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Editionsprojekte",
@@ -9392,7 +9070,7 @@
       "MESSAGE": "Eintrag auf der Editions- und Forschungsplattform hallerNet",
       "DESCRIPTION": "Eintrag auf der Editions- und Forschungsplattform hallerNet",
       "INSTITUTION": "Editions- und Forschungsplattform hallerNet, Universität Bern",
-      "TIMESTAMP": "2025-12-08T10:55:38.304+01:00",
+      "TIMESTAMP": "2026-02-20T19:34:59.107+01:00",
       "UPDATE": "always",
       "EXAMPLES": "118643657|person_00002"
     },
@@ -9439,7 +9117,7 @@
       "INSTITUTION": "Schweizerisches Literaturarchiv (SLA)",
       "ISIL": "CH-000015-0",
       "RELATION": "http://www.w3.org/2002/07/owl#sameAs",
-      "TIMESTAMP": "2025-12-08T09:55:35.696Z",
+      "TIMESTAMP": "2026-02-20T18:34:57.86Z",
       "EXAMPLES": "TBD"
     },
     "beacon_resolved_examples": [
@@ -9481,7 +9159,7 @@
       "FEED": "https://api.familie-engels-briefe.de/beacon.txt",
       "INSTITUTION": "Bergische Universität Wuppertal",
       "NAME": "Industriegeschichte Privat: Die Familie Engels in Briefen. Kritische kommentierte Online-Edition",
-      "TIMESTAMP": "2025-12-08"
+      "TIMESTAMP": "2026-02-20"
     },
     "beacon_resolved_examples": [
       "https://api.familie-engels-briefe.de/gnd/121856429",
@@ -9541,40 +9219,11 @@
     "provider_type": "Editionsprojekte",
     "beacon_url": "https://stammbuch.hab.de/cms/uploads/stammbuch-beacon.txt",
     "beacon_name": "Personenregister",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "118910906||abraham_bloemaert",
-      "1055504273||adam_gottfried_berka",
-      "142431095||adam_kazanowski",
-      "136183247||adolf_schleswig_holstein_gottorf",
-      "1114069078||agnes_wuerttemberg",
-      "100385923||albrycht_stanislaw_radziwill",
-      "140950338||alessandro_orsini",
-      "13764938X||alexander_heinrich_schleswig_holstein_sonderburg",
-      "120186349||andreas_huber",
-      "115862625||anna_hrr"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "PREFIX": "http://d-nb.info/gnd/",
-      "INSTITUTION": "Herzog August Bibliothek Wolfenbüttel",
-      "NAME": "Personenregister der Edition \"Philipp Hainhofer: Das Große Stammbuch. Kommentierte digitale Edition eines bedeutenden Album Amicorum aus der Zeit um 1600\"",
-      "TARGET": "https://stammbuch.hab.de/register/personen/{ID}",
-      "TIMESTAMP": "2025-07-29"
-    },
-    "beacon_resolved_examples": [
-      "https://stammbuch.hab.de/register/personen/abraham_bloemaert",
-      "https://stammbuch.hab.de/register/personen/adam_gottfried_berka",
-      "https://stammbuch.hab.de/register/personen/adam_kazanowski",
-      "https://stammbuch.hab.de/register/personen/adolf_schleswig_holstein_gottorf",
-      "https://stammbuch.hab.de/register/personen/agnes_wuerttemberg",
-      "https://stammbuch.hab.de/register/personen/albrycht_stanislaw_radziwill",
-      "https://stammbuch.hab.de/register/personen/alessandro_orsini",
-      "https://stammbuch.hab.de/register/personen/alexander_heinrich_schleswig_holstein_sonderburg",
-      "https://stammbuch.hab.de/register/personen/andreas_huber",
-      "https://stammbuch.hab.de/register/personen/anna_hrr"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Editionsprojekte",
@@ -9586,7 +9235,7 @@
       "11850004X|4|1987",
       "118646575|18|6173",
       "1050383850|1|4534",
-      "118500201|269|444",
+      "118500201|322|444",
       "11913859X|3|9037",
       "118646877|297|2144",
       "1025831055|3|2334",
@@ -9599,7 +9248,7 @@
       "TARGET": "https://kbga.karl-barth.ch/actors/{ID}",
       "FEED": "https://kbga.karl-barth.ch/api/actors/beacon",
       "INSTITUTION": "Karl Barth-Archiv",
-      "TimeStamp": "2025-12-08T10:55:37.237+01:00"
+      "TimeStamp": "2026-02-20T19:35:00.689+01:00"
     },
     "beacon_resolved_examples": [
       "https://kbga.karl-barth.ch/actors/5800",
@@ -9612,6 +9261,90 @@
       "https://kbga.karl-barth.ch/actors/2334",
       "https://kbga.karl-barth.ch/actors/1423",
       "https://kbga.karl-barth.ch/actors/6744"
+    ],
+    "beacon_functional_examples": 10
+  },
+  {
+    "provider_type": "Editionsprojekte",
+    "beacon_url": "https://normdaten.hadw-bw.de/beacon/gnd/thbw",
+    "beacon_name": "Personen",
+    "beacon_alive": true,
+    "beacon_link_examples": [
+      "100005772|1",
+      "100006000|2",
+      "100006353|1",
+      "100010423|2",
+      "10001058X|21",
+      "10001240X|1",
+      "100012434|1",
+      "100013805|2",
+      "100018335|3",
+      "100027385|3"
+    ],
+    "beacon_header_fields": {
+      "FORMAT": "BEACON",
+      "PREFIX": "http://d-nb.info/gnd/",
+      "TARGET": "https://normdaten.hadw-bw.de/entry/gnd/{ID}",
+      "VERSION": "0.1",
+      "FEED": "https://normdaten.hadw-bw.de/api/beacon",
+      "NAME": "Normdaten-Aggregator-Service Heidelberger Akademie der Wissenschaften",
+      "INSTITUTION": "Heidelberger Akademie der Wissenschaften",
+      "TIMESTAMP": "2026-02-20",
+      "REVISIT": "2026-03-22"
+    },
+    "beacon_resolved_examples": [
+      "https://normdaten.hadw-bw.de/entry/gnd/100005772",
+      "https://normdaten.hadw-bw.de/entry/gnd/100006000",
+      "https://normdaten.hadw-bw.de/entry/gnd/100006353",
+      "https://normdaten.hadw-bw.de/entry/gnd/100010423",
+      "https://normdaten.hadw-bw.de/entry/gnd/10001058X",
+      "https://normdaten.hadw-bw.de/entry/gnd/10001240X",
+      "https://normdaten.hadw-bw.de/entry/gnd/100012434",
+      "https://normdaten.hadw-bw.de/entry/gnd/100013805",
+      "https://normdaten.hadw-bw.de/entry/gnd/100018335",
+      "https://normdaten.hadw-bw.de/entry/gnd/100027385"
+    ],
+    "beacon_functional_examples": 10
+  },
+  {
+    "provider_type": "Editionsprojekte",
+    "beacon_url": "https://normdaten.hadw-bw.de/beacon/gnd/mbw",
+    "beacon_name": "Personen",
+    "beacon_alive": true,
+    "beacon_link_examples": [
+      "100001009|1",
+      "100010423|2",
+      "100018335|1",
+      "100026656|5",
+      "100031900|106",
+      "100053882|1",
+      "100053904|1",
+      "100065562|27",
+      "100069983|1",
+      "100073271|3"
+    ],
+    "beacon_header_fields": {
+      "FORMAT": "BEACON",
+      "PREFIX": "http://d-nb.info/gnd/",
+      "TARGET": "https://normdaten.hadw-bw.de/entry/gnd/{ID}",
+      "VERSION": "0.1",
+      "FEED": "https://normdaten.hadw-bw.de/api/beacon",
+      "NAME": "Normdaten-Aggregator-Service Heidelberger Akademie der Wissenschaften",
+      "INSTITUTION": "Heidelberger Akademie der Wissenschaften",
+      "TIMESTAMP": "2026-02-20",
+      "REVISIT": "2026-03-22"
+    },
+    "beacon_resolved_examples": [
+      "https://normdaten.hadw-bw.de/entry/gnd/100001009",
+      "https://normdaten.hadw-bw.de/entry/gnd/100010423",
+      "https://normdaten.hadw-bw.de/entry/gnd/100018335",
+      "https://normdaten.hadw-bw.de/entry/gnd/100026656",
+      "https://normdaten.hadw-bw.de/entry/gnd/100031900",
+      "https://normdaten.hadw-bw.de/entry/gnd/100053882",
+      "https://normdaten.hadw-bw.de/entry/gnd/100053904",
+      "https://normdaten.hadw-bw.de/entry/gnd/100065562",
+      "https://normdaten.hadw-bw.de/entry/gnd/100069983",
+      "https://normdaten.hadw-bw.de/entry/gnd/100073271"
     ],
     "beacon_functional_examples": 10
   },
@@ -9915,7 +9648,7 @@
       "TARGET": "http://persondata.toolforge.org/redirect/gnd/ws/{ID}",
       "FEED": "http://persondata.toolforge.org/beacon/dewikisource.txt",
       "INSTITUTION": "Wikisource",
-      "TIMESTAMP": "2025-12-08T04:56:16"
+      "TIMESTAMP": "2026-02-20T05:57:33"
     },
     "beacon_resolved_examples": [
       "http://persondata.toolforge.org/redirect/gnd/ws/4048634-5",
@@ -10046,7 +9779,7 @@
       "FEED": "https://www.deutschestextarchiv.de/api/beacon",
       "INSTITUTION": "Berlin-Brandenburgische Akademie der Wissenschaften",
       "NAME": "Deutsches Textarchiv",
-      "TIMESTAMP": "2025-12-08T09:55:38Z",
+      "TIMESTAMP": "2026-02-20T18:35:05Z",
       "TARGET": "https://www.deutschestextarchiv.de/api/pnd/{ID}"
     },
     "beacon_resolved_examples": [
@@ -10107,7 +9840,7 @@
       "http://www3.cpdl.org/wiki/index.php/Giovanni_Matteo_Asola",
       "http://www3.cpdl.org/wiki/index.php/Francesco_Soriano"
     ],
-    "beacon_functional_examples": 9
+    "beacon_functional_examples": 1
   },
   {
     "provider_type": "Noten",
@@ -10225,7 +9958,7 @@
       "TARGET": "https://persondata.toolforge.org/redirect/gnd/commons/{ID}",
       "FEED": "http://persondata.toolforge.org/beacon/dewiki_commons.txt",
       "INSTITUTION": "Wikimedia Commons",
-      "TIMESTAMP": "2025-12-08T04:56:05"
+      "TIMESTAMP": "2026-02-20T05:57:22"
     },
     "beacon_resolved_examples": [
       "https://persondata.toolforge.org/redirect/gnd/commons/4002299-7",
@@ -10245,46 +9978,11 @@
     "provider_type": "Portraits, Abbildungen von Werken, Audiodateien",
     "beacon_url": "http://www.virtuelles-kupferstichkabinett.de/beacon.php",
     "beacon_name": "Virtuelles Kupferstichkabinett",
-    "beacon_alive": true,
-    "beacon_link_examples": [
-      "000315737|2",
-      "001514887|1",
-      "001653731|13",
-      "004572512|1",
-      "004755847|3",
-      "006672175|6",
-      "007474938|100",
-      "042222797|19",
-      "100000231|518",
-      "100000649|7"
-    ],
-    "beacon_header_fields": {
-      "FORMAT": "BEACON",
-      "VERSION": "0.1",
-      "FEED": "http://www.virtuelles-kupferstichkabinett.de/service/beacon",
-      "TARGET": "http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd={ID}",
-      "PREFIX": "http://d-nb.info/gnd/",
-      "NAME": "Virtuelles Kupferstichkabinett",
-      "DESCRIPTION": "Digitalisierung und Erschließung der graphischen Sammlungen des HAUM und der HAB",
-      "INSTITUTION": "Herzog August Bibliothek Wolfenbuettel###Herzog Anton Ulrich Museum Braunschweig",
-      "ISIL": "DE-23",
-      "MESSAGE": "Eintrag im Virtuellen Kupferstichkabinett (VKK)",
-      "UPDATE": "weekly",
-      "TIMESTAMP": "2025-12-08T10:55:37+01:00"
-    },
-    "beacon_resolved_examples": [
-      "http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd=000315737",
-      "http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd=001514887",
-      "http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd=001653731",
-      "http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd=004572512",
-      "http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd=004755847",
-      "http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd=006672175",
-      "http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd=007474938",
-      "http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd=042222797",
-      "http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd=100000231",
-      "http://www.virtuelles-kupferstichkabinett.de/service/beacon?gnd=100000649"
-    ],
-    "beacon_functional_examples": 10
+    "beacon_alive": false,
+    "beacon_link_examples": [],
+    "beacon_header_fields": {},
+    "beacon_resolved_examples": [],
+    "beacon_functional_examples": 0
   },
   {
     "provider_type": "Portraits, Abbildungen von Werken, Audiodateien",
@@ -10309,7 +10007,7 @@
       "PREFIX": "https://d-nb.info/gnd/",
       "INSTITUTION": "Deutsches Dokumentationszentrum fuer Kunstgeschichte - Bildarchiv Foto Marburg",
       "DESCRIPTION": "Digitaler Portraitindex - Alle Personen",
-      "TIMESTAMP": "2025-12-08T03:20:48Z",
+      "TIMESTAMP": "2026-02-20T03:20:49Z",
       "FEED": "https://www.portraitindex.de/pnd_beacon.txt"
     },
     "beacon_resolved_examples": [
@@ -10647,8 +10345,19 @@
     "provider_type": "Portraits, Abbildungen von Werken, Audiodateien",
     "beacon_url": "http://gesichter-des-dka.gnm.de/resolver?beacon",
     "beacon_name": "Die Gesichter des Deutschen Kunstarchivs",
-    "beacon_alive": false,
-    "beacon_link_examples": [],
+    "beacon_alive": true,
+    "beacon_link_examples": [
+      "<!DOCTYPE html>",
+      "<html lang=\"en\" dir=\"ltr\" style=\"--color--primary-hue:202;--color--primary-saturation:79%;--color--primary-lightness:50\">",
+      "  <head>",
+      "    <meta charset=\"utf-8\" />",
+      "<meta name=\"Generator\" content=\"Drupal 11 (https://www.drupal.org)\" />",
+      "<meta name=\"MobileOptimized\" content=\"width\" />",
+      "<meta name=\"HandheldFriendly\" content=\"true\" />",
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+      "<link rel=\"icon\" href=\"/core/misc/favicon.ico\" type=\"image/vnd.microsoft.icon\" />",
+      "<link rel=\"canonical\" href=\"http://gesichter-des-dka.gnm.de/resolver\" />"
+    ],
     "beacon_header_fields": {},
     "beacon_resolved_examples": [],
     "beacon_functional_examples": 0
@@ -10678,7 +10387,7 @@
       "TARGET": "https://artemis.lmu.de/Q/GND={ID}",
       "INSTITUTION": "Ludwig-Maximilians-Universität München - Institut für Kunstgeschichte",
       "NAME": "Artemis Bilddatenbank",
-      "TIMESTAMP": "2025-12-08T10:55:39+01:00"
+      "TIMESTAMP": "2026-02-20T19:35:06+01:00"
     },
     "beacon_resolved_examples": [
       "https://artemis.lmu.de/Q/GND=100000231",
@@ -10716,7 +10425,7 @@
       "FORMAT": "PND-BEACON",
       "INSTITUTION": "Deutsches Dokumentationszentrum fuer Kunstgeschichte - Bildarchiv Foto Marburg",
       "DESCRIPTION": "Bildindex der Kunst und Architektur - GND-referenzierte Personen, Koerperschaften, Geografika, Werke, Sachschlagworte",
-      "TIMESTAMP": "2025-12-05T21:00:00Z",
+      "TIMESTAMP": "2026-02-13T21:00:00Z",
       "FEED": "https://www.bildindex.de/gnd_beacon.txt"
     },
     "beacon_resolved_examples": [
@@ -10739,7 +10448,7 @@
     "beacon_name": "Herstellung und Publikation grafischer Werke beteiligte Personen",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "118612271|536",
+      "118612271|525",
       "119551489|74",
       "121702197|19",
       "132599007|14",
@@ -10747,15 +10456,15 @@
       "124408613|217",
       "122175204|6",
       "122341384|1",
-      "11852786x|8382",
-      "118508326|2906"
+      "11852786x|8385",
+      "118508326|2902"
     ],
     "beacon_header_fields": {
       "TARGET": "https://www.graphikportal.org/gnd-beacon/{ID}",
       "FORMAT": "PND-BEACON",
       "INSTITUTION": "Deutsches Dokumentationszentrum fuer Kunstgeschichte - Bildarchiv Foto Marburg",
       "DESCRIPTION": "Graphikportal - Akteure (Künstler, Verleger, Auftraggeber etc.)",
-      "TIMESTAMP": "2025-12-05T20:00:00Z",
+      "TIMESTAMP": "2026-02-13T20:00:01Z",
       "FEED": "https://www.graphikportal.org/gnd_beacon_event.txt"
     },
     "beacon_resolved_examples": [
@@ -11207,12 +10916,12 @@
     "beacon_alive": true,
     "beacon_link_examples": [
       "<!DOCTYPE html>",
-      "<html class=\"client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 vector-feature-night-mode-enabled skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available\" lang=\"de\" dir=\"ltr\">",
+      "<html class=\"client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available\" lang=\"de\" dir=\"ltr\">",
       "<head>",
       "<meta charset=\"UTF-8\">",
       "<title>Historische Kommission bei der Bayerischen Akademie der Wissenschaften – Wikipedia</title>",
-      "<script>(function(){var className=\"client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 vector-feature-night-mode-enabled skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available\";var cookie=document.cookie.match(/(?:^|; )dewikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\\w+$|[^\\w-]+/g,'')+'-clientpref-\\\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={\"wgBreakFrames\":false,\"wgSeparatorTransformTable\":[\",\\t.\",\".\\t,\"],\"wgDigitTransformTable\":[\"\",\"\"],\"wgDefaultDateFormat\":\"dmy\",\"wgMonthNames\":[\"\",\"Januar\",\"Februar\",\"März\",\"April\",\"Mai\",\"Juni\",\"Juli\",\"August\",\"September\",\"Oktober\",\"November\",\"Dezember\"],\"wgRequestId\":\"c1a31f96-485c-46c6-8b5a-81c9c908cc7e\",\"wgCanonicalNamespace\":\"\",\"wgCanonicalSpecialPageName\":false,\"wgNamespaceNumber\":0,\"wgPageName\":\"Historische_Kommission_bei_der_Bayerischen_Akademie_der_Wissenschaften\",\"wgTitle\":\"Historische Kommission bei der Bayerischen Akademie der Wissenschaften\",\"wgCurRevisionId\":261799000,\"wgRevisionId\":261799000,\"wgArticleId\":4343742,\"wgIsArticle\":true,\"wgIsRedirect\":false,\"wgAction\":\"view\",\"wgUserName\":null,\"wgUserGroups\":[\"*\"],\"wgCategories\":[\"Landesgeschichte\",\"Institution (Geschichtswissenschaft)\",\"Bayerische Akademie der Wissenschaften\",\"Bildungseinrichtung in Bayern\",\"Forschungsinstitut in München\",\"Forschungseinrichtungsgründung 1927\"],\"wgPageViewLanguage\":\"de\",\"wgPageContentLanguage\":\"de\",\"wgPageContentModel\":\"wikitext\",\"wgRelevantPageName\":\"Historische_Kommission_bei_der_Bayerischen_Akademie_der_Wissenschaften\",\"wgRelevantArticleId\":4343742,\"wgTempUserName\":null,\"wgIsProbablyEditable\":true,\"wgRelevantPageIsProbablyEditable\":true,\"wgRestrictionEdit\":[],\"wgRestrictionMove\":[],\"wgNoticeProject\":\"wikipedia\",\"wgCiteReferencePreviewsActive\":true,\"wgFlaggedRevsParams\":{\"tags\":{\"accuracy\":{\"levels\":1}}},\"wgStableRevisionId\":261799000,\"wgConfirmEditCaptchaNeededForGenericEdit\":false,\"wgMediaViewerOnClick\":true,\"wgMediaViewerEnabledByDefault\":true,\"wgPopupsFlags\":0,\"wgVisualEditor\":{\"pageLanguageCode\":\"de\",\"pageLanguageDir\":\"ltr\",\"pageVariantFallbacks\":\"de\"},\"wgMFDisplayWikibaseDescriptions\":{\"search\":true,\"watchlist\":true,\"tagline\":true,\"nearby\":true},\"wgWMESchemaEditAttemptStepOversample\":false,\"wgWMEPageLength\":10000,\"wgEditSubmitButtonLabelPublish\":true,\"wgULSPosition\":\"interlanguage\",\"wgULSisCompactLinksEnabled\":false,\"wgVector2022LanguageInHeader\":true,\"wgULSisLanguageSelectorEmpty\":false,\"wgWikibaseItemId\":\"Q1419226\",\"wgCheckUserClientHintsHeadersJsApi\":[\"brands\",\"architecture\",\"bitness\",\"fullVersionList\",\"mobile\",\"model\",\"platform\",\"platformVersion\"],\"GEHomepageSuggestedEditsEnableTopics\":true,\"wgGESuggestedEditsTaskTypes\":{\"taskTypes\":[\"link-recommendation\"],\"unavailableTaskTypes\":[]},\"wgGETopicsMatchModeEnabled\":false,\"wgGELevelingUpEnabledForUser\":false,\"wgGEUseMetricsPlatformExtension\":false,\"wgMetricsPlatformUserExperiments\":{\"active_experiments\":[],\"overrides\":[],\"enrolled\":[],\"assigned\":[],\"subject_ids\":[],\"sampling_units\":[],\"coordinator\":[]}};",
-      "RLSTATE={\"ext.gadget.citeRef\":\"ready\",\"ext.gadget.defaultPlainlinks\":\"ready\",\"ext.gadget.dewikiCommonHide\":\"ready\",\"ext.gadget.dewikiCommonLayout\":\"ready\",\"ext.gadget.dewikiCommonStyle\":\"ready\",\"ext.gadget.dewikiDarkmode\":\"ready\",\"ext.gadget.dewikiResponsive\":\"ready\",\"ext.globalCssJs.user.styles\":\"ready\",\"site.styles\":\"ready\",\"user.styles\":\"ready\",\"ext.globalCssJs.user\":\"ready\",\"user\":\"ready\",\"user.options\":\"loading\",\"ext.wikimediamessages.styles\":\"ready\",\"ext.cite.styles\":\"ready\",\"skins.vector.search.codex.styles\":\"ready\",\"skins.vector.styles\":\"ready\",\"skins.vector.icons\":\"ready\",\"ext.flaggedRevs.basic\":\"ready\",\"mediawiki.codex.messagebox.styles\":\"ready\",\"ext.visualEditor.desktopArticleTarget.noscript\":\"ready\",\"ext.uls.interlanguage\":\"ready\",\"wikibase.client.init\":\"ready\"};RLPAGEMODULES=[\"ext.cite.ux-enhancements\",\"site\",\"mediawiki.page.ready\",\"mediawiki.toc\",\"skins.vector.js\",\"ext.centralNotice.geoIP\",\"ext.centralNotice.startUp\",\"ext.flaggedRevs.advanced\",\"ext.gadget.createNewSection\",\"ext.gadget.navileisteAutocollapse\",\"ext.gadget.WikiMiniAtlas\",\"ext.gadget.OpenStreetMap\",\"ext.gadget.CommonsDirekt\",\"ext.urlShortener.toolbar\",\"ext.centralauth.centralautologin\",\"mmv.bootstrap\",\"ext.popups\",\"ext.visualEditor.desktopArticleTarget.init\",\"ext.echo.centralauth\",\"ext.eventLogging\",\"ext.wikimediaEvents\",\"ext.navigationTiming\",\"ext.uls.interface\",\"ext.cx.eventlogging.campaigns\",\"ext.cx.uls.quick.actions\",\"wikibase.client.vector-2022\",\"wikibase.databox.fromWikidata\",\"ext.checkUser.clientHints\",\"ext.quicksurveys.init\",\"ext.growthExperiments.SuggestedEditSession\",\"ext.xLab\"];</script>",
+      "<script>(function(){var className=\"client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available\";var cookie=document.cookie.match(/(?:^|; )dewikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\\w+$|[^\\w-]+/g,'')+'-clientpref-\\\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={\"wgBreakFrames\":false,\"wgSeparatorTransformTable\":[\",\\t.\",\".\\t,\"],\"wgDigitTransformTable\":[\"\",\"\"],\"wgDefaultDateFormat\":\"dmy\",\"wgMonthNames\":[\"\",\"Januar\",\"Februar\",\"März\",\"April\",\"Mai\",\"Juni\",\"Juli\",\"August\",\"September\",\"Oktober\",\"November\",\"Dezember\"],\"wgRequestId\":\"dce8b20a-d7df-4ef4-9bef-0102b314dc16\",\"wgCanonicalNamespace\":\"\",\"wgCanonicalSpecialPageName\":false,\"wgNamespaceNumber\":0,\"wgPageName\":\"Historische_Kommission_bei_der_Bayerischen_Akademie_der_Wissenschaften\",\"wgTitle\":\"Historische Kommission bei der Bayerischen Akademie der Wissenschaften\",\"wgCurRevisionId\":264240848,\"wgRevisionId\":264240848,\"wgArticleId\":4343742,\"wgIsArticle\":true,\"wgIsRedirect\":false,\"wgAction\":\"view\",\"wgUserName\":null,\"wgUserGroups\":[\"*\"],\"wgCategories\":[\"Landesgeschichte\",\"Institution (Geschichtswissenschaft)\",\"Bayerische Akademie der Wissenschaften\",\"Bildungseinrichtung in Bayern\",\"Forschungsinstitut in München\",\"Forschungseinrichtungsgründung 1927\"],\"wgPageViewLanguage\":\"de\",\"wgPageContentLanguage\":\"de\",\"wgPageContentModel\":\"wikitext\",\"wgRelevantPageName\":\"Historische_Kommission_bei_der_Bayerischen_Akademie_der_Wissenschaften\",\"wgRelevantArticleId\":4343742,\"wgTempUserName\":null,\"wgIsProbablyEditable\":true,\"wgRelevantPageIsProbablyEditable\":true,\"wgRestrictionEdit\":[],\"wgRestrictionMove\":[],\"wgNoticeProject\":\"wikipedia\",\"wgCiteReferencePreviewsActive\":true,\"wgFlaggedRevsParams\":{\"tags\":{\"accuracy\":{\"levels\":1}}},\"wgStableRevisionId\":264240848,\"wgConfirmEditCaptchaNeededForGenericEdit\":false,\"wgMediaViewerOnClick\":true,\"wgMediaViewerEnabledByDefault\":true,\"wgPopupsFlags\":0,\"wgVisualEditor\":{\"pageLanguageCode\":\"de\",\"pageLanguageDir\":\"ltr\",\"pageVariantFallbacks\":\"de\"},\"wgMFDisplayWikibaseDescriptions\":{\"search\":true,\"watchlist\":true,\"tagline\":true,\"nearby\":true},\"wgWMESchemaEditAttemptStepOversample\":false,\"wgWMEPageLength\":20000,\"wgEditSubmitButtonLabelPublish\":true,\"wgVisualEditorPageIsDisambiguation\":false,\"wgULSPosition\":\"interlanguage\",\"wgULSisCompactLinksEnabled\":false,\"wgVector2022LanguageInHeader\":true,\"wgULSisLanguageSelectorEmpty\":false,\"wgWikibaseItemId\":\"Q1419226\",\"wgCheckUserClientHintsHeadersJsApi\":[\"brands\",\"architecture\",\"bitness\",\"fullVersionList\",\"mobile\",\"model\",\"platform\",\"platformVersion\"],\"GEHomepageSuggestedEditsEnableTopics\":true,\"wgGESuggestedEditsTaskTypes\":{\"taskTypes\":[\"link-recommendation\"],\"unavailableTaskTypes\":[]},\"wgGETopicsMatchModeEnabled\":false,\"wgGELevelingUpEnabledForUser\":false,\"wgGEUseTestKitchenExtension\":true,\"wgMetricsPlatformUserExperiments\":{\"active_experiments\":[],\"overrides\":[],\"enrolled\":[],\"assigned\":[],\"subject_ids\":[],\"sampling_units\":[],\"coordinator\":[]},\"wgTestKitchenUserExperiments\":{\"active_experiments\":[],\"overrides\":[],\"enrolled\":[],\"assigned\":[],\"subject_ids\":[],\"sampling_units\":[],\"coordinator\":[]}};",
+      "RLSTATE={\"ext.gadget.citeRef\":\"ready\",\"ext.gadget.defaultPlainlinks\":\"ready\",\"ext.gadget.dewikiCommonHide\":\"ready\",\"ext.gadget.dewikiCommonLayout\":\"ready\",\"ext.gadget.dewikiCommonStyle\":\"ready\",\"ext.gadget.dewikiDarkmode\":\"ready\",\"ext.gadget.dewikiResponsive\":\"ready\",\"ext.globalCssJs.user.styles\":\"ready\",\"site.styles\":\"ready\",\"user.styles\":\"ready\",\"ext.globalCssJs.user\":\"ready\",\"user\":\"ready\",\"user.options\":\"loading\",\"ext.wikimediamessages.styles\":\"ready\",\"ext.cite.styles\":\"ready\",\"skins.vector.search.codex.styles\":\"ready\",\"skins.vector.styles\":\"ready\",\"skins.vector.icons\":\"ready\",\"ext.flaggedRevs.basic\":\"ready\",\"mediawiki.codex.messagebox.styles\":\"ready\",\"ext.visualEditor.desktopArticleTarget.noscript\":\"ready\",\"ext.uls.interlanguage\":\"ready\",\"wikibase.client.init\":\"ready\"};RLPAGEMODULES=[\"ext.cite.ux-enhancements\",\"site\",\"mediawiki.page.ready\",\"mediawiki.toc\",\"skins.vector.js\",\"ext.centralNotice.geoIP\",\"ext.centralNotice.startUp\",\"ext.flaggedRevs.advanced\",\"ext.gadget.createNewSection\",\"ext.gadget.navileisteAutocollapse\",\"ext.gadget.WikiMiniAtlas\",\"ext.gadget.OpenStreetMap\",\"ext.gadget.CommonsDirekt\",\"ext.urlShortener.toolbar\",\"ext.centralauth.centralautologin\",\"mmv.bootstrap\",\"ext.popups\",\"ext.visualEditor.desktopArticleTarget.init\",\"ext.echo.centralauth\",\"ext.eventLogging\",\"ext.wikimediaEvents\",\"ext.navigationTiming\",\"ext.uls.interface\",\"ext.cx.eventlogging.campaigns\",\"ext.cx.uls.quick.actions\",\"wikibase.client.vector-2022\",\"wikibase.databox.fromWikidata\",\"ext.checkUser.clientHints\",\"ext.growthExperiments.SuggestedEditSession\",\"ext.xLab\",\"ext.testKitchen\"];</script>",
       "<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return[\"user.options@12s5i\",function($,jQuery,require,module){mw.user.tokens.set({\"patrolToken\":\"+\\\\\",\"watchToken\":\"+\\\\\",\"csrfToken\":\"+\\\\\"});",
       "}];});});</script>",
       "<link rel=\"stylesheet\" href=\"/w/load.php?lang=de&amp;modules=ext.cite.styles%7Cext.flaggedRevs.basic%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cmediawiki.codex.messagebox.styles%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022\">"
@@ -11228,12 +10937,12 @@
     "beacon_alive": true,
     "beacon_link_examples": [
       "<!DOCTYPE html>",
-      "<html class=\"client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 vector-feature-night-mode-enabled skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available\" lang=\"de\" dir=\"ltr\">",
+      "<html class=\"client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available\" lang=\"de\" dir=\"ltr\">",
       "<head>",
       "<meta charset=\"UTF-8\">",
       "<title>Hilfe:Datenbanklinks – Wikipedia</title>",
-      "<script>(function(){var className=\"client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 vector-feature-night-mode-enabled skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available\";var cookie=document.cookie.match(/(?:^|; )dewikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\\w+$|[^\\w-]+/g,'')+'-clientpref-\\\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={\"wgBreakFrames\":false,\"wgSeparatorTransformTable\":[\",\\t.\",\".\\t,\"],\"wgDigitTransformTable\":[\"\",\"\"],\"wgDefaultDateFormat\":\"dmy\",\"wgMonthNames\":[\"\",\"Januar\",\"Februar\",\"März\",\"April\",\"Mai\",\"Juni\",\"Juli\",\"August\",\"September\",\"Oktober\",\"November\",\"Dezember\"],\"wgRequestId\":\"2832448e-3a1f-4d29-b4ab-34276641a54d\",\"wgCanonicalNamespace\":\"Help\",\"wgCanonicalSpecialPageName\":false,\"wgNamespaceNumber\":12,\"wgPageName\":\"Hilfe:Datenbanklinks\",\"wgTitle\":\"Datenbanklinks\",\"wgCurRevisionId\":260109522,\"wgRevisionId\":260109522,\"wgArticleId\":359661,\"wgIsArticle\":true,\"wgIsRedirect\":false,\"wgAction\":\"view\",\"wgUserName\":null,\"wgUserGroups\":[\"*\"],\"wgCategories\":[\"Wikipedia:Vorlagenfehler/Vorlage:MdEP/Wikidata-Bezeichnung ungleich gesetztem Namen\",\"Wikipedia:Vorlagenfehler/Vorlage:MdEP/Verschiedene Kenner in Wikipedia und Wikidata\",\"Wikipedia:GND in Wikipedia vorhanden, fehlt jedoch in Wikidata\",\"Vorlage:Datenbanklink\",\"Hilfe:Links\",\"Wikipedia:Dokumentation\",\"Hilfe:Belege und Literatur\"],\"wgPageViewLanguage\":\"de\",\"wgPageContentLanguage\":\"de\",\"wgPageContentModel\":\"wikitext\",\"wgRelevantPageName\":\"Hilfe:Datenbanklinks\",\"wgRelevantArticleId\":359661,\"wgTempUserName\":null,\"wgIsProbablyEditable\":true,\"wgRelevantPageIsProbablyEditable\":true,\"wgRestrictionEdit\":[],\"wgRestrictionMove\":[],\"wgNoticeProject\":\"wikipedia\",\"wgCiteReferencePreviewsActive\":true,\"wgFlaggedRevsParams\":{\"tags\":{\"accuracy\":{\"levels\":1}}},\"wgConfirmEditCaptchaNeededForGenericEdit\":false,\"wgMediaViewerOnClick\":true,\"wgMediaViewerEnabledByDefault\":true,\"wgPopupsFlags\":0,\"wgVisualEditor\":{\"pageLanguageCode\":\"de\",\"pageLanguageDir\":\"ltr\",\"pageVariantFallbacks\":\"de\"},\"wgMFDisplayWikibaseDescriptions\":{\"search\":true,\"watchlist\":true,\"tagline\":true,\"nearby\":true},\"wgWMESchemaEditAttemptStepOversample\":false,\"wgWMEPageLength\":70000,\"wgEditSubmitButtonLabelPublish\":true,\"wgDiscussionToolsFeaturesEnabled\":{\"replytool\":true,\"newtopictool\":true,\"sourcemodetoolbar\":true,\"topicsubscription\":false,\"autotopicsub\":false,\"visualenhancements\":false},\"wgDiscussionToolsFallbackEditMode\":\"visual\",\"wgULSPosition\":\"interlanguage\",\"wgULSisCompactLinksEnabled\":false,\"wgVector2022LanguageInHeader\":true,\"wgULSisLanguageSelectorEmpty\":false,\"wgWikibaseItemId\":\"Q14193678\",\"wgCheckUserClientHintsHeadersJsApi\":[\"brands\",\"architecture\",\"bitness\",\"fullVersionList\",\"mobile\",\"model\",\"platform\",\"platformVersion\"],\"GEHomepageSuggestedEditsEnableTopics\":true,\"wgGESuggestedEditsTaskTypes\":{\"taskTypes\":[\"link-recommendation\"],\"unavailableTaskTypes\":[]},\"wgGETopicsMatchModeEnabled\":false,\"wgGELevelingUpEnabledForUser\":false,\"wgGEUseMetricsPlatformExtension\":false,\"wgMetricsPlatformUserExperiments\":{\"active_experiments\":[],\"overrides\":[],\"enrolled\":[],\"assigned\":[],\"subject_ids\":[],\"sampling_units\":[],\"coordinator\":[]}};",
-      "RLSTATE={\"ext.gadget.citeRef\":\"ready\",\"ext.gadget.defaultPlainlinks\":\"ready\",\"ext.gadget.dewikiCommonHide\":\"ready\",\"ext.gadget.dewikiCommonLayout\":\"ready\",\"ext.gadget.dewikiCommonStyle\":\"ready\",\"ext.gadget.dewikiDarkmode\":\"ready\",\"ext.gadget.dewikiResponsive\":\"ready\",\"ext.globalCssJs.user.styles\":\"ready\",\"site.styles\":\"ready\",\"user.styles\":\"ready\",\"ext.globalCssJs.user\":\"ready\",\"user\":\"ready\",\"user.options\":\"loading\",\"ext.wikimediamessages.styles\":\"ready\",\"oojs-ui-core.styles\":\"ready\",\"oojs-ui.styles.indicators\":\"ready\",\"mediawiki.widgets.styles\":\"ready\",\"oojs-ui-core.icons\":\"ready\",\"ext.pygments\":\"ready\",\"ext.discussionTools.init.styles\":\"ready\",\"skins.vector.search.codex.styles\":\"ready\",\"skins.vector.styles\":\"ready\",\"skins.vector.icons\":\"ready\",\"jquery.tablesorter.styles\":\"ready\",\"ext.visualEditor.desktopArticleTarget.noscript\":\"ready\",\"ext.uls.interlanguage\":\"ready\",\"wikibase.client.init\":\"ready\"};RLPAGEMODULES=[\"ext.pygments.view\",\"site\",\"mediawiki.page.ready\",\"jquery.tablesorter\",\"mediawiki.toc\",\"skins.vector.js\",\"ext.centralNotice.geoIP\",\"ext.centralNotice.startUp\",\"ext.gadget.navileisteAutocollapse\",\"ext.gadget.WikiMiniAtlas\",\"ext.gadget.OpenStreetMap\",\"ext.gadget.CommonsDirekt\",\"ext.urlShortener.toolbar\",\"ext.centralauth.centralautologin\",\"mmv.bootstrap\",\"ext.popups\",\"ext.visualEditor.desktopArticleTarget.init\",\"ext.echo.centralauth\",\"ext.discussionTools.init\",\"ext.eventLogging\",\"ext.wikimediaEvents\",\"ext.navigationTiming\",\"ext.uls.interface\",\"ext.cx.eventlogging.campaigns\",\"wikibase.client.vector-2022\",\"wikibase.databox.fromWikidata\",\"ext.checkUser.clientHints\",\"ext.xLab\"];</script>",
+      "<script>(function(){var className=\"client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available\";var cookie=document.cookie.match(/(?:^|; )dewikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\\w+$|[^\\w-]+/g,'')+'-clientpref-\\\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={\"wgBreakFrames\":false,\"wgSeparatorTransformTable\":[\",\\t.\",\".\\t,\"],\"wgDigitTransformTable\":[\"\",\"\"],\"wgDefaultDateFormat\":\"dmy\",\"wgMonthNames\":[\"\",\"Januar\",\"Februar\",\"März\",\"April\",\"Mai\",\"Juni\",\"Juli\",\"August\",\"September\",\"Oktober\",\"November\",\"Dezember\"],\"wgRequestId\":\"2a3fe73c-0a09-4802-9779-8da5a3609db6\",\"wgCanonicalNamespace\":\"Help\",\"wgCanonicalSpecialPageName\":false,\"wgNamespaceNumber\":12,\"wgPageName\":\"Hilfe:Datenbanklinks\",\"wgTitle\":\"Datenbanklinks\",\"wgCurRevisionId\":264464109,\"wgRevisionId\":264464109,\"wgArticleId\":359661,\"wgIsArticle\":true,\"wgIsRedirect\":false,\"wgAction\":\"view\",\"wgUserName\":null,\"wgUserGroups\":[\"*\"],\"wgCategories\":[\"Wikipedia:Vorlagenfehler/Vorlage:MdEP/Wikidata-Bezeichnung ungleich gesetztem Namen\",\"Wikipedia:Vorlagenfehler/Vorlage:MdEP/Verschiedene Kenner in Wikipedia und Wikidata\",\"Wikipedia:GND in Wikipedia vorhanden, fehlt jedoch in Wikidata\",\"Vorlage:Datenbanklink\",\"Hilfe:Links\",\"Wikipedia:Dokumentation\",\"Hilfe:Belege und Literatur\"],\"wgPageViewLanguage\":\"de\",\"wgPageContentLanguage\":\"de\",\"wgPageContentModel\":\"wikitext\",\"wgRelevantPageName\":\"Hilfe:Datenbanklinks\",\"wgRelevantArticleId\":359661,\"wgTempUserName\":null,\"wgIsProbablyEditable\":true,\"wgRelevantPageIsProbablyEditable\":true,\"wgRestrictionEdit\":[],\"wgRestrictionMove\":[],\"wgNoticeProject\":\"wikipedia\",\"wgCiteReferencePreviewsActive\":true,\"wgFlaggedRevsParams\":{\"tags\":{\"accuracy\":{\"levels\":1}}},\"wgConfirmEditCaptchaNeededForGenericEdit\":false,\"wgMediaViewerOnClick\":true,\"wgMediaViewerEnabledByDefault\":true,\"wgPopupsFlags\":0,\"wgVisualEditor\":{\"pageLanguageCode\":\"de\",\"pageLanguageDir\":\"ltr\",\"pageVariantFallbacks\":\"de\"},\"wgMFDisplayWikibaseDescriptions\":{\"search\":true,\"watchlist\":true,\"tagline\":true,\"nearby\":true},\"wgWMESchemaEditAttemptStepOversample\":false,\"wgWMEPageLength\":70000,\"wgEditSubmitButtonLabelPublish\":true,\"wgVisualEditorPageIsDisambiguation\":false,\"wgDiscussionToolsFeaturesEnabled\":{\"replytool\":true,\"newtopictool\":true,\"sourcemodetoolbar\":true,\"topicsubscription\":false,\"autotopicsub\":false,\"visualenhancements\":false},\"wgDiscussionToolsFallbackEditMode\":\"visual\",\"wgULSPosition\":\"interlanguage\",\"wgULSisCompactLinksEnabled\":false,\"wgVector2022LanguageInHeader\":true,\"wgULSisLanguageSelectorEmpty\":false,\"wgWikibaseItemId\":\"Q14193678\",\"wgCheckUserClientHintsHeadersJsApi\":[\"brands\",\"architecture\",\"bitness\",\"fullVersionList\",\"mobile\",\"model\",\"platform\",\"platformVersion\"],\"GEHomepageSuggestedEditsEnableTopics\":true,\"wgGESuggestedEditsTaskTypes\":{\"taskTypes\":[\"link-recommendation\"],\"unavailableTaskTypes\":[]},\"wgGETopicsMatchModeEnabled\":false,\"wgGELevelingUpEnabledForUser\":false,\"wgGEUseTestKitchenExtension\":true,\"wgMetricsPlatformUserExperiments\":{\"active_experiments\":[],\"overrides\":[],\"enrolled\":[],\"assigned\":[],\"subject_ids\":[],\"sampling_units\":[],\"coordinator\":[]},\"wgTestKitchenUserExperiments\":{\"active_experiments\":[],\"overrides\":[],\"enrolled\":[],\"assigned\":[],\"subject_ids\":[],\"sampling_units\":[],\"coordinator\":[]}};",
+      "RLSTATE={\"ext.gadget.citeRef\":\"ready\",\"ext.gadget.defaultPlainlinks\":\"ready\",\"ext.gadget.dewikiCommonHide\":\"ready\",\"ext.gadget.dewikiCommonLayout\":\"ready\",\"ext.gadget.dewikiCommonStyle\":\"ready\",\"ext.gadget.dewikiDarkmode\":\"ready\",\"ext.gadget.dewikiResponsive\":\"ready\",\"ext.globalCssJs.user.styles\":\"ready\",\"site.styles\":\"ready\",\"user.styles\":\"ready\",\"ext.globalCssJs.user\":\"ready\",\"user\":\"ready\",\"user.options\":\"loading\",\"ext.wikimediamessages.styles\":\"ready\",\"oojs-ui-core.styles\":\"ready\",\"oojs-ui.styles.indicators\":\"ready\",\"mediawiki.widgets.styles\":\"ready\",\"oojs-ui-core.icons\":\"ready\",\"ext.pygments\":\"ready\",\"ext.discussionTools.init.styles\":\"ready\",\"skins.vector.search.codex.styles\":\"ready\",\"skins.vector.styles\":\"ready\",\"skins.vector.icons\":\"ready\",\"jquery.tablesorter.styles\":\"ready\",\"ext.visualEditor.desktopArticleTarget.noscript\":\"ready\",\"ext.uls.interlanguage\":\"ready\",\"wikibase.client.init\":\"ready\"};RLPAGEMODULES=[\"ext.pygments.view\",\"site\",\"mediawiki.page.ready\",\"jquery.tablesorter\",\"mediawiki.toc\",\"skins.vector.js\",\"ext.centralNotice.geoIP\",\"ext.centralNotice.startUp\",\"ext.gadget.navileisteAutocollapse\",\"ext.gadget.WikiMiniAtlas\",\"ext.gadget.OpenStreetMap\",\"ext.gadget.CommonsDirekt\",\"ext.urlShortener.toolbar\",\"ext.centralauth.centralautologin\",\"mmv.bootstrap\",\"ext.popups\",\"ext.visualEditor.desktopArticleTarget.init\",\"ext.echo.centralauth\",\"ext.discussionTools.init\",\"ext.eventLogging\",\"ext.wikimediaEvents\",\"ext.navigationTiming\",\"ext.uls.interface\",\"ext.cx.eventlogging.campaigns\",\"wikibase.client.vector-2022\",\"wikibase.databox.fromWikidata\",\"ext.checkUser.clientHints\",\"ext.xLab\",\"ext.testKitchen\"];</script>",
       "<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return[\"user.options@12s5i\",function($,jQuery,require,module){mw.user.tokens.set({\"patrolToken\":\"+\\\\\",\"watchToken\":\"+\\\\\",\"csrfToken\":\"+\\\\\"});",
       "}];});});</script>",
       "<link rel=\"stylesheet\" href=\"/w/load.php?lang=de&amp;modules=ext.discussionTools.init.styles%7Cext.pygments%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cjquery.tablesorter.styles%7Cmediawiki.widgets.styles%7Coojs-ui-core.icons%2Cstyles%7Coojs-ui.styles.indicators%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022\">"
@@ -11276,7 +10985,7 @@
       "http://www.talmud.de/tlmd/author/seidmann/",
       "http://www.talmud.de/tlmd/author/jakobfromer/"
     ],
-    "beacon_functional_examples": 8
+    "beacon_functional_examples": 7
   },
   {
     "provider_type": "Sonstiges",
@@ -11327,10 +11036,21 @@
   },
   {
     "provider_type": "Sonstiges",
-    "beacon_url": "https://www.performing-arts.eu/Content/dokumentation",
+    "beacon_url": "https://www.performing-arts.eu/about/lab/",
     "beacon_name": "Fachinformationsdienst Darstellende Kunst",
-    "beacon_alive": false,
-    "beacon_link_examples": [],
+    "beacon_alive": true,
+    "beacon_link_examples": [
+      "<!DOCTYPE html>",
+      "<html class=\"no-js\" lang=\"de-de\">",
+      "    <head>",
+      "        <meta charset=\"utf-8\">",
+      "        <meta name=\"DC.language\" content=\"de\">",
+      "        <meta name=\"DC.date\" content=\"2025-01-14T16:34:01.656329+01:00\">",
+      "        <meta name=\"DC.type\" content=\"text\">",
+      "        <meta name=\"DC.format\" content=\"text/html\">",
+      "        <meta name=\"DC.publisher\" content=\"Universitätsbibliothek Johann Christian Senckenberg, Frankfurt am Main\">",
+      "        <meta name=\"publisher\" content=\"Universitätsbibliothek Johann Christian Senckenberg, Frankfurt am Main\">"
+    ],
     "beacon_header_fields": {},
     "beacon_resolved_examples": [],
     "beacon_functional_examples": 0
@@ -11379,7 +11099,7 @@
       "TARGET": "https://zfdg.de/users/{ID}",
       "INSTITUTION": "Zeitschrift für digitale Geisteswissenschaften",
       "NAME": "Autor*innen der ZfdG-Beiträge",
-      "TIMESTAMP": "2025-10-10"
+      "TIMESTAMP": "2026-02-19"
     },
     "beacon_resolved_examples": [
       "https://zfdg.de/users/Katarina-Adam",
@@ -11422,10 +11142,10 @@
       "MESSAGE": "Eintrag in: BBLD - Baltisches biografisches Lexikon digital",
       "DESCRIPTION": "",
       "INSTITUTION": "Baltische Historische Kommission",
-      "TIMESTAMP": "2025-12-08T09:55:40.659610+00:00",
+      "TIMESTAMP": "2026-02-20T18:35:08.488291+00:00",
       "REVISIT": "",
       "REMARK": "",
-      "QUANTITY": "3007"
+      "QUANTITY": "3006"
     },
     "beacon_resolved_examples": [
       "https://bbld.de/",
@@ -11467,8 +11187,8 @@
       "INSTITUTION": "Ludwig-Maximilians-Universität München - Musikwissenschaft - Bayerisches Musiker-Lexikon Online",
       "NAME": "Münchner Musik-Lexikon (MUK)",
       "ISIL": "DE-M512",
-      "TIMESTAMP": "2025-12-08T10:55:40+01:00",
-      "REVISIT": "2025-12-09T01:00:00+01:00"
+      "TIMESTAMP": "2026-02-20T19:35:08+01:00",
+      "REVISIT": "2026-02-21T01:00:00+01:00"
     },
     "beacon_resolved_examples": [
       "http://muk.gwi.uni-muenchen.de/Q/Normdaten=13813-7",
@@ -11546,7 +11266,7 @@
     "beacon_name": "Landesarchiv Baden-Württemberg, Online-Findmittelsystem",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "4000015-1|1769",
+      "4000015-1|1771",
       "4000362-0|492",
       "4000470-3|1141",
       "4000838-1|317",
@@ -11566,7 +11286,7 @@
       "INSTITUTION": "Landesarchiv Baden-Württemberg",
       "DESCRIPTION": "Diese Datei enthält normdatenreferenzierte Ortsbezuege (Referenz: GND = Geminsame Normdatei der deutschen Nationalbibliothek) in den Erschliessungsinformationen des Online-Findmittelsystems des Landesarchivs Baden-Wuerttemberg",
       "MESSAGE": "Online-Findmittelsystem, Landesarchiv Baden-Wuerttemberg",
-      "TIMESTAMP": "2025/12/07"
+      "TIMESTAMP": "2026/02/15"
     },
     "beacon_resolved_examples": [
       "https://www2.landesarchiv-bw.de/gnd/?id=4000015-1",
@@ -11688,16 +11408,16 @@
     "beacon_name": "GND-Verschlagwortung in der Nordrhein-Westfälische Bibliographie (NWBib)",
     "beacon_alive": true,
     "beacon_link_examples": [
-      "4042570-8|9701",
-      "4050926-6|4890",
-      "4031483-2|4265",
-      "4065781-4|3816",
-      "4127794-6|2647",
-      "4040608-8|2628",
-      "4011882-4|2508",
-      "4013255-9|2417",
-      "4049788-4|2270",
-      "4115645-6|2119"
+      "4042570-8|8332",
+      "4050926-6|4021",
+      "4065781-4|3123",
+      "4031483-2|3118",
+      "4115645-6|2195",
+      "4040608-8|2193",
+      "4002851-3|2047",
+      "4049788-4|2004",
+      "4071507-3|1996",
+      "4012814-3|1798"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -11708,8 +11428,8 @@
       "NAME": "Nordrhein-Westfälische Bibliographie (NWBib)",
       "INSTITUTION": "Hochschulbibliothekszentrum des Landes Nordrhein-Westfalen (hbz)",
       "DESCRIPTION": "This is an automatically generated BEACON file for all contributors of works catalogued in the Northrhine-Westphalian Bibliography.",
-      "TIMESTAMP": "2025-11-21",
-      "REVISIT": "2025-12-21",
+      "TIMESTAMP": "2026-02-13",
+      "REVISIT": "2026-03-13",
       "UPDATE": "monthly",
       "LINK": "https://xmlns.com/foaf/0.1/isPrimaryTopicOf",
       "EXAMPLES": "118515470"
@@ -11717,14 +11437,14 @@
     "beacon_resolved_examples": [
       "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4042570-8",
       "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4050926-6",
-      "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4031483-2",
       "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4065781-4",
-      "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4127794-6",
+      "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4031483-2",
+      "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4115645-6",
       "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4040608-8",
-      "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4011882-4",
-      "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4013255-9",
+      "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4002851-3",
       "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4049788-4",
-      "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4115645-6"
+      "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4071507-3",
+      "https://nwbib.de/search?subject=https%3A%2F%2Fd-nb.info%2Fgnd%2F4012814-3"
     ],
     "beacon_functional_examples": 10
   },
@@ -11790,7 +11510,7 @@
       "FEED": "http://weber-gesamtausgabe.de/gkd_beacon.txt",
       "INSTITUTION": "Carl-Maria-von-Weber-Gesamtausgabe (WeGA)",
       "DESCRIPTION": "Datensätze Organisationen/Körperschaften der Carl-Maria-von-Weber-Gesamtausgabe",
-      "TIMESTAMP": "2025-12-08T09:55:41.976Z"
+      "TIMESTAMP": "2026-02-17T12:28:14.38Z"
     },
     "beacon_resolved_examples": [
       "https://weber-gesamtausgabe.de/de/gnd/1072909308",
@@ -11831,7 +11551,7 @@
       "FEED": "http://weber-gesamtausgabe.de/works_beacon.txt",
       "INSTITUTION": "Carl-Maria-von-Weber-Gesamtausgabe (WeGA)",
       "DESCRIPTION": "Werkdatensätze der Carl-Maria-von-Weber-Gesamtausgabe",
-      "TIMESTAMP": "2025-12-08T09:55:41.512Z"
+      "TIMESTAMP": "2026-02-20T18:31:31.557Z"
     },
     "beacon_resolved_examples": [
       "https://weber-gesamtausgabe.de/de/gnd/300171811",
@@ -11854,13 +11574,13 @@
     "beacon_alive": true,
     "beacon_link_examples": [
       "5098525-5|48288",
-      "2010429-7|32185",
       "74140-1|31946",
       "1043386068|31330",
-      "2108840-8|29307",
-      "2009545-4|18360",
+      "2108840-8|29291",
+      "2009545-4|18361",
+      "2010429-7|17280",
       "2131189-4|16663",
-      "4053219-7|16511",
+      "4053219-7|16462",
       "117513-0|16398",
       "5053491-9|16338"
     ],
@@ -11873,17 +11593,17 @@
       "FEED": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/organisation/all/latest",
       "INSTITUTION": "Deutsche Digitale Bibliothek",
       "DESCRIPTION": "Organisationenseiten in der Deutschen Digitalen Bibliothek",
-      "PERMALINK": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4237",
-      "TIMESTAMP": "2025-12-02T04:00:00Z",
+      "PERMALINK": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4312",
+      "TIMESTAMP": "2026-02-18T04:00:00Z",
       "UPDATE": "monthly"
     },
     "beacon_resolved_examples": [
       "https://www.deutsche-digitale-bibliothek.de/organization/gnd/5098525-5",
-      "https://www.deutsche-digitale-bibliothek.de/organization/gnd/2010429-7",
       "https://www.deutsche-digitale-bibliothek.de/organization/gnd/74140-1",
       "https://www.deutsche-digitale-bibliothek.de/organization/gnd/1043386068",
       "https://www.deutsche-digitale-bibliothek.de/organization/gnd/2108840-8",
       "https://www.deutsche-digitale-bibliothek.de/organization/gnd/2009545-4",
+      "https://www.deutsche-digitale-bibliothek.de/organization/gnd/2010429-7",
       "https://www.deutsche-digitale-bibliothek.de/organization/gnd/2131189-4",
       "https://www.deutsche-digitale-bibliothek.de/organization/gnd/4053219-7",
       "https://www.deutsche-digitale-bibliothek.de/organization/gnd/117513-0",
@@ -11914,7 +11634,7 @@
       "TARGET": "https://zfdg.de/alle-artikel?field_tags={ID}",
       "INSTITUTION": "Zeitschrift für digitale Geisteswissenschaften",
       "NAME": "Schlagwörter der ZfdG-Beiträge",
-      "TIMESTAMP": "2025-10-23"
+      "TIMESTAMP": "2026-02-19"
     },
     "beacon_resolved_examples": [
       "https://zfdg.de/alle-artikel?field_tags=335",
@@ -11963,7 +11683,7 @@
       "RELATION": "http://www.w3.org/2000/01/rdf-schema#seeAlso",
       "DESCRIPTION": "GND identifiers in the project regionalgeschichte.net (villages and cities)",
       "FEED": "https://www.regionalgeschichte.net/beacons/places.txt",
-      "UPDATE": "daily, last update: 2025/12/07",
+      "UPDATE": "daily, last update: 2026/02/19",
       "INSTITUTION": "Institut fuer Geschichtliche Landeskunde an der Universitaet Mainz e.V."
     },
     "beacon_resolved_examples": [
@@ -11994,8 +11714,8 @@
       "2071534-1",
       "2107813-0",
       "2127432-0",
-      "2141936-X",
-      "2141947-4"
+      "2141933-4",
+      "2141936-X"
     ],
     "beacon_header_fields": {
       "FORMAT": "BEACON",
@@ -12006,8 +11726,8 @@
       "FEED": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/newspaper/all/latest",
       "INSTITUTION": "Deutsche Digitale Bibliothek",
       "DESCRIPTION": "Zeitungstitel im Deutschen Zeitungsportal der Deutschen Digitalen Bibliothek",
-      "PERMALINK": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4245",
-      "TIMESTAMP": "2025-12-07T04:00:00Z",
+      "PERMALINK": "https://labs.deutsche-digitale-bibliothek.de/app/beagen/item/4311",
+      "TIMESTAMP": "2026-02-05T04:00:00Z",
       "UPDATE": "monthly"
     },
     "beacon_resolved_examples": [
@@ -12019,8 +11739,8 @@
       "https://www.deutsche-digitale-bibliothek.de/newspaper/2071534-1",
       "https://www.deutsche-digitale-bibliothek.de/newspaper/2107813-0",
       "https://www.deutsche-digitale-bibliothek.de/newspaper/2127432-0",
-      "https://www.deutsche-digitale-bibliothek.de/newspaper/2141936-X",
-      "https://www.deutsche-digitale-bibliothek.de/newspaper/2141947-4"
+      "https://www.deutsche-digitale-bibliothek.de/newspaper/2141933-4",
+      "https://www.deutsche-digitale-bibliothek.de/newspaper/2141936-X"
     ],
     "beacon_functional_examples": 10
   }
