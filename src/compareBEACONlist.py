@@ -111,32 +111,25 @@ def resolve_file(refined_dir: Path, filename: str) -> Path:
 
 
 def get_selected_files(refined_files: List[Path], refined_dir: Path) -> Tuple[Path, Path]:
-    """
-    Get OLD_FILE and NEW_FILE either from CLI arguments or interactively.
-    """
     parser = argparse.ArgumentParser(
         description="Compare two BEACON refined JSON files."
     )
+    parser.add_argument("--old", help="Old file name inside data/refined")
+    parser.add_argument("--new", help="New file name inside data/refined")
     parser.add_argument(
-        "--old",
-        help="Old file name inside data/refined, e.g. BEACONlist_20251010-0000_refined.json"
-    )
-    parser.add_argument(
-        "--new",
-        help="New file name inside data/refined, e.g. BEACONlist_20260317-1022_refined.json"
+        "--pick",
+        action="store_true",
+        help="Interactively choose files from a numbered list"
     )
 
     args = parser.parse_args()
 
-    if args.old:
-        old_file = resolve_file(refined_dir, args.old)
-    else:
+    if args.pick:
         old_file = pick_file(refined_files, "Select OLD_FILE:")
-
-    if args.new:
-        new_file = resolve_file(refined_dir, args.new)
-    else:
         new_file = pick_file(refined_files, "Select NEW_FILE:")
+    else:
+        old_file = resolve_file(refined_dir, args.old) if args.old else refined_files[-2]
+        new_file = resolve_file(refined_dir, args.new) if args.new else refined_files[-1]
 
     if old_file == new_file:
         raise ValueError("OLD_FILE and NEW_FILE must be different files")
@@ -165,16 +158,7 @@ def main():
             f"Need at least two refined files in {REFINED_DIR} to select OLD_FILE"
         )
 
-    
-    # NEW_FILE = refined_files[-1]   # newest
-    # OLD_FILE = refined_files[-2]   # second newest
-
-
-
-    # ### Use to "manually" pick a file:
-    # #OLD_FILE = BASE_DIR / "latest" / "BEACONlist_refined.json" # => compare with "latest" BEACONlist
-    # OLD_FILE = BASE_DIR / "data" / "refined" / "BEACONlist_20251010-0000_refined.json" # => compare with very first BEACONlist
-
+    # file selection
     OLD_FILE, NEW_FILE = get_selected_files(refined_files, REFINED_DIR)
 
     print("OLD_FILE:", OLD_FILE)
