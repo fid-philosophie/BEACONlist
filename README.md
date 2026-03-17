@@ -12,25 +12,47 @@ A list of BEACONs scraped from https://de.wikipedia.org/wiki/Wikipedia:BEACON.
 * compareBEACONlist.py/.ipynb: compare a new version with an older one and (try to) see what changed
 * note: so far only the list in https://de.wikipedia.org/wiki/Wikipedia:BEACON is used to generate BEACONlist.json
 
+### getting started
+### Python venv
+#### Windows
+```bash
+python -m venv .venv
+.\.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+#### Linux/macOS
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
 ### workflow
 1) makeBEACONlist.py - stores e.g. `BEACONlist_20251203-1653_scraped.json` in `/data/scraped`
-```
+```bash
 python src/makeBEACONlist.py
 ```
 2) refineBEACONlist.py  - refine scraped list (!data model work in progress!) from `/data/scraped` into e.g. `BEACONlist_20251203-1653_refined.json` in `/data/refined` - **not parallelised yet => takes about 10min**
-```
+```bash
 python src/refineBEACONlist.py
 ```
 3) analyseBEACONlist.py - get some insights, by default uses the last files found in `/data/scraped` and `/data/refined`
-```
+```bash
 python src/analyseBEACONlist.py
 ```
 4) optional: compareBEACONlist.py - compares the latest 2 _refined.json from `/data/refined` (e.g. added/removed/modified BEACONs) - only works/makes sense if you have done 2 scrapings (+ refined) locally
-```
+```bash
 python src/compareBEACONlist.py
 ```
-5) latestBEACONlist.py - copies the latest files from `/data/scraped` and `/data/refined` to...`latest` folder => _refined.json will be base for aggregation
+
+if you want to pick which files to compare:
+```bash
+python src/compareBEACONlist.py --pick
 ```
+
+5) latestBEACONlist.py - copies the latest files from `/data/scraped` and `/data/refined` to...`latest` folder => _refined.json will be base for aggregation
+```bash
 python src/latestBEACONlist.py
 ```
 
