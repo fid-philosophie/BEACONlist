@@ -35,7 +35,8 @@ pip install -r requirements.txt
 python src/makeBEACONlist.py
 ```
 #### 2) refineBEACONlist.py  
-- refine scraped list (!data model work in progress!) from `/data/scraped` into e.g. `BEACONlist_20251203-1653_refined.json` in `/data/refined` - **not parallelised yet => takes about 10min**
+- refine scraped list (!data model work in progress!) from `/data/scraped` into e.g. `BEACONlist_20251203-1653_refined.json` in `/data/refined` 
+- **not parallelised yet => takes about 10min**
 ```bash
 python src/refineBEACONlist.py
 ```
@@ -45,7 +46,8 @@ python src/refineBEACONlist.py
 python src/analyseBEACONlist.py
 ```
 #### 4) optional: compareBEACONlist.py 
-- compares the latest 2 _refined.json from `/data/refined` (e.g. added/removed/modified BEACONs) - only works/makes sense if you have done 2 scrapings (+ refined) locally
+- compares the latest 2 _refined.json from `/data/refined` (e.g. added/removed/modified BEACONs) 
+- only works/makes sense if you have done 2 scrapings (+ refined) locally
 ```bash
 python src/compareBEACONlist.py
 ```
