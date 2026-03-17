@@ -57,7 +57,7 @@ python src/latestBEACONlist.py
 ```
 
 ### BEACONlist_scraped.json e.g.
-```
+```json
 {
     "provider_type": "Bibliotheken, Verbünde, Archive",
     "beacon_url": "http://www.bib-bvb.de/OpenData/beacon_bvb01.txt",
