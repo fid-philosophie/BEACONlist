@@ -2,7 +2,8 @@ from pathlib import Path
 import json
 from typing import Dict, Any, List, Tuple
 import pandas as pd
- 
+import argparse
+import sys 
 
 
 # --------------------------------------------------------------------
@@ -51,6 +52,98 @@ def diff_objects(old_obj: dict, new_obj: dict) -> List[Tuple[str, Any, Any]]:
             changes.append((key, old_val, new_val))
     return changes
 
+
+def print_url_changes(
+    added_urls: set,
+    removed_urls: set,
+    max_items: int | None = None
+) -> None:
+    """
+    Print added and removed beacon URLs.
+
+    Args:
+        added_urls: URLs present only in NEW
+        removed_urls: URLs present only in OLD
+        max_items: optionally limit how many URLs to print
+    """
+
+    def _print_list(title: str, items: set):
+        print(f"\n{title} ({len(items)}):")
+        sorted_items = sorted(items)
+
+        if max_items is not None:
+            sorted_items = sorted_items[:max_items]
+
+        for url in sorted_items:
+            print(f"  - {url}")
+
+    _print_list("Added BEACONs", added_urls)
+    _print_list("Removed BEACONs", removed_urls)
+
+
+def pick_file(refined_files: List[Path], prompt: str) -> Path:
+    """
+    Let the user choose one file from a numbered list.
+    """
+    print(f"\n{prompt}")
+    for i, path in enumerate(refined_files, start=1):
+        print(f"{i:>3}: {path.name}")
+
+    while True:
+        choice = input("Enter number: ").strip()
+        try:
+            index = int(choice)
+            if 1 <= index <= len(refined_files):
+                return refined_files[index - 1]
+        except ValueError:
+            pass
+        print("Invalid choice. Please enter a valid number.")
+
+
+def resolve_file(refined_dir: Path, filename: str) -> Path:
+    """
+    Resolve a filename inside the fixed refined directory.
+    """
+    path = refined_dir / filename
+    if not path.exists():
+        raise FileNotFoundError(f"File not found: {path}")
+    return path
+
+
+def get_selected_files(refined_files: List[Path], refined_dir: Path) -> Tuple[Path, Path]:
+    """
+    Get OLD_FILE and NEW_FILE either from CLI arguments or interactively.
+    """
+    parser = argparse.ArgumentParser(
+        description="Compare two BEACON refined JSON files."
+    )
+    parser.add_argument(
+        "--old",
+        help="Old file name inside data/refined, e.g. BEACONlist_20251010-0000_refined.json"
+    )
+    parser.add_argument(
+        "--new",
+        help="New file name inside data/refined, e.g. BEACONlist_20260317-1022_refined.json"
+    )
+
+    args = parser.parse_args()
+
+    if args.old:
+        old_file = resolve_file(refined_dir, args.old)
+    else:
+        old_file = pick_file(refined_files, "Select OLD_FILE:")
+
+    if args.new:
+        new_file = resolve_file(refined_dir, args.new)
+    else:
+        new_file = pick_file(refined_files, "Select NEW_FILE:")
+
+    if old_file == new_file:
+        raise ValueError("OLD_FILE and NEW_FILE must be different files")
+
+    return old_file, new_file
+
+
 def main():
 
     # --------------------------------------------------------------------
@@ -72,14 +165,17 @@ def main():
             f"Need at least two refined files in {REFINED_DIR} to select OLD_FILE"
         )
 
-    NEW_FILE = refined_files[-1]   # newest
-    OLD_FILE = refined_files[-2]   # second newest
+    
+    # NEW_FILE = refined_files[-1]   # newest
+    # OLD_FILE = refined_files[-2]   # second newest
 
 
 
-    ### Use to "manually" pick a file:
-    #OLD_FILE = BASE_DIR / "latest" / "BEACONlist_refined.json" # => compare with "latest" BEACONlist
-    OLD_FILE = BASE_DIR / "data" / "refined" / "BEACONlist_20251010-0000_refined.json" # => compare with very first BEACONlist
+    # ### Use to "manually" pick a file:
+    # #OLD_FILE = BASE_DIR / "latest" / "BEACONlist_refined.json" # => compare with "latest" BEACONlist
+    # OLD_FILE = BASE_DIR / "data" / "refined" / "BEACONlist_20251010-0000_refined.json" # => compare with very first BEACONlist
+
+    OLD_FILE, NEW_FILE = get_selected_files(refined_files, REFINED_DIR)
 
     print("OLD_FILE:", OLD_FILE)
     print("NEW_FILE:", NEW_FILE)
@@ -112,6 +208,8 @@ def main():
     print(f"Added:        {len(added_urls)}")
     print(f"Removed:      {len(removed_urls)}")
     print(f"Modified:     {len(modified)}")
+
+    print_url_changes(added_urls, removed_urls)
 
 if __name__ == "__main__":
     main()
