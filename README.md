@@ -1,17 +1,6 @@
 # BEACONlist
 A list of BEACONs scraped from https://de.wikipedia.org/wiki/Wikipedia:BEACON.
 
-### info
-* (!deprecated! Google Colab used for scraping: https://colab.research.google.com/drive/1iMeWAzCcmrTVUSWG0RvFz83dnD7ziFNm)
-* (!deprecated! See also Google Sheet: https://docs.google.com/spreadsheets/d/16uq9Z1V7Og23yHm2_oZuYIfg0hDB-2xI1-W4io4Bs1k (the JSON gets written to it at the end of the scraping pipeline, as some human-readable and filterable representation))
-* makeBEACONlist.ipynb: new and future alternative for scraping the Wikipedia list (e.g. fixed handling headers with empty lines)
-* BEACONlist.json: a list of BEACONs as JSON objects
-* refineBEACONlist.py: to further refine the list (e.g. extract headers into json object)
-* BEACONlist_refined.json: a list of BEACONs as JSON objects, refined
-* analyseBEACONlist.ipynb: for some statistics/numbers (if you dislike jupyter notebook,s you can run analyseBEACONlist.py for a console printout)
-* compareBEACONlist.py/.ipynb: compare a new version with an older one and (try to) see what changed
-* note: so far only the list in https://de.wikipedia.org/wiki/Wikipedia:BEACON is used to generate BEACONlist.json
-
 ### getting started
 ### Python venv
 #### Windows
