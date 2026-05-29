@@ -1,0 +1,21 @@
+# docker-compose.yml – BEACONlist standalone
+#
+# Usage:
+#   docker compose build
+#   docker compose run --rm beaconlist
+#
+# Output lands in ./data/ on the host.
+# Use this file directly, or include it from the BEACONradar root compose.
+
+services:
+  beaconlist:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: beaconlist:latest
+    volumes:
+      # Persistent output mount. The pipeline writes to /data inside the
+      # container; this directory is shared with BEACONaggregator.
+      - ./data:/data
+    # The pipeline is a one-shot job, not a daemon – no restart policy.
+    restart: "no"
