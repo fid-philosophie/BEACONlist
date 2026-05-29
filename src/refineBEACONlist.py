@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 import requests
+from concurrent.futures import ThreadPoolExecutor
 
 
 def safe_decode(response):
@@ -119,6 +120,68 @@ def split_beacon_link(line: str) -> dict:
     }
 
 
+def process_object(obj):
+    """
+    Process each object/beacon: Resolve & test example links.
+    """
+    if not isinstance(obj, dict):
+        return obj
+
+    header = obj.get("beacon_header")
+    beacon_fields = parse_beacon_header(header)
+    obj["beacon_header_fields"] = beacon_fields
+
+    parsed = [split_beacon_link(line) for line in obj["beacon_link_examples"]]
+    valid_examples = [p for p in parsed if p["valid"]]
+    resolved_examples = []
+    target = obj["beacon_header_fields"].get("TARGET")
+
+    if not target:
+        for item in valid_examples:
+            match item["count"]:
+                case 1:
+                    parts = item["parts"]
+                    resolved = parts[-1].strip() if parts else None
+                    resolved_examples.append(resolved)
+                case 2:
+                    parts = item["parts"]
+                    resolved = parts[0].strip() if parts else None
+                    resolved_examples.append(resolved)
+                case 3:
+                    parts = item["parts"]
+                    resolved = parts[-1].strip() if parts else None
+                    resolved_examples.append(resolved)
+                case _:
+                    print("n-tuple with more than 3 parts found")
+    else:
+        for item in valid_examples:
+            match item["count"]:
+                case 1:
+                    parts = item["parts"]
+                    resolved = parts[-1].strip() if parts else None
+                    resolved_examples.append(target.replace("{ID}", resolved))
+                case 2:
+                    parts = item["parts"]
+                    resolved = parts[0].strip() if parts else None
+                    resolved_examples.append(target.replace("{ID}", resolved))
+                case 3:
+                    parts = item["parts"]
+                    resolved = parts[-1].strip() if parts else None
+                    resolved_examples.append(target.replace("{ID}", resolved))
+                case _:
+                    print("n-tuple with more than 3 parts found")
+
+    obj["beacon_resolved_examples"] = resolved_examples
+
+    valid_resolved = [r for r in resolved_examples if r]
+    with ThreadPoolExecutor(max_workers=5) as executor:
+        results = list(executor.map(check_url_alive, valid_resolved))
+    obj["beacon_functional_examples"] = sum(results)
+
+    print("just finished:", obj["beacon_url"])
+    return obj
+
+
 def main():
 
     # Input and output file paths (both in project folder)
@@ -152,10 +215,6 @@ def main():
 
     print("New refined file:", OUTPUT_FILE)
 
-    # use to pick "manually":
-    #INPUT_FILE = DATA_DIR / "scraped" / "BEACONlist_20251203-1653_scraped.json"
-    #OUTPUT_FILE = DATA_DIR / "refined" / "BEACONlist_20251203-1653_refined.json"
-
     # Load the original JSON list
     with INPUT_FILE.open("r", encoding="utf-8") as f:
         data = json.load(f)
@@ -164,85 +223,8 @@ def main():
     if not isinstance(data, list):
         raise ValueError("Expected BEACONlist.json to contain a JSON list at the top level.")
 
-    #testcounter = 0 # TESTING
-
-    # Process each object
-    for obj in data:
-        if not isinstance(obj, dict):
-            # skip non-dict entries just in case
-            continue
-
-        header = obj.get("beacon_header")
-        beacon_fields = parse_beacon_header(header)
-        obj["beacon_header_fields"] = beacon_fields
-
-        # resolve and test links:
-
-        # try to explode first 3 example links => count parts & depending on existience/emptiness of TARGET & number of parts => pick each example id
-        parsed = [split_beacon_link(line) for line in obj["beacon_link_examples"]]
-        valid_examples = [p for p in parsed if p["valid"]]
-        resolved_examples = []
-        target = obj["beacon_header_fields"].get("TARGET")
-        if not target:
-            # no TARGET used => no base-url => url is part of each link
-            for item in valid_examples:
-                match item["count"]:
-                    case 1:
-                        parts = item["parts"]
-                        resolved = parts[-1].strip() if parts else None
-                        resolved_examples.append(resolved)
-                    case 2:
-                        parts = item["parts"]
-                        resolved = parts[0].strip() if parts else None
-                        resolved_examples.append(resolved)
-                    case 3:
-                        parts = item["parts"]
-                        resolved = parts[-1].strip() if parts else None
-                        resolved_examples.append(resolved)
-                    case _: 
-                        print("n-tuple with more than 3 parts found")
-
-                #parts = item["parts"]
-                #last = parts[-1] if parts else None
-                #resolved_examples.append(last)
-        else:
-            # TARGET is used => need to replace {ID} in TARGET
-            for item in valid_examples:
-                match item["count"]:
-                    case 1:
-                        parts = item["parts"]
-                        resolved = parts[-1].strip() if parts else None
-                        resolved_examples.append(target.replace("{ID}", resolved))
-                    case 2:
-                        parts = item["parts"]
-                        resolved = parts[0].strip() if parts else None
-                        resolved_examples.append(target.replace("{ID}", resolved))
-                    case 3:
-                        parts = item["parts"]
-                        resolved = parts[-1].strip() if parts else None
-                        resolved_examples.append(target.replace("{ID}", resolved))
-                    case _: 
-                        print("n-tuple with more than 3 parts found")
-
-
-                #parts = item["parts"]
-                #last = parts[-1] if parts else None
-                #resolved_examples.append(target.replace("{ID}", last))
-
-        obj["beacon_resolved_examples"] = resolved_examples
-        
-        # Testfälle:
-        # https://pm20.zbw.eu/beaconlist/co
-
-        #if obj["beacon_url"] == "https://pm20.zbw.eu/beaconlist/co":
-        # resolve/test example links => all false => obj["beacon_links_working"] = false => else true
-        example_test_results = []
-        for example in resolved_examples:
-            example_test_results.append(check_url_alive(example))
-        obj["beacon_functional_examples"] = sum(example_test_results)
-
-        print("just finished: ")
-        print(obj["beacon_url"])
+    with ThreadPoolExecutor(max_workers=20) as executor:
+        data = list(executor.map(process_object, data))
 
     # Write updated list to a new file
     with OUTPUT_FILE.open("w", encoding="utf-8") as f:
