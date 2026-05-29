@@ -25,7 +25,6 @@ python src/makeBEACONlist.py
 ```
 #### 2) refineBEACONlist.py  
 - refine scraped list (!data model work in progress!) from `/data/scraped` into e.g. `BEACONlist_20251203-1653_refined.json` in `/data/refined` 
-- **not parallelised yet => takes about 10min**
 ```bash
 python src/refineBEACONlist.py
 ```
