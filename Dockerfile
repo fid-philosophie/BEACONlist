@@ -31,4 +31,14 @@ RUN chmod +x entrypoint.sh
 # /data is the mount point for persistent output (scraped, refined, latest)
 VOLUME ["/data"]
 
+# Run as non-root – good practice for any container making outbound network calls
+# (running this instead of the one line below might create hassle with permissions)
+RUN useradd --create-home --shell /bin/sh beacon \
+    && mkdir -p /app/data/scraped /app/data/refined /app/latest /data \
+    && chown -R beacon:beacon /app /data
+USER beacon
+
+# # less hassle with permissions:
+# RUN mkdir -p /app/data/scraped /app/data/refined /app/latest /data
+
 ENTRYPOINT ["./entrypoint.sh"]

@@ -6,12 +6,18 @@
 # The final public output is written to /app/latest/BEACONlist.json, then
 # mirrored into /data/latest/ so it survives container teardown.
 #
+# Environment variables (set in docker-compose.yml or passed via -e):
+#   BEACON_MAX_WORKERS  – parallel workers for URL checks (default: 12)
+#   BEACON_TIMEOUT      – per-request timeout in seconds (default: 8)
+#   HTTP_PROXY / HTTPS_PROXY / NO_PROXY – forwarded to requests automatically
+#
 # Exit codes are propagated: any failing step aborts the pipeline.
 
 set -e
 
 echo "=== BEACONlist pipeline starting ==="
 echo "    $(date -u '+%Y-%m-%dT%H:%M:%SZ')"
+echo "    MAX_WORKERS=${BEACON_MAX_WORKERS:-12}  TIMEOUT=${BEACON_TIMEOUT:-8}"
 echo ""
 
 # ── Step 1: scrape Wikipedia ──────────────────────────────────────────────────
