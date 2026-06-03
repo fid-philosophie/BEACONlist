@@ -11,6 +11,7 @@ from urllib3.util.retry import Retry
 from datetime import datetime
 from bs4 import BeautifulSoup, Tag
 from urllib.parse import urljoin
+import os
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent 
@@ -23,9 +24,9 @@ Path.mkdir(OUTPUT_PATH, exist_ok=True)
 BASE_URL = "https://de.wikipedia.org"
 
 # Config
-TIMEOUT = 8
+TIMEOUT = int(os.environ.get("BEACON_TIMEOUT", 8))
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; ColabBeaconChecker/2.0; +https://example.com)"}
-MAX_WORKERS = 12  # tune for politeness; 8–16 is reasonable
+MAX_WORKERS = int(os.environ.get("BEACON_MAX_WORKERS", 12))  # tune for politeness; 8–16 is reasonable
 RETRIES = 2       # light retry for transient failures
 
 
@@ -336,7 +337,7 @@ def main():
         print(f"Error: {response.status_code}")
 
     # Optional: print a snippet
-    print(html_source[:1000])  # first 1000 chars
+    #print(html_source[:1000])  # first 1000 chars
 
 
 

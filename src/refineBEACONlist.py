@@ -2,6 +2,10 @@ import json
 from pathlib import Path
 import requests
 from concurrent.futures import ThreadPoolExecutor
+import os
+
+
+TIMEOUT = int(os.environ.get("BEACON_TIMEOUT", 8))
 
 
 def safe_decode(response):
@@ -29,7 +33,7 @@ def safe_decode(response):
     # 3. Fallback: decode as UTF-8 but replace invalid bytes
     return response.content.decode("utf-8", errors="replace")
 
-def check_url_alive(url, headers=None, timeout=5):
+def check_url_alive(url, headers=None, timeout=TIMEOUT):
     try:
         r = requests.get(url, headers=headers, timeout=timeout, allow_redirects=False)
     except requests.RequestException as e:

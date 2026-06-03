@@ -1,0 +1,31 @@
+# docker-compose.yml – BEACONlist standalone
+#
+# Usage:
+#   docker compose build
+#   docker compose run --rm beaconlist
+#
+# Output lands in ./data/ on the host.
+# Use this file directly, or include it from the BEACONradar root compose.
+
+services:
+  beaconlist:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: beaconlist:latest
+    volumes:
+      # Persistent output mount. The pipeline writes to /data inside the
+      # container; this directory is shared with BEACONaggregator.
+      - ./data:/data
+    environment:
+      # Proxy vars: forwarded from host environment if set, otherwise empty.
+      # requests picks these up automatically – no code changes needed.
+      - HTTP_PROXY=${HTTP_PROXY:-}
+      - HTTPS_PROXY=${HTTPS_PROXY:-}
+      - NO_PROXY=${NO_PROXY:-}
+      # Pipeline tuning – override these on the command line or in a .env file:
+      #   BEACON_MAX_WORKERS=4 docker compose run --rm beaconlist
+      - BEACON_MAX_WORKERS=${BEACON_MAX_WORKERS:-12}
+      - BEACON_TIMEOUT=${BEACON_TIMEOUT:-8}
+    # The pipeline is a one-shot job, not a daemon – no restart policy.
+    restart: "no"
